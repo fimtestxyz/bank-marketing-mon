@@ -15,7 +15,8 @@ Default window: **past N=3 months** (configurable). First run: 2026-09-17 → 20
 python3 scripts/collect_rss.py     # Google News RSS collection -> data/raw/rss-<date>.json
 python3 scripts/ingest.py          # merge data/raw/*.json -> data/items.json (tag + sentiment)
 python3 scripts/analyse.py         # -> analysis/summary.json
-python3 scripts/build_web.py       # -> web/index.html (standalone, no CDN)
+python3 scripts/fetch_icons.py     # -> web/icons/ publisher favicons (cached, one request/domain)
+python3 scripts/build_web.py       # -> web/index.html (standalone, no CDN, icons embedded)
 open web/index.html
 ```
 
@@ -35,7 +36,7 @@ re-run ingest → analyse → build_web.
 | Sentiment | `scripts/sentiment.py` | lexicon score + label + dimension + rationale per item |
 | Analyse | `scripts/analyse.py` | `analysis/summary.json` — trends, share of voice, topics, weekly spikes |
 | Insights | `analysis/insights.md` | dot-connecting analysis + OCBC strategy (human/agent-written, evidence-traced) |
-| Web UI | `scripts/build_web.py` + `web/template.html` | `web/index.html` — director UI: executive verdicts, connection threads, competitor-response gaps, banks compared, cited timeline with filters, topics/products, strategy; every aggregate drills to cited source items |
+| Web UI | `scripts/build_web.py` + `web/template.html` | `web/index.html` — bright/clean director UI with publisher favicons on every cited card: executive verdicts, connection threads, competitor-response gaps, banks compared, cited timeline with filters, topics/products, strategy; every aggregate drills to cited source items |
 
 Item schema: `id, date, bank[], products[], topics[], source, title, excerpt, url,
 type (news|press-release|review|social|forum), paywalled, retrieved_at, engagement,
