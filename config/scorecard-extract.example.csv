@@ -1,0 +1,5 @@
+period,campaign_id,market,audience_segment,funnel_stage,attribution,qualified_leads,onboarded,activated,engaged,audience_size,event_invited,event_attended,follow_up_completed,follow_up_due,spend_actual_sgd
+2027-02,example-q1-hero,SG,EXAMPLE priority prospects,engagement,influenced,,,,4200,30000,,,,,85000
+2027-05,example-q2-acq,SG,EXAMPLE priority prospects,acquisition,sourced,180,96,61,,,,,,,240000
+2027-05,example-q2-acq,HK,EXAMPLE priority prospects,acquisition,influenced,74,31,18,,,,,,,60000
+2027-09,example-q3-event,SG,EXAMPLE existing priority clients,deepening,influenced,,,,148,220,220,148,121,148,130000

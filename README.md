@@ -100,8 +100,7 @@ state is config, rendered into the UI at build time by `scripts/phase_a.py`:
 | Campaign & journey tracker + RM kit (3b) | `config/rm-kit.json`, `content/rm-kit/*.md` | Funnel-stage tags inferred from keywords with basis shown (368/749 tagged; untagged stay untagged); 21 inferred bank x theme campaign clusters; 4 RM entries (360 explainer, gold, protection, wealth proof) with talk tracks, objections and per-claim cited evidence, all `draft-pending-compliance-review`. |
 | Manual digest (3g) | `scripts/digest.py` | `python3 scripts/digest.py [--days N] [--as-of YYYY-MM-DD] [--out file]` — cited weekly-style summary. Manual only; no cron/schedule. |
 
-Deferred: real approved markets/budget/approvals (owner/Compliance input),
-Phase C (scorecard/CRM).
+Deferred at Phase A: real approved markets/budget/approvals (owner/Compliance input). Phase C scorecard shipped later (below).
 
 ## Phase B (UPGRADE.md) — Chinese sentiment, source markets, events radar
 
@@ -116,5 +115,25 @@ zero pre-existing items.
 | Events & partnerships radar (3c) | `scripts/phase_b.py`, `config/events.json`, Events radar section | Inferred category tagging with basis (58 tagged); bank x category matrix; whitespace vs OCBC (UOB arts-culture 12 vs OCBC 0; DBS partnership-launch 20 vs OCBC 8); upcoming only when a future date is stated in text (none in window); our-events registry + post-event scorecard template, empty states until internal data. Gala/golf/sponsorship tag zero in news titles — stated, not filled. |
 | Timeline | Language + Market filters | Every card badges language (中文/mixed) and inferred market. |
 
-Deferred: approved source markets (Compliance), internal event metrics,
-social access (X/LinkedIn/WeChat/RedNote), Phase C scorecard.
+Deferred at Phase B: approved source markets (Compliance), internal event metrics,
+social access (X/LinkedIn/WeChat/RedNote). Phase C scorecard shipped later (below).
+
+## Phase C (UPGRADE.md) — effectiveness scorecard
+
+Shipped 2026-12-17 per UPGRADE.md Phase C (module 3d framework + proxies;
+CRM/budget integration remains spec/contract until owner data access and a
+hosting/gating decision). Scorecard section sits after Events radar, before
+Strategy: prove contribution, then decide what to do next.
+
+| Piece | Where | Notes |
+|---|---|---|
+| Measures framework | `scripts/phase_c.py`, Scorecard section | 16 measures in the 4 JD groups (contribution / eligible-audience engagement / client-experience quality & follow-up / effectiveness, budget discipline, compliant delivery), each with definition, formula, source, owner, cadence, and status: 6 PROXY-live from the cited feed, 10 explicit empty states stating the exact data requirement. |
+| Attribution model | Scorecard section, `config/scorecard.json` | sourced (first-touch) vs influenced (assisted, 30-day window default) vs proxy tiers; guardrails: Business owns acquisition targets, tiers never summed without an overlap policy, proxies labelled and drill to cited items. |
+| Live proxies | `scripts/phase_c.py` | SOV vs sentiment efficiency (OCBC SOV 32.3% but 35.6% of positive voice, mean +0.067), wealth voice-gap monthly trend, campaign-cluster engagement, protection-topic ownership, market/language coverage, competitor-response lag (inferred clusters), events whitespace. Each with basis + limits + evidence drawer. |
+| Budget discipline | `config/scorecard.json` | Planned vs actual vs SOV outcome scaffold; ships empty (nulls) until owner/finance figures supplied. Competitor spend never estimated. |
+| Compliant delivery | Scorecard section | Tracker counts tied to Phase A governance (matrix template status, initiative approval status, approvals recorded, RM kit status). Rate intentionally not computed while inputs are template/EXAMPLE. |
+| Extract contract + validator | `docs/scorecard-extract-contract.md`, `scripts/validate_extract.py`, `config/scorecard-extract.example.{json,csv}` | Aggregate-only CRM extract (campaign x market x segment x stage x attribution x period); validator rejects PII-shaped/unknown fields, bad enums, duplicates; computes contribution metrics when valid. EXAMPLE extract is invented, labelled, never merged into real measures. Real extract slot empty (`extract_path: null`). |
+
+Deferred / decisions: CRM + budget data ownership and cadence, contribution
+targets, approved source markets (Compliance), and hosting/gating before any
+real internal figures go on the public site.

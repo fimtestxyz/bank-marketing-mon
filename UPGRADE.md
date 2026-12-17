@@ -1,7 +1,18 @@
 # UPGRADE.md — From sentiment monitor to International Wealth marketing command view
 
-Status: **Phases A and B built and deployed 2026-12-17** (owner-approved);
-Phase C remains plan. Phase B shipped: §4.1 bilingual Chinese sentiment
+Status: **Phases A, B and C built and deployed 2026-12-17** (owner-approved).
+Phase C shipped: 3d scorecard framework (16 measures in the 4 JD groups, each
+with definition/formula/source/owner/cadence; 6 PROXY-live from the cited feed,
+10 explicit empty states), attribution model with guardrails (sourced vs
+influenced vs proxy; Business owns acquisition targets), live proxies (SOV vs
+sentiment efficiency, wealth voice-gap trend, campaign-cluster engagement,
+protection ownership, market/language coverage, competitor-response lag, events
+whitespace — all basis+limits+evidence), budget-discipline scaffold and
+compliant-delivery tracker (empty/not-computed until owner/Compliance inputs —
+never fabricated), aggregate-only extract contract + validator
+(`docs/scorecard-extract-contract.md`, `scripts/validate_extract.py`) with a
+labelled EXAMPLE extract demo; real extract slot empty. CRM/budget integration
+itself remains blocked on owner data access + hosting/gating decision (§6/§7). Phase B shipped: §4.1 bilingual Chinese sentiment
 (simplified + traditional lexicon, negation/intensifiers, rationale with
 lang; re-scoring changed zero pre-existing items), per-market collection
 editions reversing the SG-only exclusion (zh-SG/zh-HK/zh-TW/en-HK/en-MY/en-ID;
@@ -233,9 +244,10 @@ discipline immediately; governance scaffolding ready for Compliance input.
 + per-market collection, 3c events/partnerships radar. Effort ~9–14. Value:
 International Wealth lens proper; premium-expression and whitespace per market.
 
-**Phase C — Prove effectiveness.** 3d scorecard framework + proxies, then CRM/budget
-integration when access is granted; engagement from owned-channel analytics.
-Effort ~5–8 + integration unknowns. Value: JD success measures instrumented.
+**Phase C — Prove effectiveness. DONE 2026-12-17 (framework + proxies + contract).**
+3d scorecard framework + proxies shipped; CRM/budget integration when access is
+granted and hosting/gating decided; engagement from owned-channel analytics.
+Value: JD success measures instrumented as far as public data honestly allows.
 
 Order reasoning: governance flags must exist before calendar/campaigns scale (A);
 market views need language sentiment first (B); scorecard honesty depends on data

@@ -75,6 +75,7 @@ footer{border-top:1px solid var(--line);margin-top:50px;padding-top:20px;color:v
 .pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;border:1px solid var(--line);background:var(--panel2)}
 .pill.draft{color:#8a5d00;border-color:#e3c07a;background:#fff8ec}.pill.example{color:#5b4a8a;border-color:#c9bdf0;background:#f1eefc}
 .pill.flag{color:#b42318;border-color:#f0b7be;background:#fdf0f1}.pill.okp{color:#0e7a5f;border-color:#9fd3bd;background:#ecf8f3}
+.pill.proxy{color:#1450a0;border-color:#a9c6ea;background:#eef5fe;font-weight:700}.pill.empty-state{color:#5b6b82;border-style:dashed}
 .funnel{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
 .stage{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.stage .n{font-size:24px;font-weight:800}
 .empty{border:1.5px dashed #b9c9de;border-radius:12px;padding:18px;background:#f8fafc;color:#3d4c61}
@@ -90,7 +91,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
  <div class="brand"><h1>Bank Marketing Monitor</h1><span class="win">OCBC · DBS · UOB · <span id="window"></span> · every claim cited</span></div>
  <nav class="sections" aria-label="Report sections">
   <a href="#overview">Overview</a><a href="#connections">Connections</a><a href="#banks">Banks compared</a>
-  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#markets">Markets</a><a href="#events">Events radar</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
+  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#markets">Markets</a><a href="#events">Events radar</a><a href="#scorecard">Scorecard</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
  </nav></div></header>
 <main class="wrap">
 <section id="overview"><div class="eyebrow">Executive overview</div>
@@ -210,6 +211,19 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 <div id="eventRegistry"></div>
 </section>
 
+<section id="scorecard"><div class="eyebrow">Phase C · Effectiveness scorecard</div>
+<h2>Prove contribution — honestly</h2>
+<p class="takeaway">Marketing reports <strong>contribution</strong> to qualified leads, activity, engagement and deepening; <strong>Business owns acquisition targets</strong>. Public-feed numbers are labelled <span class="pill proxy">PROXY</span> and drill to cited items. Lead, budget and client-experience measures are explicit empty states until an owner-supplied aggregate extract is validated — no placeholder numbers.</p>
+<div class="card" id="scAttribution"></div>
+<div id="scMeasures"></div>
+<h3 style="margin-top:26px">Live proxies from the public feed</h3>
+<div id="scProxies"></div>
+<h3 style="margin-top:26px">Budget discipline &amp; compliant delivery</h3>
+<div class="grid g2"><div class="card tablewrap" id="scBudget"></div><div class="card" id="scCompliance"></div></div>
+<h3 style="margin-top:26px">Internal-data integration contract</h3>
+<div class="card" id="scExtract"></div>
+</section>
+
 <section id="strategy"><div class="eyebrow">Strategy for OCBC</div>
 <h2>What to do next</h2>
 <p class="takeaway">Each recommendation carries its evidence button. If a claim cannot be traced to cited items, it does not belong here.</p>
@@ -231,7 +245,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 </dialog>
 
 <script>
-const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__, PB=__PHASEB__;
+const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__, PB=__PHASEB__, PC=__PHASEC__;
 const BANKS=['OCBC','DBS','UOB'], BC={OCBC:'#c8102e',DBS:'#dd5b16',UOB:'#0f4c9c'};
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mean=a=>a.length?a.reduce((x,i)=>x+i.sentiment.score,0)/a.length:null;
@@ -728,6 +742,78 @@ const LANG_LABEL={en:'English',zh:'中文 Chinese',mixed:'Mixed 中英'};
    ${Object.entries(e.scorecard||{}).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v===null?'— awaiting internal data (empty state)':esc(v)}</td></tr>`).join('')}
    </table></div></article>`).join('')
   +'<h4>Scorecard definitions</h4><ul>'+(reg.scorecard_fields||[]).map(f=>`<li><strong>${esc(f.field)}</strong> — ${esc(f.definition)}</li>`).join('')+'</ul></div>';
+})();
+
+/* ---------- Phase C: effectiveness scorecard ---------- */
+(function(){
+ const pct=v=>v===null||v===undefined?'—':(v*100).toFixed(1)+'%';
+ const num=v=>v===null||v===undefined?'—':Number(v).toLocaleString();
+ const proxyPill=pill('PROXY','proxy');
+ $('scAttribution').innerHTML='<h3>Attribution model &amp; guardrails</h3>'
+  +`<p class="mut">Attribution window: <strong>${PC.attribution.window_days} days</strong> (owner-editable in <code>config/scorecard.json</code>).</p>`
+  +'<div class="grid g3">'+PC.attribution.tiers.map(t=>`<div class="stage"><div class="eyebrow">${esc(t.tier)}</div><p class="small">${esc(t.meaning)}</p></div>`).join('')+'</div>'
+  +'<ul>'+PC.attribution.guardrails.map(g=>`<li>${esc(g)}</li>`).join('')+'</ul>';
+ $('scMeasures').innerHTML=PC.groups.map(g=>{
+  const rows=PC.measures.filter(m=>m.group===g.id).map(m=>`<tr>
+   <td><b>${esc(m.name)}</b><div class="small mut">${esc(m.definition)}</div>
+    <div class="small"><code>${esc(m.formula)}</code></div></td>
+   <td>${m.status==='proxy-live'?proxyPill:pill('EMPTY STATE','empty-state')}
+    <div class="small mut">${esc(m.requirement)}</div></td>
+   <td class="small">${esc(m.source)}<div class="mut">Owner: ${esc(m.owner)} · ${esc(m.cadence)}</div></td></tr>`).join('');
+  return `<div class="card"><h3>${esc(g.title)}</h3><p class="takeaway">JD measure: ${esc(g.jd)}</p>
+   <div class="tablewrap"><table><tr><th>Measure</th><th>Status / data requirement</th><th>Source · owner · cadence</th></tr>${rows}</table></div></div>`;
+ }).join('');
+ const P=PC.proxies;
+ const basisLimits=x=>`<p class="small mut">Basis: ${esc(x.basis)} Limits: ${esc(x.limits)}</p>`;
+ $('scProxies').innerHTML=
+  `<div class="card tablewrap"><h3>${proxyPill} Share of voice vs sentiment efficiency</h3>
+   <table><tr><th>Bank</th><th>Items</th><th>SOV</th><th>Mean sentiment</th><th>Product/service mean</th><th>Positive rate</th><th>Share of positive voice</th><th>Evidence</th></tr>
+   ${P.sov_sentiment_efficiency.rows.map(r=>`<tr><td><b>${r.bank}</b></td><td>${r.n}</td><td>${r.sov_pct}%</td><td>${fmt(r.mean_sentiment)}</td><td>${fmt(r.product_service_mean)}</td><td>${r.positive_rate_pct}%</td><td>${r.positive_voice_share_pct}%</td><td>${evIds('Cited items →',r.bank+' bank-tagged coverage (proxy)',r.evidence_ids,'Proxy: coverage, not spend/reach/leads')}</td></tr>`).join('')}</table>${basisLimits(P.sov_sentiment_efficiency)}</div>`
+  +`<div class="card tablewrap"><h3>${proxyPill} Wealth voice gap trend</h3>
+   <table><tr><th>Month</th>${BANKS.map(b=>`<th>${b} wealth items</th>`).join('')}<th>OCBC share</th><th>Evidence</th></tr>
+   ${P.wealth_voice_gap_trend.rows.map(r=>`<tr><td><b>${esc(r.month)}</b></td>${BANKS.map(b=>`<td>${r[b]}</td>`).join('')}<td>${r.ocbc_share_pct===null?'—':r.ocbc_share_pct+'%'}</td><td>${evIds('Cited items →','Wealth-products coverage '+r.month,r.evidence_ids,'Proxy: keyword topic tagging')}</td></tr>`).join('')}</table>${basisLimits(P.wealth_voice_gap_trend)}</div>`
+  +`<div class="card tablewrap"><h3>${proxyPill} Campaign-cluster engagement</h3>
+   <table><tr><th>Bank · theme (inferred cluster)</th><th>Items</th><th>Mean sentiment</th><th>Social items</th><th>With genuine engagement</th><th>Window</th><th>Evidence</th></tr>
+   ${P.campaign_cluster_engagement.rows.map(r=>`<tr><td><b>${r.bank}</b> · ${esc(r.theme)}</td><td>${r.n}</td><td>${fmt(r.mean_sentiment)}</td><td>${r.social_n}</td><td>${r.engagement_bearing_n}</td><td class="small">${esc(r.from)} → ${esc(r.to)}</td><td>${evIds('Cited items →',r.bank+' · '+r.theme+' cluster (proxy)',r.evidence_ids,'Inferred cluster, not a campaign registry')}</td></tr>`).join('')}</table>${basisLimits(P.campaign_cluster_engagement)}</div>`
+  +`<div class="grid g2"><div class="card"><h3>${proxyPill} Protection-topic ownership</h3>
+   <p class="takeaway">Scams-security topic: ${P.protection_ownership.topic_n} items, mean ${fmt(P.protection_ownership.topic_mean)} — most negative territory; nobody owns “we protect your money” in this feed.</p>
+   ${P.protection_ownership.rows.map(r=>`<p><b>${r.bank}</b>: ${r.n} items · mean ${fmt(r.mean_sentiment)} ${r.n?evIds('Evidence →',r.bank+' scams-security items',r.evidence_ids):''}</p>`).join('')}${basisLimits(P.protection_ownership)}</div>`
+  +`<div class="card"><h3>${proxyPill} Market &amp; language coverage</h3>
+   <p class="takeaway">Market known (inferred) for ${P.market_language_coverage.market_known_pct}% of ${P.market_language_coverage.items} items; 中文 ${P.market_language_coverage.zh_n} items (${P.market_language_coverage.zh_share_pct}%).</p>
+   <p class="small">OCBC items by inferred market: ${Object.entries(P.market_language_coverage.ocbc_by_market).map(([m,n])=>esc(m)+' '+n).join(' · ')}</p>
+   <div class="actions">${evIds('中文 cited items →','Chinese-language coverage (proxy)',P.market_language_coverage.evidence_ids)}</div>${basisLimits(P.market_language_coverage)}</div></div>`
+  +`<div class="card tablewrap"><h3>${proxyPill} Competitor-response lag</h3>
+   <table><tr><th>Competitor cluster (inferred)</th><th>Competitor from</th><th>OCBC same-theme from</th><th>Lag</th><th>Status</th><th>Evidence</th></tr>
+   ${P.competitor_response_lag.rows.map(r=>`<tr><td><b>${r.competitor}</b> · ${esc(r.theme)} (${r.competitor_n} items)</td><td>${esc(r.competitor_from)}</td><td>${r.ocbc_from?esc(r.ocbc_from)+' ('+r.ocbc_n+' items)':'—'}</td><td>${r.lag_days===null?'—':r.lag_days+'d'}</td><td class="small">${esc(r.status)}</td><td>${evIds('Cited items →',r.competitor+' vs OCBC · '+r.theme,r.evidence_ids,'Inferred clusters; absence in feed ≠ no response')}</td></tr>`).join('')}</table>${basisLimits(P.competitor_response_lag)}</div>`
+  +`<div class="card"><h3>${proxyPill} Events &amp; partnerships whitespace</h3>
+   ${P.events_whitespace.rows.map(r=>`<p><b>${esc(r.category)}</b>: OCBC ${r.ocbc} vs DBS ${r.competitors.DBS} · UOB ${r.competitors.UOB} tagged items. <span class="mut small">${esc(r.basis)}</span> ${evIds('Competitor evidence →',r.category+' competitor items',r.evidence_ids)}</p>`).join('')}${basisLimits(P.events_whitespace)}</div>`;
+ const B=PC.budget;
+ $('scBudget').innerHTML='<h3>Budget discipline — planned vs actual vs voice outcome</h3>'
+  +'<table><tr><th>Initiative</th><th>Planned (SGD)</th><th>Actual (SGD)</th><th>Variance</th></tr>'
+  +B.rows.map(r=>`<tr><td>${esc(r.name)}${r.example?' '+pill('EXAMPLE','example'):''}</td><td>${r.planned_sgd===null?'— empty state':num(r.planned_sgd)}</td><td>${r.actual_sgd===null?'— empty state':num(r.actual_sgd)}</td><td>${r.variance_pct===null?'—':r.variance_pct+'%'}</td></tr>`).join('')
+  +'</table><p class="small mut">Voice outcome (feed): '+B.sov_outcome.map(r=>r.bank+' SOV '+r.sov_pct+'%').join(' · ')+'.</p>'
+  +(B.planned_known&&B.actual_known?'':`<div class="empty"><strong>Empty state:</strong> ${esc(B.note)}</div>`);
+ const C=PC.compliance;
+ $('scCompliance').innerHTML='<h3>Compliant delivery tracker</h3>'
+  +`<p>${pill(C.matrix_status,'draft')}</p>`
+  +`<ul><li>Initiatives in registry: ${C.initiatives_total} (${C.initiatives_example} EXAMPLE); approval status: ${Object.entries(C.initiative_approval_status).map(([k,v])=>esc(k)+' '+v).join(' · ')}</li>
+   <li>Approvals recorded: ${C.approvals_recorded} real, ${C.approvals_example_only} example-only</li>
+   <li>RM kit: ${Object.entries(C.rm_kit_status).map(([k,v])=>esc(k)+' '+v).join(' · ')}</li>
+   <li>Governance checklist items per initiative: ${C.checklist_items}</li>
+   <li>Compliant delivery rate: <strong>not computed</strong> — ${esc(C.note)}</li></ul>`;
+ const ex=PC.example_extract, real=PC.real_extract;
+ const metricsTable=(m,label)=>m?`<div class="tablewrap"><table><tr><th>${label}</th><th>Qualified leads</th><th>Onboarded</th><th>Activated</th><th>Lead→onboarded</th><th>Engagement (eligible)</th><th>Event attendance</th><th>Follow-up</th><th>Spend SGD</th><th>Cost / qualified lead</th></tr>
+  ${Object.entries(m.by_attribution).map(([k,v])=>`<tr><td><b>${esc(k)}</b></td><td>${num(v.qualified_leads)}</td><td>${num(v.onboarded)}</td><td>${num(v.activated)}</td><td>${pct(v.lead_to_onboarded_rate)}</td><td>${pct(v.engagement_rate_eligible)}</td><td>${pct(v.event_attendance_rate)}</td><td>${pct(v.follow_up_completion_rate)}</td><td>${num(v.spend_actual_sgd)}</td><td>${v.cost_per_qualified_lead_sgd===null?'—':'S$'+num(v.cost_per_qualified_lead_sgd)}</td></tr>`).join('')}</table></div>
+  <p class="small mut">${esc(m.guardrail)}</p>`:'';
+ $('scExtract').innerHTML='<p class="takeaway">Aggregate-only extract contract — one row per campaign × market × audience segment × funnel stage × attribution × period. The validator rejects PII-shaped and unknown fields. No credentials, no client-level data, ever.</p>'
+  +'<ul>'+PC.extract_contract.rules.map(r=>`<li>${esc(r)}</li>`).join('')+'</ul>'
+  +'<details><summary>Contract fields &amp; definitions</summary><div class="tablewrap"><table><tr><th>Field</th><th>Required</th><th>Definition</th></tr>'
+  +Object.entries(PC.extract_contract.fields).map(([k,v])=>`<tr><td><code>${esc(k)}</code></td><td>${v.required?'yes':'no'}</td><td class="small">${esc(v.definition)}</td></tr>`).join('')
+  +'</table></div></details>'
+  +(real.status==='loaded'
+    ?'<h4>Owner extract loaded: '+esc(real.path)+'</h4>'+metricsTable(real.metrics,'Attribution tier')
+    :`<div class="empty"><strong>Real extract: empty state.</strong> ${esc(real.requirement||('Status: '+real.status))}</div>`)
+  +(ex?`<h4>${pill('EXAMPLE','example')} Example-extract demo — maths only, not OCBC data</h4><p class="small mut">${esc(ex.label)}</p>`+metricsTable(ex.metrics,'EXAMPLE attribution tier'):'');
 })();
 
 /* nav active state + keyboard activation for SVG evidence points */
