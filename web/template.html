@@ -1,132 +1,452 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Bank Marketing Monitor — OCBC · DBS · UOB</title>
+<meta name="description" content="Cited news and social sentiment monitor for OCBC, DBS and UOB wealth products, built for marketing directors.">
 <style>
-:root{--bg:#0f1420;--card:#171e2e;--card2:#1d2639;--ink:#e8ecf4;--mut:#93a0b8;--line:#2a3550;
---ocbc:#e5484d;--dbs:#f76b15;--uob:#4c8dff;--pos:#30a46c;--neg:#e5484d;--neu:#8b93a7;--acc:#ffd166}
-*{box-sizing:border-box}body{margin:0;font:15px/1.55 -apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
-.wrap{max-width:1080px;margin:0 auto;padding:20px 16px 60px}
-h1{font-size:26px;margin:6px 0 2px}h2{font-size:19px;margin:30px 0 10px}h3{font-size:16px;margin:20px 0 8px}
-.sub{color:var(--mut)}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
-.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.kpi b{font-size:24px;display:block}.kpi span{color:var(--mut);font-size:12.5px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0;overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:13.5px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
-.bar{height:10px;border-radius:5px;background:var(--card2);position:relative;min-width:90px}
-.bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px}
-.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
-.filters{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-select,input{background:var(--card2);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font-size:14px}
-input{flex:1;min-width:160px}
-.item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--neu);border-radius:10px;padding:11px 14px;margin:8px 0}
+:root{--bg:#0d1220;--panel:#151d30;--panel2:#1b2740;--ink:#edf1f8;--mut:#9aa8c2;--line:#2a3757;
+--ocbc:#ff5a5f;--dbs:#ff8a3d;--uob:#5ea0ff;--pos:#35b57f;--neg:#ff5a5f;--neu:#93a0b8;--acc:#ffd166;--focus:#7dd3fc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);
+font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif}
+a{color:#9fd0ff}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#000;padding:8px 12px;border-radius:8px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(13,18,32,.96);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.topin{max-width:1180px;margin:auto;padding:10px 16px 0}
+.brand{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}
+.brand h1{font-size:21px;margin:0}.brand .win{color:var(--mut);font-size:13px}
+nav.sections{display:flex;gap:4px;overflow-x:auto;padding:10px 0;scrollbar-width:none}
+nav.sections a{color:var(--mut);text-decoration:none;white-space:nowrap;padding:7px 12px;border-radius:999px;border:1px solid transparent;font-size:14px}
+nav.sections a:hover,nav.sections a.active{color:var(--ink);background:var(--panel2);border-color:var(--line)}
+.wrap{max-width:1180px;margin:auto;padding:22px 16px 70px}
+section{scroll-margin-top:118px;margin:38px 0}
+.eyebrow{color:var(--acc);font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:25px;margin:4px 0 6px}h3{font-size:18px;margin:0 0 6px}.takeaway{color:#c7d2e8;max-width:820px;margin:0 0 16px}
+.mut{color:var(--mut)}.small{font-size:12.5px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.grid{display:grid;gap:12px}.g5{grid-template-columns:repeat(auto-fit,minmax(205px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.verdict{position:relative;overflow:hidden}.verdict:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--acc)}
+.verdict .num{font-size:30px;font-weight:800;line-height:1.1}.verdict p{color:#c7d2e8;margin:8px 0 14px}
+button,.btn{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px 13px;cursor:pointer;font:inherit;font-size:14px;text-decoration:none;display:inline-block}
+button:hover,.btn:hover{border-color:#49608f}.primary{background:#27436f;border-color:#3d639f}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px;margin:16px 0}
+.kpi{text-align:left;padding:14px}.kpi b{font-size:25px;display:block}.kpi span{color:var(--mut);font-size:12.5px}
+.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:620px}
+th,td{padding:8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}
+td button{padding:3px 8px;font-size:13px}.bar{height:10px;background:#0d1526;border-radius:6px;min-width:100px;overflow:hidden}.bar i{display:block;height:100%}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}.score{font-weight:750}.positive{color:var(--pos)}.negative{color:var(--neg)}.neutral{color:var(--neu)}
+.threadpick{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:10px;margin:14px 0}
+.threadpick button{text-align:left;min-height:92px}.threadpick button[aria-pressed="true"]{background:#27436f;border-color:var(--acc)}
+.threadpick b{display:block;margin-bottom:4px}.threadpick span{color:var(--mut);font-size:12.5px}
+.basis{border-left:3px solid var(--acc);padding:8px 12px;background:#1a2338;color:#d8e1f2;border-radius:0 10px 10px 0}
+.phase{margin:22px 0 8px;color:var(--acc);font-weight:750}.rail{position:relative;margin-left:10px;padding-left:24px;border-left:2px solid var(--line)}
+.rail .item:before{content:"";position:absolute;left:-32px;top:20px;width:12px;height:12px;border-radius:50%;background:var(--panel2);border:2px solid var(--acc)}
+.item{position:relative;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--neu);border-radius:13px;padding:14px 16px;margin:10px 0}
 .item.positive{border-left-color:var(--pos)}.item.negative{border-left-color:var(--neg)}
-.item .meta{color:var(--mut);font-size:12.5px}.item a{color:var(--ink);text-decoration:none;font-weight:600}
-.item a:hover{text-decoration:underline}.tag{display:inline-block;background:var(--card2);border:1px solid var(--line);
-border-radius:20px;padding:1px 8px;font-size:11.5px;margin:2px 3px 0 0;color:var(--mut)}
-.tag.bank-OCBC{color:#ffb3b5;border-color:var(--ocbc)}.tag.bank-DBS{color:#ffc4a3;border-color:var(--dbs)}
-.tag.bank-UOB{color:#b3d1ff;border-color:var(--uob)}
-.score{font-weight:700}.score.positive{color:var(--pos)}.score.negative{color:var(--neg)}.score.neutral{color:var(--neu)}
-#insights p,#insights li{color:#cfd7e6}#insights strong{color:var(--acc)}
-.legend{font-size:13px;color:var(--mut)}button{background:var(--card2);color:var(--ink);border:1px solid var(--line);
-border-radius:9px;padding:8px 14px;cursor:pointer}
-</style></head><body><div class="wrap">
-<h1>🏦 Bank Marketing Monitor</h1>
-<div class="sub">OCBC · DBS · UOB — news &amp; social sentiment, wealth products focus · <span id="window"></span></div>
-<div class="kpis" id="kpis"></div>
+.cite{display:flex;flex-wrap:wrap;gap:6px 10px;color:var(--mut);font-size:12.5px;margin-bottom:5px}
+.cite .src{color:#dbe5f7;font-weight:700}.badge{border:1px solid var(--line);border-radius:999px;padding:0 7px;background:var(--panel2)}
+.badge.pay{color:#ffd166;border-color:#80651f}.badge.inferred{color:#c4b5fd;border-color:#5b4a8a}
+.item h4{font-size:16px;margin:2px 0 6px;line-height:1.4}.item h4 a{color:var(--ink);text-decoration:none}.item h4 a:hover{text-decoration:underline}
+.excerpt{color:#c2cde0;margin:6px 0}.tags{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.tag{font-size:11.5px;color:var(--mut);border:1px solid var(--line);border-radius:999px;padding:1px 8px;background:#111a2d}
+.tag.OCBC{color:#ffb3b5;border-color:var(--ocbc)}.tag.DBS{color:#ffc4a3;border-color:var(--dbs)}.tag.UOB{color:#b3d1ff;border-color:var(--uob)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.actions .btn,.actions button{font-size:13px;padding:6px 10px}
+details{margin-top:9px}summary{cursor:pointer;color:#b9cdf0;font-size:13.5px}.why{background:#10182b;border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-top:8px;color:#c7d2e8;font-size:13.5px}
+.related{margin:8px 0 0 14px;border-left:2px dashed #49608f;padding-left:14px}.related .item{background:#121b30}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:8px;margin:14px 0}
+select,input{width:100%;background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit}
+label{font-size:12.5px;color:var(--mut);display:grid;gap:4px}
+dialog#drawer{width:min(860px,96vw);max-height:92vh;border:1px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);padding:0}
+dialog::backdrop{background:rgba(0,0,0,.68)}.drawerhead{position:sticky;top:0;background:var(--bg);z-index:2;display:flex;justify-content:space-between;gap:16px;align-items:start;padding:18px 20px 10px;border-bottom:1px solid var(--line)}
+.drawerbody{padding:8px 20px 24px}.crumb{color:var(--mut);font-size:12.5px}
+.chart{width:100%;height:auto;min-width:560px}.chartwrap{overflow-x:auto}.clickable{cursor:pointer}.clickable:hover{opacity:.78}
+.legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--mut);font-size:13px;margin-top:8px}
+.gap{border-color:#6b4d1f;background:#1d1a25}.ok{border-color:#245c46}.strategy ol{padding-left:22px}.strategy li{margin:14px 0;color:#d3dcee}
+footer{border-top:1px solid var(--line);margin-top:50px;padding-top:20px;color:var(--mut)}
+@media(max-width:640px){.wrap{padding:16px 12px 56px}h2{font-size:22px}.brand h1{font-size:18px}.brand .win{width:100%}
+section{scroll-margin-top:132px}.card{padding:14px}.item{padding:13px}.rail{margin-left:4px;padding-left:18px}.rail .item:before{left:-26px}
+dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radius:18px 18px 0 0;margin:auto auto 0}.drawerbody{padding:6px 12px 24px}}
+</style></head><body>
+<a class="skip" href="#overview">Skip to executive overview</a>
+<header class="top"><div class="topin">
+ <div class="brand"><h1>Bank Marketing Monitor</h1><span class="win">OCBC · DBS · UOB · <span id="window"></span> · every claim cited</span></div>
+ <nav class="sections" aria-label="Report sections">
+  <a href="#overview">Overview</a><a href="#connections">Connections</a><a href="#banks">Banks compared</a>
+  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
+ </nav></div></header>
+<main class="wrap">
+<section id="overview"><div class="eyebrow">Executive overview</div>
+<h2>The five things that matter</h2>
+<p class="takeaway">Verdicts first. Every number below opens the exact cited posts and articles behind it — no number is more than two clicks from its source.</p>
+<div class="grid g5" id="verdicts"></div>
+<div class="kpis" id="kpis" aria-label="Key figures, click to audit"></div>
+<div class="card"><h3>Attention over time</h3>
+<p class="takeaway">Weekly volume (bars) and mean sentiment (line). Earnings week and the OCBC 360 week are the two attention spikes — click any week to read what drove it.</p>
+<div class="chartwrap" id="weekly"></div><div class="legend" id="weeklyLegend"></div></div>
+</section>
 
-<h2>Share of voice &amp; sentiment by bank</h2>
-<div class="card" id="sov"></div>
+<section id="connections"><div class="eyebrow">See connections</div>
+<h2>Stories, not just posts</h2>
+<p class="takeaway">Threads link a move to its coverage, reframing and reaction in date order. Links are <span class="badge inferred">inferred</span> from shared bank/topic/keywords and timing — the basis is stated on each thread, and every node is a cited source.</p>
+<div class="threadpick" id="threadPick" role="group" aria-label="Choose a story thread"></div>
+<div id="threadView"></div>
+<h3 style="margin-top:30px">Competitor moves: did OCBC answer?</h3>
+<p class="takeaway">A response means a matching OCBC item in this dataset within the stated window. “No answer found” means none in the collected feed — not proof none existed.</p>
+<div class="grid g2" id="gaps"></div>
+<div class="card"><h3>Do campaigns precede complaints?</h3><p class="takeaway" id="corrTake"></p><div id="corr"></div></div>
+</section>
 
-<h2>Monthly sentiment trend <span class="legend">(mean lexicon score, −1…+1; Sep &amp; Dec are partial months)</span></h2>
-<div class="card" id="trend"></div>
+<section id="banks"><div class="eyebrow">Banks compared</div>
+<h2>Voice vs. sentiment</h2>
+<p class="takeaway">DBS is talked about most; OCBC is liked most. Click any bank, month or cell to audit the cited items behind it.</p>
+<div class="card tablewrap" id="sov"></div>
+<div class="card"><h3>Monthly sentiment — all coverage</h3><p class="takeaway">Market-price headlines drag the line; September and December are partial months. Click a point for that bank-month’s sources.</p>
+<div class="chartwrap" id="trend"></div><div class="legend" id="trendLegend"></div></div>
+<div class="card"><h3>Monthly sentiment — product &amp; service only</h3><p class="takeaway">With market noise removed, the customer story is positive for all three banks and improves into December.</p>
+<div class="chartwrap" id="pstrend"></div><div class="legend" id="psLegend"></div></div>
+</section>
 
-<h2>Product/service sentiment only <span class="legend">(market-price noise removed)</span></h2>
-<div class="card" id="pstrend"></div>
+<section id="timeline"><div class="eyebrow">Timeline</div>
+<h2>Every post and article, cited</h2>
+<p class="takeaway">Newest first. Each card names its source and date, links to the original, flags paywalls, and can explain its sentiment score and show related items.</p>
+<form class="filters" id="filters">
+<label>Bank<select id="fBank"><option value="">All banks</option><option>OCBC</option><option>DBS</option><option>UOB</option></select></label>
+<label>Sentiment<select id="fSent"><option value="">All sentiment</option><option>positive</option><option>neutral</option><option>negative</option></select></label>
+<label>Type<select id="fType"><option value="">All types</option></select></label>
+<label>Topic<select id="fTopic"><option value="">All topics</option></select></label>
+<label>Month<select id="fMonth"><option value="">All months</option></select></label>
+<label>Search<input id="fQ" type="search" placeholder="360, gold, scam, source…"></label>
+</form>
+<p class="mut" id="count" aria-live="polite"></p><div id="list"></div>
+<button id="more" class="primary">Show more cited items</button>
+</section>
 
-<h2>Topics</h2><div class="card" id="topics"></div>
+<section id="topics"><div class="eyebrow">Topics &amp; products</div>
+<h2>Where each bank wins or loses</h2>
+<p class="takeaway">Topic cells are buttons: one click opens the cited evidence for that bank-topic combination.</p>
+<div class="card tablewrap" id="topicsTable"></div>
+<h3 style="margin-top:26px">Savings-account front line</h3>
+<p class="takeaway">OCBC 360 vs DBS Multiplier vs UOB One, matched by product name in title/excerpt or product tags. Sparse tagging means this is a coverage comparison, not a rate comparison.</p>
+<div class="grid g3" id="products"></div>
+</section>
 
-<h2>Insights &amp; content-marketing strategy for OCBC</h2>
-<div class="card" id="insights"></div>
+<section id="strategy"><div class="eyebrow">Strategy for OCBC</div>
+<h2>What to do next</h2>
+<p class="takeaway">Each recommendation carries its evidence button. If a claim cannot be traced to cited items, it does not belong here.</p>
+<div class="card strategy" id="strategyList"></div>
+<details class="card"><summary><strong>Full written analysis</strong> — insights, dot-connecting and coverage honesty</summary><div id="insights"></div></details>
+</section>
 
-<h2>Chronological timeline</h2>
-<div class="filters">
-<select id="fBank"><option value="">All banks</option><option>OCBC</option><option>DBS</option><option>UOB</option></select>
-<select id="fSent"><option value="">All sentiment</option><option>positive</option><option>neutral</option><option>negative</option></select>
-<select id="fType"><option value="">All types</option></select>
-<select id="fTopic"><option value="">All topics</option></select>
-<select id="fMonth"><option value="">All months</option></select>
-<input id="fQ" placeholder="Search title / source / product…">
-</div>
-<div class="sub" id="count"></div><div id="list"></div>
-<button id="more">Show more</button>
-<p class="sub" style="margin-top:28px">Sentiment: reproducible lexicon scorer (scripts/sentiment.py) — directional, not ground truth.
-Sources &amp; limits documented in README. Generated by scripts/build_web.py.</p>
-</div>
+<section id="method"><div class="eyebrow">Method &amp; sources</div>
+<h2>How to trust — and challenge — this page</h2>
+<div class="card" id="methodCard"></div>
+</section>
+<footer>Generated by <code>scripts/build_web.py</code> from <code>data/items.json</code>. Raw feed provenance (collector, raw file, retrieved date) is shown on every item under “Why this score / provenance”.</footer>
+</main>
+
+<dialog id="drawer" aria-labelledby="drawerTitle">
+ <div class="drawerhead"><div><div class="crumb">Evidence drawer · cited sources</div><h3 id="drawerTitle"></h3><p class="mut small" id="drawerSub"></p></div>
+ <button id="drawerClose" aria-label="Close evidence drawer">Close ✕</button></div>
+ <div class="drawerbody" id="drawerBody"></div>
+</dialog>
+
 <script>
 const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__;
-const BC={OCBC:'#e5484d',DBS:'#f76b15',UOB:'#4c8dff'};
-const esc=s=>(s||'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-document.getElementById('window').textContent=ITEMS[0].date+' → '+ITEMS[ITEMS.length-1].date;
-const types=Object.entries(S.by_type).map(([k,v])=>k+' '+v).join(' · ');
-document.getElementById('kpis').innerHTML=
- [['Items tracked',S.total],['OCBC share of voice',S.banks.OCBC.share_of_voice_pct+'%'],
-  ['OCBC mean sentiment',S.banks.OCBC.overall.mean],['News / press / social / review',S.by_type.news+' / '+(S.by_type['press-release']||0)+' / '+(S.by_type.social||0)+' / '+(S.by_type.review||0)]]
- .map(([k,v])=>`<div class="kpi"><b>${v}</b><span>${k}</span></div>`).join('');
-document.getElementById('sov').innerHTML='<table><tr><th>Bank</th><th>Items</th><th>Share of voice</th><th></th><th>Mean</th><th>Pos</th><th>Neu</th><th>Neg</th></tr>'+
- ['OCBC','DBS','UOB'].map(b=>{const s=S.banks[b];return `<tr><td><span class="dot" style="background:${BC[b]}"></span><b>${b}</b></td>
- <td>${s.overall.n}</td><td>${s.share_of_voice_pct}%</td>
- <td><div class="bar"><i style="width:${s.share_of_voice_pct*2.2}%;background:${BC[b]}"></i></div></td>
- <td class="score ${s.overall.mean>=0.15?'positive':s.overall.mean<=-0.15?'negative':'neutral'}">${s.overall.mean}</td>
- <td>${s.overall.pos}</td><td>${s.overall.neu}</td><td>${s.overall.neg}</td></tr>`}).join('')+'</table>';
-function chart(series,title){ // series: {bank:{month:{mean,n}}}
- const months=S.months,W=760,H=240,P=44;
- const xs=i=>P+i*(W-2*P)/Math.max(1,months.length-1), ys=v=>H/2-v*(H/2-26)/0.35;
- let g=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;min-width:520px">`;
- g+=`<line x1="${P}" y1="${ys(0)}" x2="${W-P}" y2="${ys(0)}" stroke="#2a3550"/>`;
- [-0.3,-0.15,0.15,0.3].forEach(v=>{g+=`<line x1="${P}" y1="${ys(v)}" x2="${W-P}" y2="${ys(v)}" stroke="#1d2639"/>
- <text x="4" y="${ys(v)+4}" fill="#93a0b8" font-size="11">${v}</text>`});
- months.forEach((m,i)=>{g+=`<text x="${xs(i)-18}" y="${H-8}" fill="#93a0b8" font-size="12">${m}</text>`});
- for(const b of ['OCBC','DBS','UOB']){
-  const pts=months.map((m,i)=>series[b][m]&&series[b][m].mean!==null?[xs(i),ys(series[b][m].mean),series[b][m]]:null).filter(Boolean);
-  g+=`<polyline fill="none" stroke="${BC[b]}" stroke-width="2.5" points="${pts.map(p=>p[0]+','+p[1]).join(' ')}"/>`;
-  pts.forEach(p=>{g+=`<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="${BC[b]}"><title>${b} mean ${p[2].mean} n=${p[2].n}</title></circle>
-  <text x="${p[0]-12}" y="${p[1]-9}" fill="${BC[b]}" font-size="11.5">${p[2].mean}</text>`});}
- return g+'</svg><div class="legend">'+['OCBC','DBS','UOB'].map(b=>`<span class="dot" style="background:${BC[b]}"></span>${b}`).join(' &nbsp; ')+'</div>';
+const BANKS=['OCBC','DBS','UOB'], BC={OCBC:'#ff5a5f',DBS:'#ff8a3d',UOB:'#5ea0ff'};
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mean=a=>a.length?a.reduce((x,i)=>x+i.sentiment.score,0)/a.length:null;
+const fmt=v=>v===null?'—':(v>0?'+':'')+v.toFixed(3);
+const byDate=(a,b)=>a.date<b.date?-1:a.date>b.date?1:0;
+const text=i=>(i.title+' '+i.excerpt+' '+i.products.join(' ')).toLowerCase();
+const cleanSource=s=>s.replace(/ - Singapore.*$/,'').replace(/ - Growbeansprout\.com$/,'');
+const isGoogle=i=>i.url.includes('news.google.com');
+$('window').textContent=ITEMS[0].date+' → '+ITEMS[ITEMS.length-1].date;
+
+/* ---------- cited item card (used everywhere) ---------- */
+function itemCard(i,compact=false){
+ const s=i.sentiment, pay=i.paywalled===true?'<span class="badge pay">Paywalled — preview only</span>':'';
+ const via=isGoogle(i)?'<span class="badge">via Google News</span>':'<span class="badge">direct link</span>';
+ const eng=i.engagement?Object.entries(i.engagement).filter(([,v])=>v!==null).map(([k,v])=>k+' '+v).join(' · '):'';
+ const why=s.rationale&&s.rationale.length
+   ?s.rationale.map(r=>`<code>${esc(r.term)}</code> (${r.weight>0?'+':''}${r.weight})`).join(', ')
+   :'No lexicon terms matched — scored neutral by default.';
+ return `<article class="item ${s.label}" data-id="${esc(i.id)}">
+  <div class="cite"><span class="src">${esc(cleanSource(i.source))}</span><time datetime="${i.date}">${i.date}</time>
+   <span class="badge">${esc(i.type)}</span>${pay}${via}
+   <span class="score ${s.label}">${s.label} ${fmt(s.score)}</span><span>${esc(s.dimension)}</span>${eng?`<span>${esc(eng)}</span>`:''}</div>
+  <h4><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a></h4>
+  ${!compact&&i.excerpt&&i.excerpt!==i.title?`<p class="excerpt">${esc(i.excerpt.slice(0,340))}${i.excerpt.length>340?'…':''}</p>`:''}
+  <div class="tags">${i.bank.map(b=>`<span class="tag ${b}">${b}</span>`).join('')}
+   ${i.topics.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}${i.products.slice(0,5).map(p=>`<span class="tag">${esc(p)}</span>`).join('')}</div>
+  <div class="actions"><a class="btn" href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">Read original ↗</a>
+   <button type="button" data-related="${esc(i.id)}">Related items</button></div>
+  <details><summary>Why this score / provenance</summary><div class="why">
+   Lexicon terms: ${why}<br>Source as collected: ${esc(i.source)}${i.author?' · author '+esc(i.author):''}<br>
+   Retrieved ${esc(i.retrieved_at)} · raw file <code>${esc(i._raw_file)}</code>${i.collector?' · '+esc(i.collector):''}
+   ${i.paywalled===null?'<br>Paywall status unknown for this RSS item.':''}</div></details>
+  <div class="related" hidden></div></article>`;
 }
-document.getElementById('trend').innerHTML=chart(Object.fromEntries(['OCBC','DBS','UOB'].map(b=>[b,S.banks[b].by_month])));
-document.getElementById('pstrend').innerHTML=chart(S.product_service_by_bank_month);
-document.getElementById('topics').innerHTML='<table><tr><th>Topic</th><th>Items</th><th>Mean</th><th>OCBC n/mean</th><th>DBS n/mean</th><th>UOB n/mean</th></tr>'+
- Object.entries(S.topics).sort((a,b)=>b[1].n-a[1].n).map(([t,s])=>`<tr><td>${t}</td><td>${s.n}</td><td>${s.mean}</td>`+
- ['OCBC','DBS','UOB'].map(b=>`<td>${s.by_bank[b].n} / ${s.by_bank[b].mean??'—'}</td>`).join('')+'</tr>').join('')+'</table>';
-// tiny markdown renderer (headings, bold, lists, paragraphs)
-document.getElementById('insights').innerHTML=INSIGHTS.split('\n').map(l=>{
+function relatedItems(i){
+ const t=new Date(i.date+'T00:00:00Z').getTime();
+ return ITEMS.filter(x=>x.id!==i.id&&Math.abs(new Date(x.date+'T00:00:00Z')-t)<=7*864e5)
+  .map(x=>({x,score:x.topics.filter(t=>i.topics.includes(t)).length*2+x.bank.filter(b=>i.bank.includes(b)).length
+        +x.products.filter(p=>i.products.includes(p)).length*2}))
+  .filter(r=>r.score>=3).sort((a,b)=>b.score-a.score||byDate(a.x,b.x)).slice(0,5);
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-related]'); if(!b)return;
+ const card=b.closest('.item'), box=card.querySelector('.related'), item=ITEMS.find(i=>i.id===b.dataset.related);
+ if(!box.hidden){box.hidden=true;b.textContent='Related items';return}
+ const rel=relatedItems(item);
+ box.innerHTML='<p class="small mut"><span class="badge inferred">inferred</span> Same bank/topic/product within ±7 days; basis shown by shared tags.</p>'+
+  (rel.length?rel.map(r=>itemCard(r.x,true)).join(''):'<p class="mut">No related items in this dataset.</p>');
+ box.hidden=false;b.textContent='Hide related';
+});
+
+/* ---------- evidence drawer: every aggregate drills here ---------- */
+let lastFocus=null;
+function openEvidence(title,items,sub=''){
+ lastFocus=document.activeElement;
+ const sorted=items.slice().sort((a,b)=>byDate(b,a));
+ $('drawerTitle').textContent=title;
+ $('drawerSub').textContent=(sub?sub+' · ':'')+sorted.length+' cited items, newest first'+(sorted.length>100?' (showing 100)':'');
+ $('drawerBody').innerHTML=sorted.length?sorted.slice(0,100).map(i=>itemCard(i)).join(''):'<p class="mut">No items match in this dataset.</p>';
+ const d=$('drawer'); if(!d.open)d.showModal(); $('drawerClose').focus();
+}
+$('drawerClose').onclick=()=>{$('drawer').close();lastFocus&&lastFocus.focus()};
+$('drawer').addEventListener('click',e=>{if(e.target===$('drawer'))$('drawerClose').click()});
+const evBtn=(label,title,items,sub)=>`<button type="button" class="evidence" data-title="${esc(title)}" data-sub="${esc(sub||'')}" data-ids="${items.map(i=>i.id).join(',')}">${label}</button>`;
+document.addEventListener('click',e=>{
+ const b=e.target.closest('.evidence'); if(!b)return;
+ const ids=new Set(b.dataset.ids.split(',').filter(Boolean));
+ openEvidence(b.dataset.title,ITEMS.filter(i=>ids.has(i.id)),b.dataset.sub);
+});
+
+/* ---------- query helpers ---------- */
+const q=({bank,topic,type,month,dim,from,to,re}={})=>ITEMS.filter(i=>
+ (!bank||i.bank.includes(bank))&&(!topic||i.topics.includes(topic))&&(!type||i.type===type)
+ &&(!month||i.date.startsWith(month))&&(!dim||i.sentiment.dimension===dim)
+ &&(!from||i.date>=from)&&(!to||i.date<=to)&&(!re||re.test(text(i))));
+const bankItems=b=>q({bank:b});
+const sov=b=>{const total=BANKS.reduce((n,x)=>n+bankItems(x).length,0);return bankItems(b).length/total*100};
+
+/* ---------- executive verdicts ---------- */
+const wealth=b=>q({bank:b,topic:'wealth-products'});
+const scams=q({topic:'scams-security'});
+const ocbcDecPS=q({bank:'OCBC',dim:'product-service',month:'2026-12'});
+const thread360=q({from:'2026-11-30',to:'2026-12-11',re:/ocbc 360|360 account/});
+const verdicts=[
+ {n:'DBS loudest, OCBC liked most',big:sov('DBS').toFixed(1)+'% vs '+fmt(mean(bankItems('OCBC'))),
+  p:`DBS share of voice is highest, but OCBC mean sentiment (${fmt(mean(bankItems('OCBC')))}) beats DBS (${fmt(mean(bankItems('DBS')))}) and UOB (${fmt(mean(bankItems('UOB')))}).`,
+  items:ITEMS.filter(i=>i.bank.length),t:'All bank-tagged coverage'},
+ {n:'Customers are happier than headlines',big:fmt(mean(ocbcDecPS)),
+  p:`OCBC product/service sentiment in December — its best month — while market coverage was dominated by the bank selloff.`,
+  items:ocbcDecPS,t:'OCBC product/service items, Dec 2026'},
+ {n:'360 won attention, then got reframed',big:thread360.length+' items',
+  p:'The 30 Nov OCBC 360 rise to 5.25% spiked coverage; within 48 hours explainers centred the realistic ~2.75% stack.',
+  items:thread360,t:'OCBC 360 thread, 30 Nov–11 Dec'},
+ {n:'Wealth voice gap',big:wealth('DBS').length+' vs '+wealth('OCBC').length,
+  p:`DBS wealth-products items vs OCBC, despite OCBC wealth sentiment ${fmt(mean(wealth('OCBC')))} vs DBS ${fmt(mean(wealth('DBS')))}. Quality story, volume gap.`,
+  items:q({topic:'wealth-products'}),t:'Wealth-products coverage by bank'},
+ {n:'Nobody owns protection',big:fmt(mean(scams)),
+  p:`Scams/security is the most negative topic (${scams.length} items). OCBC is least negative — headroom to claim “we protect your money”.`,
+  items:scams,t:'Scams & security coverage'}];
+$('verdicts').innerHTML=verdicts.map(v=>`<article class="card verdict"><div class="eyebrow">${esc(v.n)}</div>
+ <div class="num">${esc(v.big)}</div><p>${esc(v.p)}</p>${evBtn('See cited evidence →',v.t,v.items)}</article>`).join('');
+const direct=ITEMS.filter(i=>!isGoogle(i)).length;
+$('kpis').innerHTML=[
+ ['Items tracked',ITEMS.length,ITEMS,'Every collected item'],['OCBC share of voice',sov('OCBC').toFixed(1)+'%',bankItems('OCBC'),'OCBC coverage'],
+ ['OCBC mean sentiment',fmt(mean(bankItems('OCBC'))),bankItems('OCBC'),'OCBC coverage'],
+ ['Social posts',q({type:'social'}).length,q({type:'social'}),'Social coverage'],
+ ['Direct source links',direct+' / '+ITEMS.length,ITEMS.filter(i=>!isGoogle(i)),'Items with direct (non-Google-News) URLs'],
+ ['Paywalled previews',ITEMS.filter(i=>i.paywalled===true).length,ITEMS.filter(i=>i.paywalled===true),'Paywalled items, labelled previews']]
+ .map(([k,v,items,t])=>`<button type="button" class="kpi evidence" data-title="${esc(t)}" data-ids="${items.map(i=>i.id).join(',')}"><b>${v}</b><span>${k} · audit →</span></button>`).join('');
+
+/* ---------- weekly attention chart ---------- */
+function weekStart(d){const x=new Date(d+'T00:00:00Z');x.setUTCDate(x.getUTCDate()-((x.getUTCDay()+6)%7));return x.toISOString().slice(0,10)}
+const weeks={};ITEMS.forEach(i=>{(weeks[weekStart(i.date)]??=[]).push(i)});
+const wkeys=Object.keys(weeks).sort(), maxN=Math.max(...wkeys.map(k=>weeks[k].length));
+(function(){
+ const W=980,H=260,P=46,bw=(W-2*P)/wkeys.length;
+ const y=v=>118-v*260; let g=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Weekly volume and sentiment chart">`;
+ g+=`<line x1="${P}" y1="${y(0)}" x2="${W-P}" y2="${y(0)}" stroke="#2a3757"/>`;
+ wkeys.forEach((k,idx)=>{const items=weeks[k],m=mean(items),x=P+idx*bw;
+  g+=`<g class="clickable evidence" data-title="Week of ${k}" data-sub="${items.length} items · mean ${fmt(m)}" data-ids="${items.map(i=>i.id).join(',')}" tabindex="0" role="button" aria-label="Week of ${k}, ${items.length} items">
+   <rect x="${x+3}" y="${210-items.length/maxN*150}" width="${bw-6}" height="${items.length/maxN*150}" rx="4" fill="#31466e"/>
+   <text x="${x+bw/2}" y="${202-items.length/maxN*150}" fill="#c7d2e8" font-size="11" text-anchor="middle">${items.length}</text>
+   <text x="${x+bw/2}" y="232" fill="#9aa8c2" font-size="10.5" text-anchor="middle" transform="rotate(-28 ${x+bw/2} 232)">${k.slice(5)}</text></g>`});
+ g+=`<polyline fill="none" stroke="#ffd166" stroke-width="2.5" points="${wkeys.map((k,idx)=>`${P+idx*bw+bw/2},${y(mean(weeks[k]))}`).join(' ')}"/>`;
+ wkeys.forEach((k,idx)=>{g+=`<circle cx="${P+idx*bw+bw/2}" cy="${y(mean(weeks[k]))}" r="3.5" fill="#ffd166"><title>${k}: mean ${fmt(mean(weeks[k]))}</title></circle>`});
+ $('weekly').innerHTML=g+'</svg>';
+ $('weeklyLegend').innerHTML='<span>Bars = items that week (click to audit)</span><span style="color:#ffd166">Line = mean sentiment</span>';
+})();
+
+/* ---------- connection threads ---------- */
+const THREADS=[
+ {id:'360',name:'OCBC 360: launch → reframing',sub:'Rate headline, explainer caveat, social reaction',
+  basis:'Items matching “OCBC 360 / 360 account”, 30 Nov–11 Dec, grouped by date and type. Sequence is chronological; causation is inferred, not proven.',
+  items:()=>thread360,phase:i=>i.date==='2026-11-30'?'1 · Launch coverage':i.type==='social'?'3 · Social reaction':i.date<='2026-12-02'?'2 · Explainers & reframing':'4 · Comparison roundups'},
+ {id:'q3',name:'Q3 earnings week',sub:'UOB, then DBS miss, then OCBC beat',
+  basis:'Earnings/profit items 3–7 Nov. Bank order is by publication date in the feed.',
+  items:()=>q({from:'2026-11-03',to:'2026-11-07',re:/q3|3q|third-quarter|net profit/}),
+  phase:i=>i.date+' · '+(i.bank.join('+')||'Market')},
+ {id:'gold',name:'The gold race',sub:'DBS storage & surveys → OCBC vault → UOB bars',
+  basis:'Items matching “gold” across the window. Competitive sequence inferred from timing and shared topic.',
+  items:()=>q({re:/\bgold\b/}),phase:i=>i.date<'2026-11-24'?'1 · DBS sets the agenda':i.date<='2026-11-30'?'2 · OCBC answers with the vault':'3 · Retail translation'},
+ {id:'scams',name:'Protection: scams & recovery',sub:'Most negative topic, clearest white space',
+  basis:'All scams-security topic items, chronological. Ownership gap inferred from low volume + negative mean.',
+  items:()=>scams,phase:i=>i.sentiment.score>0?'Proof it can land positively':'The problem / enforcement'},
+ {id:'service',name:'Service trust: outages',sub:'OCBC one bad day vs DBS drip',
+  basis:'Outage/disruption items plus service-digital topic context. Compare frequency and sentiment, not just incidents.',
+  items:()=>q({re:/outage|disruption|restored after|digibank error/}),phase:i=>i.bank.join('+')||'Market'},
+ {id:'ai',name:'AI leadership voice',sub:'DBS/UOB framing vs OCBC defence',
+  basis:'AI items tagged strategy-leadership or matching AI leadership phrases. Voice gap inferred from counts and framing.',
+  items:()=>q({re:/ai lipstick|900m|900 million|ai assistant|ai agents|champions of ai|ai beyond/}),phase:i=>i.bank.join('+')||'Market'}];
+let activeThread='360';
+function renderThread(){
+ $('threadPick').innerHTML=THREADS.map(t=>`<button type="button" data-thread="${t.id}" aria-pressed="${t.id===activeThread}"><b>${esc(t.name)}</b><span>${esc(t.sub)} · ${t.items().length} cited items</span></button>`).join('');
+ const t=THREADS.find(x=>x.id===activeThread), items=t.items().slice().sort(byDate);
+ let html=`<div class="basis"><span class="badge inferred">inferred links</span> ${esc(t.basis)}</div>`;
+ let last='';
+ for(const i of items){const p=t.phase(i);if(p!==last){html+=`<div class="phase">${esc(p)}</div>`;last=p}
+  html+=`<div class="rail">${itemCard(i,true)}</div>`}
+ $('threadView').innerHTML=html||'<p class="mut">No items.</p>';
+}
+$('threadPick').addEventListener('click',e=>{const b=e.target.closest('[data-thread]');if(b){activeThread=b.dataset.thread;renderThread()}});
+renderThread();
+
+/* competitor-response gaps */
+const MOVES=[
+ {name:'DBS PayLah! Alipay/Weixin acceptance',date:'2026-11-12',move:q({bank:'DBS',re:/paylah.*alipay|alipay.*weixin/}),
+  resp:q({bank:'OCBC',from:'2026-11-13',to:'2026-12-17',re:/alipay|travel|multi-currency|zero.fx/}),
+  window:'13 Nov–17 Dec',basis:'OCBC travel / Alipay / multi-currency items after the DBS move.'},
+ {name:'UOB Secure Call Authentication',date:'2026-11-03',move:q({bank:'UOB',re:/secure call/}),
+  resp:q({bank:'OCBC',from:'2026-11-04',to:'2026-12-17',re:/scam/}),
+  window:'4 Nov–17 Dec',basis:'OCBC scam/protection items after UOB’s launch.'},
+ {name:'DBS gold-hub survey agenda',date:'2026-11-10',move:q({bank:'DBS',from:'2026-11-10',to:'2026-11-11',re:/gold/}),
+  resp:q({bank:'OCBC',from:'2026-11-11',to:'2026-12-17',re:/gold/}),
+  window:'11 Nov–17 Dec',basis:'OCBC gold items after DBS survey coverage (vault launch 26 Nov).'},
+ {name:'UOB S$900m AI value target',date:'2026-10-27',move:q({bank:'UOB',re:/900m|900 million/}),
+  resp:q({bank:'OCBC',from:'2026-10-28',to:'2026-12-17',re:/\bai\b|artificial intelligence/}),
+  window:'28 Oct–17 Dec',basis:'OCBC AI items after UOB target; judge framing, not just existence.'}];
+$('gaps').innerHTML=MOVES.map(m=>`<article class="card ${m.resp.length?'ok':'gap'}">
+ <div class="eyebrow">${m.resp.length?'Answered in feed':'No answer found in feed'}</div>
+ <h3>${esc(m.name)}</h3><p class="mut">${m.date} · response window ${m.window}. ${esc(m.basis)}</p>
+ <p><strong>${m.resp.length}</strong> matching OCBC item${m.resp.length===1?'':'s'} in window.</p>
+ <div class="actions">${evBtn('Competitor move →',m.name+' — move',m.move)}${evBtn('OCBC response →',m.name+' — OCBC response',m.resp)}</div></article>`).join('');
+
+/* campaign -> complaint correlation (weekly, labelled) */
+(function(){
+ const rows=wkeys.map((k,idx)=>{const next=wkeys[idx+1];
+  return {k,camp:weeks[k].filter(i=>i.topics.includes('campaigns-brand')).length,
+   neg:next?weeks[next].filter(i=>(i.topics.includes('service-digital')||i.topics.includes('fees-charges'))&&i.sentiment.label==='negative').length:null}});
+ const pairs=rows.filter(r=>r.neg!==null), mx=pairs.reduce((n,r)=>n+r.camp,0)/pairs.length, my=pairs.reduce((n,r)=>n+r.neg,0)/pairs.length;
+ const cov=pairs.reduce((n,r)=>n+(r.camp-mx)*(r.neg-my),0),
+  den=Math.sqrt(pairs.reduce((n,r)=>n+(r.camp-mx)**2,0)*pairs.reduce((n,r)=>n+(r.neg-my)**2,0));
+ const r=den?cov/den:0;
+ $('corrTake').textContent=`Weekly campaign volume vs next-week negative service/fees items: Pearson r = ${r.toFixed(2)} across ${pairs.length} week-pairs. Correlation only — small n, no causal claim. Click a week to inspect both sides.`;
+ $('corr').innerHTML='<div class="tablewrap"><table><tr><th>Week</th><th>Campaign items</th><th>Next-week negative service/fees</th><th>Evidence</th></tr>'+
+  pairs.map(row=>{const camp=weeks[row.k].filter(i=>i.topics.includes('campaigns-brand'));
+   const nk=wkeys[wkeys.indexOf(row.k)+1], neg=weeks[nk].filter(i=>(i.topics.includes('service-digital')||i.topics.includes('fees-charges'))&&i.sentiment.label==='negative');
+   return `<tr><td>${row.k}</td><td>${row.camp}</td><td>${row.neg}</td><td>${evBtn('Campaigns','Campaign items, week of '+row.k,camp)} ${evBtn('Complaints','Negative service/fees, week of '+nk,neg)}</td></tr>`}).join('')+'</table></div>';
+})();
+
+/* ---------- banks compared ---------- */
+$('sov').innerHTML='<table><tr><th>Bank</th><th>Items</th><th>Share of voice</th><th></th><th>Mean</th><th>Positive</th><th>Neutral</th><th>Negative</th><th>Audit</th></tr>'+
+ BANKS.map(b=>{const items=bankItems(b),m=mean(items);
+  return `<tr><td><span class="dot" style="background:${BC[b]}"></span><b>${b}</b></td><td>${items.length}</td><td>${sov(b).toFixed(1)}%</td>
+  <td><div class="bar"><i style="width:${sov(b)*2.2}%;background:${BC[b]}"></i></div></td>
+  <td class="score ${m>=.15?'positive':m<=-.15?'negative':'neutral'}">${fmt(m)}</td>
+  <td>${items.filter(i=>i.sentiment.label==='positive').length}</td><td>${items.filter(i=>i.sentiment.label==='neutral').length}</td>
+  <td>${items.filter(i=>i.sentiment.label==='negative').length}</td><td>${evBtn('Sources →',b+' coverage',items)}</td></tr>`}).join('')+'</table>';
+function lineChart(el,legendEl,filterFn){
+ const months=S.months,W=900,H=250,P=48,xs=i=>P+i*(W-2*P)/Math.max(1,months.length-1),ys=v=>H/2-v*(H/2-28)/.35;
+ let g=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Monthly sentiment by bank">`;
+ g+=`<line x1="${P}" y1="${ys(0)}" x2="${W-P}" y2="${ys(0)}" stroke="#2a3757"/>`;
+ [-.3,-.15,.15,.3].forEach(v=>{g+=`<line x1="${P}" y1="${ys(v)}" x2="${W-P}" y2="${ys(v)}" stroke="#1b2740"/><text x="5" y="${ys(v)+4}" fill="#9aa8c2" font-size="11">${v}</text>`});
+ months.forEach((m,i)=>{g+=`<text x="${xs(i)-20}" y="${H-8}" fill="#9aa8c2" font-size="12">${m}</text>`});
+ for(const b of BANKS){const pts=months.map((m,i)=>{const items=filterFn(b,m);return items.length?{x:xs(i),y:ys(mean(items)),m,items,mean:mean(items)}:null}).filter(Boolean);
+  g+=`<polyline fill="none" stroke="${BC[b]}" stroke-width="2.5" points="${pts.map(p=>p.x+','+p.y).join(' ')}"/>`;
+  pts.forEach(p=>{g+=`<g class="clickable evidence" data-title="${b} · ${p.m}" data-sub="mean ${fmt(p.mean)}" data-ids="${p.items.map(i=>i.id).join(',')}" tabindex="0" role="button" aria-label="${b} ${p.m} evidence">
+   <circle cx="${p.x}" cy="${p.y}" r="6" fill="${BC[b]}"><title>${b} ${p.m}: ${fmt(p.mean)} · ${p.items.length} items — click for sources</title></circle>
+   <text x="${p.x-14}" y="${p.y-11}" fill="${BC[b]}" font-size="11.5">${fmt(p.mean)}</text></g>`})}
+ $(el).innerHTML=g+'</svg>';
+ $(legendEl).innerHTML=BANKS.map(b=>`<span><span class="dot" style="background:${BC[b]}"></span>${b}</span>`).join('')+'<span>Click any point for cited sources</span>';
+}
+lineChart('trend','trendLegend',(b,m)=>q({bank:b,month:m}));
+lineChart('pstrend','psLegend',(b,m)=>q({bank:b,month:m,dim:'product-service'}));
+
+/* ---------- topics & products ---------- */
+const topicNames=[...new Set(ITEMS.flatMap(i=>i.topics))].sort((a,b)=>q({topic:b}).length-q({topic:a}).length);
+$('topicsTable').innerHTML='<table><tr><th>Topic</th><th>All</th><th>Mean</th>'+BANKS.map(b=>`<th>${b} n / mean</th>`).join('')+'</tr>'+
+ topicNames.map(t=>{const all=q({topic:t});
+  return `<tr><td><b>${esc(t)}</b></td><td>${evBtn(all.length,t+' — all banks',all)}</td><td>${fmt(mean(all))}</td>`+
+  BANKS.map(b=>{const items=q({topic:t,bank:b});return `<td>${items.length?evBtn(items.length+' / '+fmt(mean(items)),b+' · '+t,items):'0 / —'}</td>`}).join('')+'</tr>'}).join('')+'</table>';
+const PRODUCTS=[
+ {bank:'OCBC',name:'OCBC 360',re:/ocbc 360|360 account/},
+ {bank:'DBS',name:'DBS Multiplier',re:/multiplier/},
+ {bank:'UOB',name:'UOB One',re:/uob one/}];
+$('products').innerHTML=PRODUCTS.map(p=>{const items=q({re:p.re});
+ const latest=items.slice().sort((a,b)=>byDate(b,a)).slice(0,3);
+ return `<article class="card"><div class="eyebrow" style="color:${BC[p.bank]}">${p.bank}</div><h3>${p.name}</h3>
+ <p><strong>${items.length}</strong> matched items · mean <span class="score ${mean(items)>=.15?'positive':mean(items)<=-.15?'negative':'neutral'}">${fmt(mean(items))}</span>
+ · social ${items.filter(i=>i.type==='social').length}</p>
+ ${latest.map(i=>itemCard(i,true)).join('')}
+ <div class="actions">${evBtn('All matched sources →',p.name+' coverage',items,'Matched by product name in title/excerpt/tags')}</div></article>`}).join('');
+
+/* ---------- strategy with evidence ---------- */
+const STRAT=[
+ ['Own the 360 explainer layer','Publish the honest calculator and monthly rate-check series so comparison sites cite OCBC instead of correcting it. The 2.75% caveat becomes OCBC content, not a gotcha.',thread360,'OCBC 360 thread'],
+ ['Close the wealth volume gap with proof','Two substantive wealth pieces a month: Premier Private Client outcomes, gold-vault retail translation, HK wealth story for SG clients. Fewer, deeper, Instagram-first.',q({topic:'wealth-products'}),'Wealth-products evidence'],
+ ['Claim the protection position','Scam-recovery stories, “how we stopped it” explainers, senior digital safety. Largest sentiment headroom; nobody owns it.',scams,'Scams & protection evidence'],
+ ['Answer competitor moves in-cycle','Pre-build response templates for earnings, travel and cards launch weeks. The PayLah! Alipay move had no matching OCBC item in-window.',MOVES[0].move.concat(MOVES[0].resp),'PayLah! move and OCBC response check'],
+ ['Give the CEO a wealth/AI voice','One flagship interview or essay per quarter connecting AI to advice quality and fraud defence, pitched against DBS/UOB leadership framing.',q({topic:'strategy-leadership'}),'Strategy & leadership evidence'],
+ ['Schedule hero content into spike weeks','Earnings and rate-change weeks concentrate attention; saver content lands best when market headlines are worst.',q({from:'2026-11-30',to:'2026-12-06'}),'360 week evidence']];
+$('strategyList').innerHTML='<ol>'+STRAT.map(([h,p,items,t])=>`<li><strong>${esc(h)}.</strong> ${esc(p)}<div class="actions">${evBtn('Evidence →',t,items)}</div></li>`).join('')+'</ol>';
+$('insights').innerHTML=INSIGHTS.split('\n').map(l=>{
  l=esc(l).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/`(.+?)`/g,'<code>$1</code>');
- if(l.startsWith('### '))return '<h3>'+l.slice(4)+'</h3>';
- if(l.startsWith('## '))return '<h3>'+l.slice(3)+'</h3>';
- if(l.startsWith('# '))return '<h3>'+l.slice(2)+'</h3>';
+ if(/^#{1,3} /.test(l))return '<h3>'+l.replace(/^#{1,3} /,'')+'</h3>';
  if(l.startsWith('- '))return '<li>'+l.slice(2)+'</li>';
  if(/^\d+\. /.test(l))return '<li>'+l.replace(/^\d+\. /,'')+'</li>';
  return l.trim()?'<p>'+l+'</p>':''}).join('');
-// timeline
-const F={bank:'',sent:'',type:'',topic:'',month:'',q:'',shown:60};
-const fill=(id,vals)=>{document.getElementById(id).innerHTML+=vals.map(v=>`<option>${v}</option>`).join('')};
-fill('fType',[...new Set(ITEMS.map(i=>i.type))]);fill('fTopic',[...new Set(ITEMS.flatMap(i=>i.topics))].sort());
-fill('fMonth',S.months);
+
+/* ---------- method ---------- */
+$('methodCard').innerHTML=`
+<p><strong>Coverage.</strong> ${ITEMS.length} items, ${ITEMS[0].date} → ${ITEMS[ITEMS.length-1].date}: ${Object.entries(S.by_type).map(([k,v])=>k+' '+v).join(' · ')}.
+${direct} items link directly to the publisher; ${ITEMS.length-direct} link via Google News RSS and are labelled as such.
+${ITEMS.filter(i=>i.paywalled===true).length} items are flagged paywalled previews; RSS paywall status is unknown and stated per item. No paywall was bypassed.</p>
+<p><strong>Sentiment.</strong> Reproducible lexicon scorer (<code>scripts/sentiment.py</code>), directional not ground truth, English-only.
+Each item shows its matched terms under “Why this score”. Market, product/service and corporate dimensions are separated so share-price noise does not masquerade as customer sentiment.</p>
+<p><strong>Connections.</strong> Threads and related items are inferred from shared bank/topic/product tags, keywords and timing; each thread states its basis.
+Competitor “no answer” means no matching item in this collected feed within the window. Correlation is not causation.</p>
+<p><strong>Limits.</strong> Social is ${q({type:'social'}).length} curated posts (no X route); social excerpts from search are summaries except official Instagram posts.
+Engagement is shown only where genuinely collected (${ITEMS.filter(i=>i.engagement).length} items). September and December are partial months.
+Product matching by name is sparse-tagging-limited. Raw files and collector provenance are on every item.</p>
+<p>${evBtn('Audit all '+ITEMS.length+' cited items →','All collected items',ITEMS)}</p>`;
+
+/* ---------- timeline filters ---------- */
+const F={bank:'',sent:'',type:'',topic:'',month:'',q:'',shown:40};
+const fill=(id,vals)=>{$(id).innerHTML+=vals.map(v=>`<option>${esc(v)}</option>`).join('')};
+fill('fType',[...new Set(ITEMS.map(i=>i.type))].sort());fill('fTopic',topicNames);fill('fMonth',S.months);
 function render(){
  const list=ITEMS.filter(i=>(!F.bank||i.bank.includes(F.bank))&&(!F.sent||i.sentiment.label===F.sent)
   &&(!F.type||i.type===F.type)&&(!F.topic||i.topics.includes(F.topic))&&(!F.month||i.date.startsWith(F.month))
-  &&(!F.q||(i.title+' '+i.source+' '+i.products.join(' ')).toLowerCase().includes(F.q))).slice().reverse();
- document.getElementById('count').textContent=list.length+' items (newest first)';
- document.getElementById('list').innerHTML=list.slice(0,F.shown).map(i=>`<div class="item ${i.sentiment.label}">
-  <div class="meta">${i.date} · ${esc(i.source)} · ${i.type} · <span class="score ${i.sentiment.label}">${i.sentiment.label} ${i.sentiment.score}</span> · ${i.sentiment.dimension}</div>
-  <a href="${esc(i.url||'#')}" target="_blank" rel="noopener">${esc(i.title)}</a>
-  <div>${i.bank.map(b=>`<span class="tag bank-${b}">${b}</span>`).join('')}${i.products.map(p=>`<span class="tag">${p}</span>`).join('')}${i.topics.map(p=>`<span class="tag">${p}</span>`).join('')}</div>
-  ${i.excerpt&&i.excerpt!==i.title?`<div class="sub">${esc(i.excerpt.slice(0,300))}</div>`:''}</div>`).join('');
- document.getElementById('more').style.display=list.length>F.shown?'':'none';
+  &&(!F.q||text(i).includes(F.q)||i.source.toLowerCase().includes(F.q))).slice().sort((a,b)=>byDate(b,a));
+ $('count').textContent=list.length+' cited items match (newest first)';
+ $('list').innerHTML=list.slice(0,F.shown).map(i=>itemCard(i)).join('')||'<p class="mut">No items match. Clear a filter or search.</p>';
+ $('more').style.display=list.length>F.shown?'':'none';
 }
 [['fBank','bank'],['fSent','sent'],['fType','type'],['fTopic','topic'],['fMonth','month']].forEach(([id,k])=>
- document.getElementById(id).onchange=e=>{F[k]=e.target.value;F.shown=60;render()});
-document.getElementById('fQ').oninput=e=>{F.q=e.target.value.toLowerCase();F.shown=60;render()};
-document.getElementById('more').onclick=()=>{F.shown+=60;render()};
+ $(id).addEventListener('change',e=>{F[k]=e.target.value;F.shown=40;render()}));
+$('fQ').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();F.shown=40;render()});
+$('filters').addEventListener('submit',e=>e.preventDefault());
+$('more').onclick=()=>{F.shown+=40;render()};
 render();
+
+/* nav active state + keyboard activation for SVG evidence points */
+const navLinks=[...document.querySelectorAll('nav.sections a')];
+document.querySelectorAll('main section').forEach(s=>new IntersectionObserver(es=>es.forEach(en=>{
+ if(en.isIntersecting)navLinks.forEach(a=>a.classList.toggle('active',a.hash==='#'+en.target.id))}),
+ {rootMargin:'-25% 0px -65%'}).observe(s));
+document.addEventListener('keydown',e=>{
+ if((e.key==='Enter'||e.key===' ')&&e.target.classList?.contains('evidence')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+});
 </script></body></html>

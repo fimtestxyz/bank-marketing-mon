@@ -35,7 +35,7 @@ re-run ingest → analyse → build_web.
 | Sentiment | `scripts/sentiment.py` | lexicon score + label + dimension + rationale per item |
 | Analyse | `scripts/analyse.py` | `analysis/summary.json` — trends, share of voice, topics, weekly spikes |
 | Insights | `analysis/insights.md` | dot-connecting analysis + OCBC strategy (human/agent-written, evidence-traced) |
-| Web UI | `scripts/build_web.py` + `web/template.html` | `web/index.html` — timeline with filters, trend charts, topics, strategy |
+| Web UI | `scripts/build_web.py` + `web/template.html` | `web/index.html` — director UI: executive verdicts, connection threads, competitor-response gaps, banks compared, cited timeline with filters, topics/products, strategy; every aggregate drills to cited source items |
 
 Item schema: `id, date, bank[], products[], topics[], source, title, excerpt, url,
 type (news|press-release|review|social|forum), paywalled, retrieved_at, engagement,
