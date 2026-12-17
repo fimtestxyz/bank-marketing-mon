@@ -69,6 +69,16 @@ dialog::backdrop{background:rgba(22,32,46,.45)}.drawerhead{position:sticky;top:0
 .legend{display:flex;flex-wrap:wrap;gap:14px;color:var(--mut);font-size:13px;margin-top:8px}
 .gap{border-color:#e3c07a;background:#fffaf0}.ok{border-color:#9fd3bd}.strategy ol{padding-left:22px}.strategy li{margin:14px 0;color:#26364c}
 footer{border-top:1px solid var(--line);margin-top:50px;padding-top:20px;color:var(--mut)}
+.heat{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.month{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;text-align:left;width:100%}
+.month b{font-size:16px}.month .n{font-size:24px;font-weight:800}
+.pill{display:inline-block;border-radius:999px;padding:1px 9px;font-size:12px;border:1px solid var(--line);background:var(--panel2)}
+.pill.draft{color:#8a5d00;border-color:#e3c07a;background:#fff8ec}.pill.example{color:#5b4a8a;border-color:#c9bdf0;background:#f1eefc}
+.pill.flag{color:#b42318;border-color:#f0b7be;background:#fdf0f1}.pill.okp{color:#0e7a5f;border-color:#9fd3bd;background:#ecf8f3}
+.funnel{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px}
+.stage{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.stage .n{font-size:24px;font-weight:800}
+.empty{border:1.5px dashed #b9c9de;border-radius:12px;padding:18px;background:#f8fafc;color:#3d4c61}
+.check{font-size:13px}.matrix td{text-align:center}.matrix td:first-child{text-align:left}
 @media(max-width:640px){.wrap{padding:16px 12px 56px}h2{font-size:22px}.brand h1{font-size:18px}.brand .win{width:100%}
 section{scroll-margin-top:132px}.card{padding:14px}.item{padding:13px}.rail{margin-left:4px;padding-left:18px}.rail .item:before{left:-26px}
 dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radius:18px 18px 0 0;margin:auto auto 0}.drawerbody{padding:6px 12px 24px}}
@@ -80,7 +90,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
  <div class="brand"><h1>Bank Marketing Monitor</h1><span class="win">OCBC · DBS · UOB · <span id="window"></span> · every claim cited</span></div>
  <nav class="sections" aria-label="Report sections">
   <a href="#overview">Overview</a><a href="#connections">Connections</a><a href="#banks">Banks compared</a>
-  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
+  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
  </nav></div></header>
 <main class="wrap">
 <section id="overview"><div class="eyebrow">Executive overview</div>
@@ -138,6 +148,42 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 <div class="grid g3" id="products"></div>
 </section>
 
+
+<section id="calendar"><div class="eyebrow">Phase A · Strategy &amp; calendar planner</div>
+<h2>2027 calendar vs competitor rhythm</h2>
+<p class="takeaway">Forward planning slots (config-driven, EXAMPLE until owner replaces them) against the competitor activity rhythm actually observed in the feed. Only Sep–Dec have feed history — other months say so instead of extrapolating seasonality.</p>
+<div id="calSpikes" class="grid g2"></div>
+<h3 style="margin-top:26px">2027 months — feed history heat</h3>
+<p class="takeaway">Click a month with history to audit its cited items. Planning slots from <code>config/calendar.json</code> are listed under each quarter.</p>
+<div class="heat" id="calMonths"></div>
+<div id="calInitiatives"></div>
+<h3 style="margin-top:26px">Investment allocation vs share of voice</h3>
+<div id="calInvestment"></div>
+</section>
+
+<section id="campaigns"><div class="eyebrow">Phase A · Campaigns, journeys &amp; RM kit</div>
+<h2>Funnel stages and competitor campaigns</h2>
+<p class="takeaway">Funnel tags are <span class="badge inferred">inferred</span> from keywords in title/excerpt/products — basis terms are shown, and untagged items stay untagged. Campaign clusters are inferred bank × theme groupings, not a verified campaign registry.</p>
+<div class="funnel" id="funnelStages"></div>
+<div class="card tablewrap" id="funnelBank" style="margin-top:14px"></div>
+<h3 style="margin-top:26px">Competitor campaign clusters (inferred)</h3>
+<div class="card tablewrap" id="campaignTable"></div>
+<h3 style="margin-top:26px">RM content kit — draft, pending compliance review</h3>
+<p class="takeaway">Talk tracks and objection handling derived from cited feed evidence. Every claim carries its evidence button; nothing here is client-facing until its approval flag says approved.</p>
+<div id="rmKit"></div>
+</section>
+
+<section id="governance"><div class="eyebrow">Phase A · Governance &amp; cross-border matrix</div>
+<h2>Where, to whom, through which channels — template</h2>
+<p class="takeaway" id="govStatus"></p>
+<div class="card tablewrap" id="govMatrix"></div>
+<div class="grid g2"><div class="card"><h3>Per-initiative compliance checklist</h3><div id="govChecklist"></div></div>
+<div class="card"><h3>Approvals queue / audit trail</h3><div id="govApprovals"></div></div></div>
+<h3 style="margin-top:26px">Competitor activity checked against the matrix</h3>
+<p class="takeaway">Each competitor campaign activity type × channel is checked against the matrix. While the matrix is template-only, every check flags “would need approval” — that is the honest state, not a regulatory determination.</p>
+<div class="card tablewrap" id="govChecks"></div>
+</section>
+
 <section id="strategy"><div class="eyebrow">Strategy for OCBC</div>
 <h2>What to do next</h2>
 <p class="takeaway">Each recommendation carries its evidence button. If a claim cannot be traced to cited items, it does not belong here.</p>
@@ -159,7 +205,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 </dialog>
 
 <script>
-const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__;
+const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__;
 const BANKS=['OCBC','DBS','UOB'], BC={OCBC:'#c8102e',DBS:'#dd5b16',UOB:'#0f4c9c'};
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mean=a=>a.length?a.reduce((x,i)=>x+i.sentiment.score,0)/a.length:null;
@@ -440,6 +486,11 @@ the rest show an initial-letter avatar rather than a broken image. Icons are tra
 <p><strong>Limits.</strong> Social is ${q({type:'social'}).length} curated posts (no X route); social excerpts from search are summaries except official Instagram posts.
 Engagement is shown only where genuinely collected (${ITEMS.filter(i=>i.engagement).length} items). September and December are partial months.
 Product matching by name is sparse-tagging-limited. Raw files and collector provenance are on every item.</p>
+<p><strong>Phase A.</strong> Calendar planning slots, governance matrix and RM kit are config-driven
+(<code>config/calendar.json</code>, <code>config/governance.json</code>, <code>config/rm-kit.json</code>) and ship as
+EXAMPLE/template/draft until owner and Compliance replace them. Funnel tags and campaign clusters are inferred
+from keywords/tags/timing with basis retained. Budget, approved markets and approvals are never invented —
+empty states state what data is required. Manual digest: <code>python3 scripts/digest.py</code> (no schedule).</p>
 <p>${evBtn('Audit all '+ITEMS.length+' cited items →','All collected items',ITEMS)}</p>`;
 
 /* ---------- timeline filters ---------- */
@@ -460,6 +511,114 @@ $('fQ').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();F.shown=40
 $('filters').addEventListener('submit',e=>e.preventDefault());
 $('more').onclick=()=>{F.shown+=40;render()};
 render();
+
+/* ---------- Phase A: calendar / campaigns+RM kit / governance ---------- */
+const byId=id=>ITEMS.find(i=>i.id===id);
+const idsToItems=ids=>ids.map(byId).filter(Boolean);
+const evIds=(label,title,ids,sub)=>evBtn(label,title,idsToItems(ids),sub);
+const pill=(txt,cls='')=>`<span class="pill ${cls}">${esc(txt)}</span>`;
+
+/* Calendar: spike weeks */
+$('calSpikes').innerHTML=PA.calendar.spike_weeks.map(s=>`<article class="card">
+ <div class="eyebrow">Observed spike week</div><h3>Week of ${s.week_of} · ${s.n} items</h3>
+ <p class="mut">Mean sentiment ${fmt(s.mean_sentiment)} · top topics ${s.top_topics.map(([t,n])=>esc(t)+' ('+n+')').join(', ')}
+ · banks ${Object.entries(s.banks).map(([b,n])=>b+' '+n).join(' · ')}</p>
+ <div class="actions">${evIds('Cited items →','Spike week of '+s.week_of,s.evidence_ids)}</div></article>`).join('');
+/* Calendar: 2027 months */
+const maxHist=Math.max(1,...PA.calendar.months.map(m=>m.history_items));
+$('calMonths').innerHTML=PA.calendar.months.map(m=>{
+ const heat=m.history_items?`background:rgba(20,99,195,${(.06+.3*m.history_items/maxHist).toFixed(2)})`:'';
+ const inner=`<b>${m.month}</b> ${pill(m.quarter)}<div class="n">${m.history_items||'—'}</div>
+  <div class="small mut">${esc(m.history_note)}</div>
+  ${m.history_topics.length?`<div class="small">${m.history_topics.map(([t,n])=>esc(t)+' '+n).join(' · ')}</div>`:''}`;
+ return m.history_items
+  ?`<button type="button" class="month evidence" style="${heat}" data-title="Feed history for ${m.month.slice(5)} (2026)" data-sub="${esc(m.history_note)}" data-ids="${m.evidence_ids.join(',')}">${inner}<div class="small">Audit cited items →</div></button>`
+  :`<div class="month" style="${heat}">${inner}</div>`}).join('');
+/* Calendar: initiatives by quarter */
+const inits=PA.calendar.config.initiatives||[];
+$('calInitiatives').innerHTML=['Q1','Q2','Q3','Q4'].map(q=>{
+ const rows=inits.filter(x=>x.quarter===q);
+ return `<h3 style="margin-top:22px">${q} planning slots</h3>`+(rows.length?rows.map(x=>`<article class="card">
+  ${x.example?pill('EXAMPLE — replace in config/calendar.json','example'):''} ${pill(x.approval_status||'draft','draft')} ${pill(x.funnel_stage)}
+  <h3 style="margin-top:8px">${esc(x.name)}</h3>
+  <p class="mut">${esc(x.month)} · ${esc(x.market)} · channels ${x.channels.map(esc).join(', ')} · content ${esc(x.content_type)}</p>
+  <p><strong>Audience:</strong> ${esc(x.audience)}<br><strong>Objective:</strong> ${esc(x.objective)}<br>
+  <strong>Budget:</strong> ${x.budget_sgd===null||x.budget_sgd===undefined?'— not supplied (empty state, not estimated)':'S$'+Number(x.budget_sgd).toLocaleString()}</p>
+  <p class="small mut">Governance: unapproved market/channel/content combos must be flagged before scheduling — see Governance section. Approval status above is config-supplied.</p>
+ </article>`).join(''):'<div class="empty">No planning slots for '+q+' in config/calendar.json yet.</div>')}).join('');
+/* Investment vs SOV */
+$('calInvestment').innerHTML=`<div class="card tablewrap"><table>
+ <tr><th>Bank</th><th>Share of voice (feed)</th><th>Our investment allocation</th><th>Audit</th></tr>
+ ${BANKS.map(b=>`<tr><td><span class="dot" style="background:${BC[b]}"></span><b>${b}</b></td>
+  <td>${PA.calendar.share_of_voice_pct[b]}%</td>
+  <td>${b==='OCBC'?(PA.calendar.budget_known_count? 'S$'+PA.calendar.budget_total_sgd.toLocaleString()+' across '+PA.calendar.budget_known_count+' initiatives':'— awaiting owner budget data'):'— competitor spend not collected (never estimated)'}</td>
+  <td>${evBtn('Sources →',b+' coverage',bankItems(b))}</td></tr>`).join('')}</table>
+ ${PA.calendar.budget_known_count?'':'<div class="empty" style="margin-top:12px"><strong>Empty state:</strong> supply <code>budget_sgd</code> per initiative in <code>config/calendar.json</code> to populate allocation vs share-of-voice. No figures are invented here.</div>'}
+ </div>`;
+
+/* Funnel stages */
+$('funnelStages').innerHTML=PA.funnel_stages.map(st=>{
+ const ids=ITEMS.filter(i=>(PA.funnel_by_id[i.id]||[]).some(x=>x.stage===st)).map(i=>i.id);
+ const basis=[...new Set(ITEMS.flatMap(i=>(PA.funnel_by_id[i.id]||[]).filter(x=>x.stage===st).flatMap(x=>x.basis)))].slice(0,6);
+ return `<div class="stage"><div class="eyebrow">${esc(st)}</div><div class="n">${PA.funnel_counts[st]}</div>
+  <div class="small mut"><span class="badge inferred">inferred</span> keyword basis: ${basis.map(esc).join(', ')||'—'}</div>
+  <div class="actions">${evIds('Cited items →','Funnel stage: '+st,ids,'Inferred keyword tagging; basis terms in Phase A method note')}</div></div>`}).join('')
+ +`<div class="stage"><div class="eyebrow">Untagged</div><div class="n">${ITEMS.length-PA.funnel_tagged}</div>
+   <div class="small mut">No funnel keyword matched — left untagged rather than forced.</div></div>`;
+$('funnelBank').innerHTML='<table><tr><th>Bank</th>'+PA.funnel_stages.map(s=>`<th>${esc(s)}</th>`).join('')+'</tr>'
+ +BANKS.map(b=>`<tr><td><b>${b}</b></td>`+PA.funnel_stages.map(st=>{
+   const ids=ITEMS.filter(i=>i.bank.includes(b)&&(PA.funnel_by_id[i.id]||[]).some(x=>x.stage===st)).map(i=>i.id);
+   return `<td>${ids.length?evIds(String(ids.length),b+' · '+st,ids,'Inferred funnel tagging'):'0'}</td>`}).join('')+'</tr>').join('')+'</table>'
+ +'<p class="small mut">Counts overlap: one item can carry multiple inferred stages. Acquisition/onboarding/activation are sparse in public coverage — that sparsity is itself the finding.</p>';
+
+/* Campaign clusters */
+$('campaignTable').innerHTML='<table><tr><th>Bank</th><th>Theme (inferred)</th><th>Items</th><th>Window</th><th>Mean</th><th>Channels</th><th>Funnel mix</th><th>Governance</th><th>Evidence</th></tr>'
+ +PA.campaigns.map(c=>`<tr><td><b>${c.bank}</b></td><td>${esc(c.theme)}<div class="small mut">${esc(c.example_title.slice(0,80))}…</div></td>
+  <td>${c.n}</td><td>${c.from} → ${c.to}</td><td>${fmt(c.mean_sentiment)}</td>
+  <td>${Object.entries(c.channels).map(([k,v])=>esc(k)+' '+v).join('<br>')}</td>
+  <td>${Object.entries(c.funnel_stages).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([k,v])=>esc(k)+' '+v).join('<br>')||'—'}</td>
+  <td>${pill('would need approval','flag')}<div class="small mut">${esc(c.content_type)}</div></td>
+  <td>${evIds('Sources →',c.bank+' · '+c.theme+' campaign cluster',c.evidence_ids,c.basis)}</td></tr>`).join('')+'</table>';
+
+/* RM kit */
+$('rmKit').innerHTML=PA.rm_kit.entries.map(e=>`<article class="card">
+ ${pill(e.approval_status,'draft')} ${pill(e.funnel_stage)} <span class="small mut">${esc(e.one_pager)}</span>
+ <h3 style="margin-top:8px">${esc(e.title)}</h3>
+ <p><strong>Talk track.</strong> ${esc(e.talk_track)}</p>
+ ${e.objections.map(o=>`<p><strong>Objection:</strong> ${esc(o.q)}<br><span class="mut">${esc(o.a)}</span></p>`).join('')}
+ <h4>Claims &amp; cited evidence</h4>
+ ${e.claims.map(c=>`<p>${c.cited?'':'<span class="pill flag">NO CITED EVIDENCE — do not use</span> '}${esc(c.claim)}
+   <span class="actions" style="display:inline-flex">${evIds('Evidence ('+c.evidence_total+') →',e.title+' — claim evidence',c.evidence_ids,'Query: '+JSON.stringify(c.evidence_query))}</span></p>`).join('')}
+ <p class="small mut">Draft — pending compliance review. Verify rates/terms against current product terms before any client-facing use.</p>
+</article>`).join('');
+
+/* Governance */
+const GOV=PA.governance;
+$('govStatus').innerHTML=`<strong>${esc(GOV.status_label||'Template')}</strong>. ${esc(GOV.owner_note||'')} EXAMPLE rows illustrate shape only — no approved markets are invented.`;
+(function(){
+ const chans=GOV.channels, ctypes=GOV.content_types;
+ let h='<table class="matrix"><tr><th>Market × channel</th>'+ctypes.map(c=>`<th>${esc(c)}</th>`).join('')+'</tr>';
+ for(const mk of GOV.markets){
+  h+=`<tr><td colspan="${ctypes.length+1}"><b>${esc(mk.market)}</b> ${mk.example?pill('EXAMPLE','example'):''} ${pill(mk.approval_status,'draft')}<div class="small mut">${esc(mk.conditions||'')}</div></td></tr>`;
+  for(const ch of chans){
+   h+=`<tr><td>${esc(ch)}</td>`+ctypes.map(ct=>{
+     const v=(mk.rules&&mk.rules[ch]&&mk.rules[ch][ct])||'unknown';
+     const cls=v==='permitted'?'okp':v==='prohibited'?'flag':'draft';
+     return `<td>${pill(v,cls)}</td>`}).join('')+'</tr>';
+  }
+ }
+ $('govMatrix').innerHTML=h+'</table><p class="small mut">Edit <code>config/governance.json</code>. Unknown = no determination recorded; treat as would-need-approval.</p>';
+})();
+$('govChecklist').innerHTML='<ol class="check">'+(GOV.checklist||[]).map(c=>`<li><strong>${esc(c.label)}</strong> <span class="mut">(${esc(c.owner)})</span></li>`).join('')+'</ol>';
+$('govApprovals').innerHTML=(GOV.approvals_log||[]).map(a=>`<p>${pill(a.status,'example')} ${esc(a.item)}<br><span class="small mut">Approver: ${esc(a.approver||'—')} · date: ${esc(a.date||'—')} · version: ${esc(a.version||'—')}</span></p>`).join('')
+ +'<p class="small mut">Manual entry in <code>config/governance.json</code>; matrix changes are versioned in git with reviewer noted.</p>';
+$('govChecks').innerHTML='<table><tr><th>Competitor activity</th><th>Channel</th><th>Content type</th><th>Items</th><th>Matrix check</th><th>Evidence</th></tr>'
+ +PA.governance_checks.slice(0,30).map(c=>`<tr><td><b>${c.bank}</b> · ${esc(c.theme)}</td><td>${esc(c.channel)}</td>
+  <td>${esc(c.content_type)}</td><td>${c.n}</td>
+  <td>${pill(c.flag,'flag')}<div class="small mut">${esc(c.reason)}</div></td>
+  <td>${evIds('Sources →',c.bank+' '+c.theme+' ('+c.channel+')',(PA.campaigns.find(x=>x.bank===c.bank&&x.theme===c.theme)||{}).evidence_ids||[])}</td></tr>`).join('')+'</table>'
+ +`<p class="small mut">Showing 30 of ${PA.governance_checks.length} checks (bank × theme × channel). All flag while the matrix is template-only.</p>`;
+
 
 /* nav active state + keyboard activation for SVG evidence points */
 const navLinks=[...document.querySelectorAll('nav.sections a')];

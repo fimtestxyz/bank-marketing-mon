@@ -17,6 +17,8 @@ python3 scripts/ingest.py          # merge data/raw/*.json -> data/items.json (t
 python3 scripts/analyse.py         # -> analysis/summary.json
 python3 scripts/fetch_icons.py     # -> web/icons/ publisher favicons (cached, one request/domain)
 python3 scripts/build_web.py       # -> web/index.html (standalone, no CDN, icons embedded)
+python3 scripts/digest.py          # manual director digest (on demand only, no schedule)
+python3 scripts/digest.py --days 14 --out digest.md
 open web/index.html
 ```
 
@@ -75,3 +77,18 @@ See `analysis/insights.md` and the Web UI. Headline: DBS loudest (38.5% share of
 voice), OCBC best sentiment (+0.078) and best product/service trend into December;
 OCBC 360 rate rise (30 Nov) was the quarter's best-earned product moment; DBS
 dominates wealth-products volume ~2.5:1 over OCBC Premier despite weaker sentiment.
+
+## Phase A (UPGRADE.md) — governance, calendar, campaigns & RM kit, manual digest
+
+Shipped 2026-12-17 per UPGRADE.md Phase A (modules 3a/3b/3e/3g). All owner-editable
+state is config, rendered into the UI at build time by `scripts/phase_a.py`:
+
+| Module | Edit this | Notes |
+|---|---|---|
+| Governance & cross-border matrix (3e) | `config/governance.json` | Template with EXAMPLE rows only until Compliance supplies approved markets; checklist + approvals log included. Competitor activity types are checked against the matrix and flag "would need approval" while template-only. |
+| Strategy & calendar planner (3a) | `config/calendar.json` | 2027 quarters/months, EXAMPLE planning slots with audience/objective/funnel/channel fields, competitor spike-week rhythm from the feed, investment-vs-SOV scaffold (empty state until `budget_sgd` supplied — never invented). Only Sep-Dec have feed history; other months say so. |
+| Campaign & journey tracker + RM kit (3b) | `config/rm-kit.json`, `content/rm-kit/*.md` | Funnel-stage tags inferred from keywords with basis shown (368/749 tagged; untagged stay untagged); 21 inferred bank x theme campaign clusters; 4 RM entries (360 explainer, gold, protection, wealth proof) with talk tracks, objections and per-claim cited evidence, all `draft-pending-compliance-review`. |
+| Manual digest (3g) | `scripts/digest.py` | `python3 scripts/digest.py [--days N] [--as-of YYYY-MM-DD] [--out file]` — cited weekly-style summary. Manual only; no cron/schedule. |
+
+Deferred: real approved markets/budget/approvals (owner/Compliance input), Phase B
+(Chinese sentiment, source-market views, events radar), Phase C (scorecard/CRM).

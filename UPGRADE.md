@@ -1,12 +1,12 @@
 # UPGRADE.md — From sentiment monitor to International Wealth marketing command view
 
-Status: **plan / specification only.** Nothing in this document is built yet. It
+Status: **Phase A built and deployed 2026-12-17** (owner-approved); Phases B/C remain plan. Phase A shipped: 3e governance matrix template + approval flags + competitor-activity checks (`config/governance.json`, EXAMPLE rows only), 3a calendar/registry + spike rhythm + investment empty-state (`config/calendar.json`), 3b inferred funnel tagging (368/749) + 21 campaign clusters + RM kit v1 draft with cited claims (`config/rm-kit.json`), 3g manual digest (`scripts/digest.py`, no schedule). Deferred within Phase A: real approved markets, budget figures, RM approvals — all owner/Compliance inputs, shown as template/empty states. This document
 defines how `bank-marketing-mon` upgrades from a sentiment monitor into a decision
 tool for the **Head of International Wealth Marketing**, mapped responsibility-by-
 responsibility to that role. Build order, effort and open decisions are at the end;
 each phase needs the owner's explicit go-ahead before work starts.
 
-Current state (main `d619ebc`, live https://bank-marketing-mon.vercel.app): 749 cited
+Pre-Phase-A state (main `d619ebc`, live https://bank-marketing-mon.vercel.app): 749 cited
 items, 2026-09-17 → 2026-12-17, OCBC / DBS / UOB + wealth products; reproducible
 lexicon sentiment with market vs product/service split; 100% citation coverage,
 98.9% publisher favicons; director UX (Overview verdicts → Connections threads/gaps
