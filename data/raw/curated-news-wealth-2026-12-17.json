@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "kopi-notes-fd-sep-2026",
+    "date": "2026-09-19",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "The Kopi Notes",
+    "title": "Singapore fixed deposit rates (September 2026)",
+    "excerpt": "September roundup put OCBC at 1.50% p.a. for 12 months, UOB at 1.30-1.35% for 6 months and DBS at 1.00% for 12 months.",
+    "url": "https://thekopinotes.com/articles/digital-banks/singapore-fixed-deposit-rate/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "singsaver-fd-sep-2026",
+    "date": "2026-09-21",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "SingSaver",
+    "title": "Best fixed deposit rates in Singapore: up to 2.00%",
+    "excerpt": "Rates as of 21 September 2026: most competitive fixed deposits sat between 1.50% and 1.80% p.a., with a few promotions reaching 2.00%; DBS paid 1.00% for 12 months on S$1,000-S$19,999.",
+    "url": "https://www.singsaver.com.sg/banking/blog/best-fixed-deposit-singapore",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "mothership-dbs-malware-scam-sep-2026",
+    "date": "2026-09-24",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "scams",
+      "app-digital"
+    ],
+    "source": "Mothership",
+    "title": "'I won't let you contact DBS': S'pore man, 66, has phone remotely accessed after receiving message of S$50,000 transaction",
+    "excerpt": "A 66-year-old man's phone was remotely locked on 22 September after a fake DBS fraud alert about S$50,000; DBS helped activate its Safety Switch and no funds were lost.",
+    "url": "https://mothership.sg/2026/09/scammers-remotely-lock-elderly-man-phone/",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "thefinance-tbill-sep-2026",
+    "date": "2026-09-24",
+    "bank": [],
+    "products": [
+      "rates",
+      "wealth-investment"
+    ],
+    "source": "TheFinance.sg",
+    "title": "6-month T-bill yield jumps to 1.92%, highest in 2026",
+    "excerpt": "The 6-month T-bill BS26119F auctioned on 24 September 2026 cleared at a 1.92% cut-off yield, up from 1.70% at the previous auction and the highest of 2026.",
+    "url": "https://thefinance.sg/2026/09/24/6-month-t-bill-yield-jumps-to-1-92-highest-in-2026-heres-what-drove-the-increase/",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "scams-countermeasures-act-2026",
+    "date": "2026-09-29",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "scams"
+    ],
+    "source": "ik.sg",
+    "title": "Scams (Countermeasures) and Other Matters Act 2026",
+    "excerpt": "Parliament passed the Act on 9 September, presidential assent followed on 24 September and it was published on 29 September 2026; it amends the Protection from Scams Act 2025, under which police restriction orders are issued by default to seven domestic systemically important banks including DBS, OCBC and UOB.",
+    "url": "https://ik.sg/en/knowledge/article/sgkb.law-justice.scams-countermeasures-bill-2026",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneysmart-uob-privilege-vs-ocbc-premier",
+    "date": "2026-10-01",
+    "bank": [
+      "UOB",
+      "OCBC"
+    ],
+    "products": [
+      "premier-banking",
+      "wealth-investment"
+    ],
+    "source": "MoneySmart",
+    "title": "UOB Wealth Banking vs OCBC Premier",
+    "excerpt": "Both UOB Privilege Banking and OCBC Premier require S$350,000 in assets under management; OCBC Premier Private Client sits at S$1.5 million, and the comparison contrasts card annual fees and welcome offers.",
+    "url": "https://blog.moneysmart.sg/priority-banking/uob-wealth-banking-vs-ocbc-premier/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dbs-treasures-q4-bundle-promo",
+    "date": "2026-10-01",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "premier-banking",
+      "fixed-deposit",
+      "wealth-investment"
+    ],
+    "source": "DBS",
+    "title": "DBS Treasures Q4 Investment/Insurance and Fresh Funds Bundle promotion terms",
+    "excerpt": "From 1 October to 31 December 2026, DBS Treasures clients placing fresh funds with qualifying investment or insurance purchases could get 2-month USD fixed deposits at 7.88%/8.08% or SGD CASA rates of 3.88%/4.08%.",
+    "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/deposits/q4-dbs-treasures-i-n-i-deposits-promo-tncs.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dbs-treasures-member-get-member-q4",
+    "date": "2026-10-01",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "premier-banking"
+    ],
+    "source": "DBS",
+    "title": "DBS Treasures Member-Get-Member promotion terms",
+    "excerpt": "The 1 October to 31 December 2026 referral promotion required a referred client to hold S$350,000 in assets under management and opt in as an Accredited Investor.",
+    "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/mgm/dbs-tr-mgm-tncs.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "kopi-notes-fd-oct-2026",
+    "date": "2026-10-02",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "The Kopi Notes",
+    "title": "Singapore FD rates October 2026",
+    "excerpt": "Data verified 2 October 2026: OCBC raised its online 12-month fixed deposit to 1.65% p.a. and paid 1.50% for 6 months, with a S$20,000 fresh-funds minimum.",
+    "url": "https://thekopinotes.com/articles/digital-banks/singapore-fd-rates-october-2026/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "lookup-savings-calculator-oct-2026",
+    "date": "2026-10-10",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB",
+      "Standard Chartered"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "Lookup.sg",
+    "title": "Savings account interest calculator",
+    "excerpt": "Rates checked 10 October 2026 in a worked comparison of OCBC 360, Standard Chartered Bonus$aver, DBS Multiplier and UOB One.",
+    "url": "https://lookup.sg/tools/savings-account-interest-calculator",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "uobkh-banking-sector-oct-2026",
+    "date": "2026-10-12",
+    "bank": [
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates",
+      "premier-banking"
+    ],
+    "source": "UOB Kay Hian",
+    "title": "Singapore banking sector research note",
+    "excerpt": "UOB Kay Hian noted OCBC and UOB were both offering 1.7% p.a. on new 12-month fixed deposits in October 2026, including OCBC Premier online placements.",
+    "url": "https://uobkh.com.sg/en/research/sector-sg-banking-12102026",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneybees-ocbc-premier-review-oct-2026",
+    "date": "2026-10-13",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "premier-banking",
+      "savings-account",
+      "rates"
+    ],
+    "source": "TheMoneyBees",
+    "title": "OCBC Premier benefits review",
+    "excerpt": "Updated 13 October 2026: Premier Dividend+ paid up to 1.70% p.a. (0.05% base, 0.80% no-withdrawal and 0.85% for depositing at least S$3,000 with no withdrawal); Premier requires S$350,000 and Premier Private Client S$1.5 million plus Accredited Investor status.",
+    "url": "https://themoneybees.co/blog/ocbc-premier-benefits",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneybees-private-banking-minimums-oct-2026",
+    "date": "2026-10-14",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "premier-banking",
+      "wealth-investment"
+    ],
+    "source": "TheMoneyBees",
+    "title": "Private banking in Singapore: minimum requirements",
+    "excerpt": "Updated 14 October 2026, the guide corrected OCBC Premier Private Client to S$1.5 million plus Accredited Investor status, matching DBS Treasures Private Client at S$1.5 million.",
+    "url": "https://themoneybees.co/blog/private-banking-singapore-minimum-requirements",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "propwise-mas-policy-oct-2026",
+    "date": "2026-10-14",
+    "bank": [
+      "MAS"
+    ],
+    "products": [
+      "rates"
+    ],
+    "source": "Propwise",
+    "title": "MAS monetary policy statement 14 October 2026",
+    "excerpt": "MAS left the S$NEER policy band's slope, width and centre unchanged on 14 October 2026, with implications for SORA-linked rates.",
+    "url": "https://www.propwise.sg/mas-monetary-policy-statement-14-oct-2026-what-it-2026-10-14/",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "spf-government-official-scam-oct-2026",
+    "date": "2026-10-20",
+    "bank": [],
+    "products": [
+      "scams"
+    ],
+    "source": "Singapore Police Force",
+    "title": "Two Malaysian men to be charged for involvement in government official impersonation scam",
+    "excerpt": "Police said a victim disclosed banking credentials and one-time passwords and handed over S$3,500 plus about S$20,000 in foreign currency and jewellery.",
+    "url": "https://www.police.gov.sg/media-hub/news/2026/10/20261020_two_malaysia_men_to_be_charged_for_their_involvement_in_government_official",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-ocbc-outage-oct-2026",
+    "date": "2026-10-23",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "app-digital"
+    ],
+    "source": "CNA",
+    "title": "OCBC internet and mobile banking restored after outage",
+    "excerpt": "OCBC internet and mobile banking were restored after a disruption of about four hours on 23 October 2026; ATMs and cards were unaffected and Downdetector reports peaked above 700.",
+    "url": "https://www.channelnewsasia.com/singapore/ocbc-down-internet-mobile-banking-app-outage-downdetector-6485511",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "bt-ocbc-outage-oct-2026",
+    "date": "2026-10-23",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "app-digital"
+    ],
+    "source": "Business Times",
+    "title": "OCBC mobile, online banking services restored after Friday afternoon disruption",
+    "excerpt": "Business Times reported the same 23 October OCBC mobile and online banking disruption and its restoration; full text is paywalled.",
+    "url": "https://www.businesstimes.com.sg/companies-markets/ocbc-mobile-online-banking-services-restored-after-friday-afternoon-disruption",
+    "type": "news",
+    "paywalled": true,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "savings-sg-fd-guide-oct-2026",
+    "date": "2026-10-23",
+    "bank": [
+      "UOB",
+      "OCBC",
+      "DBS"
+    ],
+    "products": [
+      "fixed-deposit",
+      "savings-account",
+      "rates"
+    ],
+    "source": "Savings.sg",
+    "title": "Fixed deposits in Singapore guide",
+    "excerpt": "Updated 23 October 2026: UOB promoted 1.60%/1.65%/1.70% for 6/10/12 months while OCBC online examples showed 1.55% for 6 months and 1.85% for 12 months.",
+    "url": "https://www.savings.sg/en/fixed-deposits/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "bankaccount-priority-private-oct-2026",
+    "date": "2026-10-24",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "premier-banking"
+    ],
+    "source": "BankAccount.sg",
+    "title": "Priority and private banking thresholds in Singapore",
+    "excerpt": "Updated 24 October 2026: OCBC Premier requires S$350,000 and Premier Private Client S$1.5 million plus Accredited Investor status, in line with rival priority tiers.",
+    "url": "https://bankaccount.sg/en/priority-private/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "uob-stash-rate-revision-nov-2026",
+    "date": "2026-11-01",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "UOB",
+    "title": "UOB Stash Account revision of interest rates",
+    "excerpt": "Effective 1 November 2026, UOB raised the Stash Account maximum effective rate from 1.50% to 1.92% p.a. on S$100,000 for customers who maintain or increase their monthly average balance.",
+    "url": "https://www.uob.com.sg/assets/web-resources/personal/pdf/save/savings-accounts/stash-account/revision-of-interest-rates-202611.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "thefinance-uob-stash-nov-2026",
+    "date": "2026-11-01",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "TheFinance.sg",
+    "title": "Buffed: UOB Stash increases rates to 1.92% p.a. from November 2026",
+    "excerpt": "UOB Stash's maximum effective interest rate rose to 1.92% p.a. from 1 November 2026.",
+    "url": "https://thefinance.sg/2026/11/01/buffed-uob-stash-increases-rates-to-1-92-p-a-from-november-2026/",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "mysweetretirement-fd-nov-2026",
+    "date": "2026-11-01",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates",
+      "premier-banking"
+    ],
+    "source": "MySweetRetirement",
+    "title": "Best fixed deposit rates November 2026",
+    "excerpt": "November 2026 promotions: OCBC online 12-month fixed deposits paid 1.85% p.a. (1.90% for Premier), overtaking UOB's 1.70% via TMRW, while DBS stayed at 1.00% on S$1,000-S$19,999 and 0.05% from S$20,000.",
+    "url": "https://mysweetretirement.com/best-fixed-deposit-rates-november-2026/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dbs-treasures-assets-transfer-promo",
+    "date": "2026-11-01",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "premier-banking",
+      "wealth-investment"
+    ],
+    "source": "DBS",
+    "title": "DBS Treasures assets transfer-in promotion terms",
+    "excerpt": "From 1 November to 31 December 2026, transferring at least S$100,000 of shares, REITs or ETFs into a DBS Wealth Management Account earned S$350 of Retirement digiPortfolio units.",
+    "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/investments/consolidate-your-sgx-listed-stocks/tncs-for-governing-the-assets-transfer-in-promo-nov-dec-2026.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "shutterwhale-uob-stash-nov-2026",
+    "date": "2026-11-02",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "TheShutterWhale",
+    "title": "UOB Stash Account raises maximum interest to 1.92% p.a. from 1 November 2026",
+    "excerpt": "The review walks through how the Stash Account reaches a 1.92% p.a. maximum effective rate on S$100,000 from 1 November 2026.",
+    "url": "https://theshutterwhale.com/blog/2026/11/2/uob-stash-account-raises-maximum-interest-to-192-pa-from-1-november-2026",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "bt-uob-q3-2026",
+    "date": "2026-11-04",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "Business Times",
+    "title": "UOB cuts 2026 margin guidance as funding costs rise; Q3 profit rebounds to S$1.25 billion",
+    "excerpt": "UOB Q3 2026 net profit was S$1.25 billion with record wealth fees of S$258 million and net fee income of S$733 million, even as it cut margin guidance; full text is paywalled.",
+    "url": "https://www.businesstimes.com.sg/companies-markets/uob-cuts-2026-margin-guidance-funding-costs-rise-q3-profit-rebounds-s1-25-billion",
+    "type": "news",
+    "paywalled": true,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "uob-q3-highlights-2026",
+    "date": "2026-11-04",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "UOB via SGX",
+    "title": "UOB 3Q26 performance highlights",
+    "excerpt": "UOB reported wealth assets under management of S$204 billion and wealth income up 13% over the first nine months of 2026.",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/PX59JKGC64PU6SBP/910317_3Q26%20Performance%20Highlights.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-dbs-q3-2026",
+    "date": "2026-11-05",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "CNA",
+    "title": "DBS Q3 2026 profit",
+    "excerpt": "DBS Q3 2026 net profit fell 5% to S$2.81 billion while wealth management fees rose 9% to S$864 million.",
+    "url": "https://www.channelnewsasia.com/singapore/dbs-2026-q3-profit-peter-seah-anthony-lim-6525661",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-ocbc-q3-2026",
+    "date": "2026-11-06",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "CNA",
+    "title": "OCBC Q3 2026 earnings",
+    "excerpt": "OCBC Q3 2026 net profit rose 3% to S$2.04 billion, with banking wealth income excluding Great Eastern at a record S$1.12 billion.",
+    "url": "https://www.channelnewsasia.com/singapore/ocbc-earnings-q3-2026-net-profit-6529241",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "ocbc-q3-press-release-2026",
+    "date": "2026-11-06",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "OCBC via SGX",
+    "title": "OCBC 3Q26 results press release",
+    "excerpt": "Nine-month net profit was S$6.24 billion, wealth fees rose 25% to S$1.33 billion and banking wealth management assets under management reached S$358 billion.",
+    "url": "https://links.sgx.com/1.0.0/corporate-announcements/A9CW58STOPTDX0HG/910569_OCBC_3Q26_Results_Press_Release.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "nikkei-singapore-banks-q3-2026",
+    "date": "2026-11-06",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "wealth-investment",
+      "rates"
+    ],
+    "source": "Nikkei Asia",
+    "title": "Singapore banks struggle with bond yield and interest rate tensions",
+    "excerpt": "Nikkei covered the three local banks' Q3 2026 results against bond-yield and interest-rate tensions; full text is paywalled.",
+    "url": "https://asia.nikkei.com/business/finance/singapore-banks-struggle-with-bond-yield-and-interest-rate-tensions",
+    "type": "news",
+    "paywalled": true,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-banks-outlook-2027",
+    "date": "2026-11-07",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "CNA",
+    "title": "DBS, UOB, OCBC earnings and outlook",
+    "excerpt": "DBS took in a record S$15 billion of net new money in Q3 2026 but wealth fees fell 6% quarter on quarter on less client trading, as the three banks looked to 2027.",
+    "url": "https://www.channelnewsasia.com/singapore/dbs-uob-ocbc-banks-earnings-outlook-6531376",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "spill-dbs-digiportfolio-credits-nov-2026",
+    "date": "2026-11-10",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "wealth-investment",
+      "app-digital"
+    ],
+    "source": "Spill",
+    "title": "DBS/POSB digiPortfolio S$68/S$138 credits",
+    "excerpt": "DBS offered S$68 or S$138 digiPortfolio credits for investing or insuring by 30 November 2026.",
+    "url": "https://spill.sg/p/dbs-posb-digiportfolio-68-138-credits-2026-11-10",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "asiaone-anti-scam-operation-nov-2026",
+    "date": "2026-11-11",
+    "bank": [
+      "DBS",
+      "UOB",
+      "OCBC"
+    ],
+    "products": [
+      "scams"
+    ],
+    "source": "AsiaOne",
+    "title": "Police, DBS, UOB, OCBC, GXS foil scams",
+    "excerpt": "Police and DBS, UOB, OCBC and GXS disrupted more than 900 scam attempts between 1 September and 31 October 2026, averting over S$35 million in potential losses with more than 27,000 SMS alerts.",
+    "url": "https://legacy.asiaone.com/singapore/police-dbs-uob-ocbc-gxs-foil-scams",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dollarsandsense-fd-guide-nov-2026",
+    "date": "2026-11-11",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "DollarsAndSense",
+    "title": "Beginners' guide to best fixed deposits in Singapore",
+    "excerpt": "Rates correct as of 11 November 2026: DBS paid 1.00% on S$1,000-S$19,999 and 0.05% above S$20,000, UOB promoted 1.60-1.70% and OCBC promoted 1.80-1.85% for 12 months.",
+    "url": "https://dollarsandsense.sg/beginners-guide-to-fixed-deposits/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "zaobao-microsoft-outage-nov-2026",
+    "date": "2026-11-13",
+    "bank": [
+      "DBS",
+      "UOB",
+      "OCBC"
+    ],
+    "products": [
+      "app-digital"
+    ],
+    "source": "Lianhe Zaobao",
+    "title": "DBS and UOB hit by global Microsoft service outage",
+    "excerpt": "A global Microsoft outage on 13 November 2026 disrupted DBS, UOB and OCBC email services while core banking continued; Downdetector Singapore reports peaked at 1,157.",
+    "url": "https://www.zaobao.com.sg/en/finance/singapore/dbs-and-uob-hit-global-microsoft-service-outage",
+    "type": "news",
+    "paywalled": true,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dollarsandsense-guaranteed-investments-nov-2026",
+    "date": "2026-11-16",
+    "bank": [
+      "DBS",
+      "UOB",
+      "OCBC"
+    ],
+    "products": [
+      "rates",
+      "wealth-investment",
+      "fixed-deposit"
+    ],
+    "source": "DollarsAndSense",
+    "title": "6 investments in Singapore that provide guaranteed principal and returns",
+    "excerpt": "As at mid-November 2026: the 6-month T-bill yielded 1.86% (4 November auction), the 1-year T-bill 1.92% (15 October), the December SSB 1.83% in year one and 2.39% average over 10 years, against fixed deposits of 1.00% at DBS, 1.70% at UOB and 1.85% online at OCBC.",
+    "url": "https://dollarsandsense.sg/6-investments-singapore-provide-guaranteed-principal-returns/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "singsaver-savings-comparison-nov-2026",
+    "date": "2026-11-17",
+    "bank": [
+      "Standard Chartered",
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "SingSaver",
+    "title": "Bank account comparison",
+    "excerpt": "Updated 17 November 2026, the comparison lists Standard Chartered Bonus$aver headline rates up to 5.85%/7.35% depending on standing versus sign-up bonuses, alongside OCBC 360, DBS Multiplier and UOB One.",
+    "url": "https://www.singsaver.com.sg/banking/comparison/bank-account",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-physical-gold-nov-2026",
+    "date": "2026-11-24",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "CNA",
+    "title": "Physical gold investing push by banks in Singapore",
+    "excerpt": "OCBC and DBS expanded physical gold offerings in November 2026, joining UOB, previously the only retail physical gold provider, whose Gold Savings volumes rose 48% in 2025.",
+    "url": "https://www.channelnewsasia.com/singapore/physical-gold-investing-bank-6571501",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "ocbc-gold-vault-press-release-nov-2026",
+    "date": "2026-11-26",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "OCBC",
+    "title": "OCBC expands physical gold capabilities with Singapore vault",
+    "excerpt": "OCBC announced a dedicated 100-tonne Singapore gold vault for institutional and Bank of Singapore clients on 26 November 2026.",
+    "url": "https://www.ocbc.com/group/media/release/2026/ocbc-expands-physical-gold-capabilities-singapore-vault.page",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "st-ocbc-gold-vault-nov-2026",
+    "date": "2026-11-26",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "wealth-investment",
+      "premier-banking"
+    ],
+    "source": "Straits Times",
+    "title": "OCBC expands physical gold business with new 100-tonne vault in Singapore",
+    "excerpt": "The Straits Times reported OCBC's new 100-tonne Singapore gold vault; full text is paywalled.",
+    "url": "https://www.straitstimes.com/business/banking/ocbc-expands-physical-gold-business-with-new-100-tonne-vault-in-singapore",
+    "type": "news",
+    "paywalled": true,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "ocbc-360-raise-press-release-nov-2026",
+    "date": "2026-11-30",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "OCBC",
+    "title": "OCBC 360 Account interest rate raised to 5.25%",
+    "excerpt": "From 1 December 2026, OCBC raised the 360 Account maximum effective rate on the first S$100,000 from 4.45% to 5.25% p.a., lifting Salary to 1.50%, Save to 0.85%, Spend to 0.35% and Grow to 2.00%.",
+    "url": "https://www.ocbc.com/group/media/release/2026/ocbc-360-account-interest-rate-raised-to-5-25-percent",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-ocbc-360-raise-nov-2026",
+    "date": "2026-11-30",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "CNA",
+    "title": "OCBC to raise interest rates for 360 Account from Dec 1",
+    "excerpt": "CNA reported OCBC 360's maximum rate rising to 5.25% from 1 December 2026, against DBS Multiplier's 4.1% maximum and UOB One's 1.90% maximum effective rate on S$150,000.",
+    "url": "https://www.channelnewsasia.com/singapore/ocbc-raise-interest-rates-savings-360-account-dec-1-6592086",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "uob-privilege-account-dec-promo-tnc",
+    "date": "2026-11-30",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "premier-banking",
+      "savings-account",
+      "rates"
+    ],
+    "source": "UOB",
+    "title": "UOB Privilege Account December promotion terms",
+    "excerpt": "Terms dated 30 November 2026 for 1-31 December: up to 2.00% p.a. for three months on incremental fresh funds with wealth products, or 1.90% without.",
+    "url": "https://www.uob.com.sg/privilegebanking/assets/pdfs/tnc/tc_pva.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "milelion-ocbc-360-dec-2026",
+    "date": "2026-12-01",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "MileLion",
+    "title": "OCBC 360 Account boosts interest rates from December 2026",
+    "excerpt": "MileLion calculated a realistic Salary+Save+Spend outcome of 2.75% p.a. on S$100,000 from 1 December 2026, against the 5.25% headline maximum.",
+    "url": "https://milelion.com/2026/12/01/ocbc-360-account-boosts-interest-rates-from-december-2026/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dollarinterest-ssb-jan-2027",
+    "date": "2026-12-01",
+    "bank": [],
+    "products": [
+      "rates",
+      "wealth-investment"
+    ],
+    "source": "DollarInterest",
+    "title": "Singapore Savings Bonds January 2027",
+    "excerpt": "The January 2027 SSB (GX27010V), announced 1 December 2026, pays 1.87% in year one and averages 2.22% over 10 years, with applications closing 28 December; the December issue paid 1.83%/2.39%.",
+    "url": "https://dollarinterest.com/news/singapore-savings-bonds-january-2027",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "uob-privilege-account-page-dec-2026",
+    "date": "2026-12-01",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "premier-banking",
+      "savings-account",
+      "rates"
+    ],
+    "source": "UOB",
+    "title": "UOB Privilege Account",
+    "excerpt": "UOB's Privilege Account page promoted up to 2.00% p.a. on fresh funds in December 2026 for Privilege Banking clients, a tier requiring S$350,000.",
+    "url": "https://www.uob.com.sg/privilegebanking/our-solutions/save/privilege-account.page",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dbs-kickstart-investment-dec-2026",
+    "date": "2026-12-01",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "wealth-investment",
+      "app-digital"
+    ],
+    "source": "DBS",
+    "title": "Kickstart your investment journey 2026 promotion terms",
+    "excerpt": "From 1 to 31 December 2026, DBS offered S$68/S$138 digiPortfolio credits under its investment-journey promotion.",
+    "url": "https://www.dbs.com.sg/iwov-resources/media/pdf/deposits/promotions/terms-and-conditions-kickstart-your-investment-journey-2026-promotion.pdf",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "stashaway-fd-dec-2026",
+    "date": "2026-12-02",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "StashAway",
+    "title": "Singapore fixed deposit rates",
+    "excerpt": "Rates sourced from bank sites on 2 December 2026: OCBC 1.95% for 12 months online, UOB 1.70% and DBS/POSB 1.00%.",
+    "url": "https://www.stashaway.sg/r/singapore-fixed-deposit-rates",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "stashaway-priority-banking-dec-2026",
+    "date": "2026-12-03",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "premier-banking",
+      "savings-account",
+      "fixed-deposit"
+    ],
+    "source": "StashAway",
+    "title": "Best Singapore priority banking accounts",
+    "excerpt": "Rates as of 3 December 2026: OCBC Premier requires S$350,000 with Premier Dividend+ up to 1.70%, alongside DBS Treasures welcome and fixed-deposit details.",
+    "url": "https://www.stashaway.sg/r/best-singapore-priority-banking-account",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "capitaltimes-tbill-ssb-dec-2026",
+    "date": "2026-12-03",
+    "bank": [],
+    "products": [
+      "rates",
+      "wealth-investment"
+    ],
+    "source": "Capital Times",
+    "title": "Singapore T-bill at 2.09% and January savings bond",
+    "excerpt": "The 6-month T-bill BS26124E auctioned on 3 December 2026 cut off at 2.09%, while the January 2027 SSB pays 1.87% in year one and averages 2.22% over 10 years.",
+    "url": "https://capitaltimes.asia/personal-finance/saving-banking/singapore-t-bill-2-09-percent-january-savings-bond/",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneysmart-finance-news-99-dec-2026",
+    "date": "2026-12-04",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "MoneySmart",
+    "title": "Finance news Singapore issue 99",
+    "excerpt": "The 4 December 2026 roundup led on OCBC 360 paying up to 5.25% p.a. from 1 December.",
+    "url": "https://blog.moneysmart.sg/trends/finance-news-singapore-issue-99/",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "spill-uob-wealth-fd-bundle-dec-2026",
+    "date": "2026-12-05",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "premier-banking",
+      "fixed-deposit",
+      "wealth-investment"
+    ],
+    "source": "Spill",
+    "title": "UOB Privilege wealth and fixed-deposit bundle",
+    "excerpt": "Checked 5 December 2026: Privilege clients investing in unit trusts, bonds or structured notes could get 2-month SGD fixed deposits at 2.80%, or 3.10% from S$500,000 invested, until 31 December.",
+    "url": "https://spill.sg/p/uob-privilege-wealth-fd-bundle-2026-07-31",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "dbs-physical-gold-token-press-release",
+    "date": "2026-12-08",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "wealth-investment",
+      "app-digital",
+      "premier-banking"
+    ],
+    "source": "DBS",
+    "title": "DBS launches tokenised physical gold for customers in Singapore from as little as one gram",
+    "excerpt": "DBS became the first Singapore bank to offer tokenised physical gold, from 1 gram at about S$160, to DBS/POSB, Treasures, Treasures Private Client and Private Bank customers via digibank.",
+    "url": "https://www.dbs.com/newsroom/DBS_launches_tokenised_physical_gold_for_customers_in_Singapore_from_as_little_as_one_gram",
+    "type": "press-release",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "st-dbs-tokenised-gold-dec-2026",
+    "date": "2026-12-08",
+    "bank": [
+      "DBS"
+    ],
+    "products": [
+      "wealth-investment",
+      "app-digital"
+    ],
+    "source": "Straits Times",
+    "title": "DBS Bank launches tokenised physical gold in Singapore, starting from 1g",
+    "excerpt": "The Straits Times reported DBS's tokenised physical gold launch from 1 gram; full text is paywalled.",
+    "url": "https://www.straitstimes.com/business/dbs-bank-launches-tokenised-physical-gold-in-singapore-starting-from-1g",
+    "type": "news",
+    "paywalled": true,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "fixeddepositrates-guide-dec-2026",
+    "date": "2026-12-09",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "FixedDepositRates.sg",
+    "title": "Best fixed deposit rates Singapore November-December 2026",
+    "excerpt": "Rates as of 9 December 2026: OCBC 1.95% for 12 months online, UOB 1.70% via TMRW until 31 December, DBS 1.00% board rate on small balances and 0.05% from S$20,000.",
+    "url": "https://fixeddepositrates.sg/guides/best-fixed-deposit-rates-singapore-nov-dec-2026/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "mymoneydecoder-500k-cash-dec-2026",
+    "date": "2026-12-10",
+    "bank": [
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates",
+      "wealth-investment"
+    ],
+    "source": "MyMoneyDecoder",
+    "title": "How to optimise S$500k cash in Singapore",
+    "excerpt": "Using 10 December 2026 rates: OCBC 360 pays 2.75% for Salary+Save+Spend, DBS Multiplier 2.10% for income plus two categories and UOB One 1.90% effective on S$150,000.",
+    "url": "https://mymoneydecoder.com/articles/how-to-optimise-500k-cash-singapore",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "ocbc-app-play-store-dec-2026",
+    "date": "2026-12-10",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "app-digital",
+      "wealth-investment"
+    ],
+    "source": "Google Play",
+    "title": "OCBC Singapore app listing",
+    "excerpt": "Updated 10 December 2026; the all-new OCBC app listing highlights smart shortcuts and a net-worth tab.",
+    "url": "https://play.google.com/store/apps/details?id=com.ocbc.mobile",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "cna-scam-money-mules-dec-2026",
+    "date": "2026-12-11",
+    "bank": [
+      "OCBC"
+    ],
+    "products": [
+      "scams"
+    ],
+    "source": "CNA",
+    "title": "Government official impersonation scams and money mules",
+    "excerpt": "At least 1,100 government-official impersonation cases involving physical cash handovers were recorded year to date with at least S$80 million lost, including a 4 December OCBC/MAS impersonation case.",
+    "url": "https://www.channelnewsasia.com/singapore/scams-government-official-impersonation-money-mules-crime-6710166",
+    "type": "news",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneysmart-savings-dec-2026",
+    "date": "2026-12-11",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS",
+      "Standard Chartered"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "MoneySmart",
+    "title": "Best savings accounts in Singapore with highest interest rates (December 2026)",
+    "excerpt": "Rates current as of 11 December 2026: Standard Chartered Bonus$aver up to 5.85%, OCBC 360 up to 5.25% (2.75% for salary, save and spend on S$100,000), DBS Multiplier up to 4.10% and UOB One up to 1.90% on S$150,000.",
+    "url": "https://blog.moneysmart.sg/savings-accounts/best-savings-accounts-singapore/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneybees-fd-dec-2026",
+    "date": "2026-12-11",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "TheMoneyBees",
+    "title": "Best fixed deposit rates in Singapore",
+    "excerpt": "As of 11 December 2026, 12-month fixed deposits paid 1.00% at DBS, 1.95% at OCBC and 1.70% at UOB.",
+    "url": "https://themoneybees.co/blog/best-fixed-deposit-rates-singapore",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneybees-park-cash-dec-2026",
+    "date": "2026-12-11",
+    "bank": [],
+    "products": [
+      "rates",
+      "wealth-investment",
+      "fixed-deposit"
+    ],
+    "source": "TheMoneyBees",
+    "title": "Where to park spare cash in Singapore",
+    "excerpt": "Updated 11 December 2026: the 6-month T-bill yielded 2.09%, the January SSB 1.87% in year one and the top 12-month fixed deposit 2.30%.",
+    "url": "https://themoneybees.co/blog/where-to-park-spare-cash-singapore",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "hwz-deposit-updates-dec-2026",
+    "date": "2026-12-11",
+    "bank": [
+      "UOB",
+      "OCBC"
+    ],
+    "products": [
+      "savings-account",
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "HardwareZone",
+    "title": "Latest S$ deposit updates part 3",
+    "excerpt": "Forum users discussed abandoning UOB One for OCBC 360 and fixed deposits, UOB Stash at 1.92% and OCBC promotions; thread updated 11 December 2026.",
+    "url": "https://forums.hardwarezone.com.sg/threads/lastest-s-deposit-updates-part-3.5575909/page-1181",
+    "type": "forum",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "hwz-borrowers-savers-dec-2026",
+    "date": "2026-12-11",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "HardwareZone",
+    "title": "ST: S'pore borrowers could face higher loan repayments from US rate hike, savers stand to gain",
+    "excerpt": "Forum discussion of a Straits Times report cited OCBC 360 at 5.25%, UOB Stash at 1.92% and DBS Multiplier at 4.1%.",
+    "url": "https://forums.hardwarezone.com.sg/threads/st-spore-borrowers-could-face-higher-loan-repayments-from-us-rate-hike-savers-stand-to-gain.7235368/",
+    "type": "forum",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "numbers-priority-banking-dec-2026",
+    "date": "2026-12-12",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "premier-banking"
+    ],
+    "source": "Numbers.sg",
+    "title": "Priority banking minimums in Singapore",
+    "excerpt": "Checked 12 December 2026: DBS Treasures, OCBC Premier and UOB Privilege each require S$350,000, with the next tier at S$1.5 million at DBS and OCBC.",
+    "url": "https://numbers.sg/rates/priority-banking/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "kopi-notes-uob-stash-dec-2026",
+    "date": "2026-12-13",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "The Kopi Notes",
+    "title": "UOB Stash Account review",
+    "excerpt": "Updated 13 December 2026: UOB Stash pays a 1.92% effective rate on S$100,000 since 1 November 2026.",
+    "url": "https://thekopinotes.com/best-savings-account-singapore/uob-stash/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "hwz-pixel-app-login-dec-2026",
+    "date": "2026-12-13",
+    "bank": [
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "app-digital"
+    ],
+    "source": "HardwareZone",
+    "title": "Google Pixel 10 series thread",
+    "excerpt": "Forum users reported DBS and UOB app login and fingerprint issues after an October Google Play system update; thread updated 13 December 2026.",
+    "url": "https://forums.hardwarezone.com.sg/threads/google-pixel-10-series.7031094/page-199",
+    "type": "forum",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "numbers-bonussaver-dec-2026",
+    "date": "2026-12-14",
+    "bank": [
+      "Standard Chartered"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "Numbers.sg",
+    "title": "Standard Chartered Bonus$aver rates",
+    "excerpt": "Checked 14 December 2026: Bonus$aver salary-plus-card spending earns 1.85% on S$100,000 since 1 May 2026, while the advertised 7.35% includes temporary bonuses.",
+    "url": "https://numbers.sg/rates/standard-chartered-bonussaver/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "uob-tmrw-play-store-dec-2026",
+    "date": "2026-12-14",
+    "bank": [
+      "UOB"
+    ],
+    "products": [
+      "app-digital",
+      "wealth-investment"
+    ],
+    "source": "Google Play",
+    "title": "UOB TMRW app listing",
+    "excerpt": "Updated 14 December 2026; the listing highlights the app's wealth section and a developer reply says a fingerprint login issue was resolved in version 19.16.4.",
+    "url": "https://play.google.com/store/apps/details?id=com.uob.mighty.app&hl=en",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneysmart-fd-dec-2026",
+    "date": "2026-12-15",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "MoneySmart",
+    "title": "Best fixed deposit accounts in Singapore (December 2026)",
+    "excerpt": "Rates accurate as of 15 December 2026: OCBC 1.95% for 12 months (minimum S$20,000), UOB 1.70% for 6/10/12 months (minimum S$10,000) and DBS 1.00% for 8-12 months (minimum S$1,000).",
+    "url": "https://blog.moneysmart.sg/fixed-deposits/best-fixed-deposit-accounts-singapore/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "misslobang-savings-dec-2026",
+    "date": "2026-12-15",
+    "bank": [
+      "Standard Chartered",
+      "OCBC",
+      "DBS",
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "MissLobang",
+    "title": "Best savings accounts Singapore 2026",
+    "excerpt": "Updated 15 December 2026: Bonus$aver 5.85%, OCBC 360 5.25%, DBS Multiplier 4.10% and UOB One 1.90% headline maxima, with a realistic salary-plus-spend ranking.",
+    "url": "https://www.misslobang.com/article/best-savings-accounts-singapore-2026",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "numbers-savings-dec-2026",
+    "date": "2026-12-15",
+    "bank": [
+      "DBS",
+      "OCBC",
+      "UOB"
+    ],
+    "products": [
+      "savings-account",
+      "rates"
+    ],
+    "source": "Numbers.sg",
+    "title": "Savings account rates in Singapore",
+    "excerpt": "Checked 15 December 2026: DBS Multiplier 1.80% on S$50,000 for salary plus spend, OCBC 360 1.60%/2.20% with Save, and UOB One 1.00% on the modelled balance.",
+    "url": "https://numbers.sg/rates/savings-accounts/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "numbers-fd-dec-2026",
+    "date": "2026-12-16",
+    "bank": [
+      "OCBC",
+      "UOB",
+      "DBS"
+    ],
+    "products": [
+      "fixed-deposit",
+      "rates"
+    ],
+    "source": "Numbers.sg",
+    "title": "Fixed deposit rates in Singapore",
+    "excerpt": "Checked 16 December 2026: 6/12-month fixed deposits paid OCBC 1.65%/1.95%, UOB 1.70%/1.70% and DBS 0.80%/1.00%.",
+    "url": "https://numbers.sg/rates/fixed-deposit-rates/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "numbers-tbills-dec-2026",
+    "date": "2026-12-16",
+    "bank": [],
+    "products": [
+      "rates",
+      "wealth-investment"
+    ],
+    "source": "Numbers.sg",
+    "title": "T-bill auction results",
+    "excerpt": "Checked 16 December 2026 against MAS: the 6-month T-bill cut off at 2.09% on 3 December and the 1-year at 1.92% on 15 October 2026.",
+    "url": "https://numbers.sg/rates/t-bills/",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  },
+  {
+    "id": "moneybees-tbill-vs-ssb-dec-2026",
+    "date": "2026-12-17",
+    "bank": [],
+    "products": [
+      "rates",
+      "wealth-investment"
+    ],
+    "source": "TheMoneyBees",
+    "title": "T-bill vs Singapore Savings Bond",
+    "excerpt": "Updated 17 December 2026: the December 6-month T-bill yielded 2.09% against the January SSB's 2.22% 10-year average.",
+    "url": "https://themoneybees.co/compare/t-bill-vs-ssb",
+    "type": "review",
+    "paywalled": false,
+    "retrieved_at": "2026-12-17",
+    "engagement": null
+  }
+]
