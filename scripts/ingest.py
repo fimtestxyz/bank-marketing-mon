@@ -76,15 +76,18 @@ def main():
         if not (start.isoformat() <= d <= as_of.isoformat()):
             continue
         url = (it.get("url") or "").split("?")[0]
+        if "youtube.com/watch" in url:  # v= param is the video identity
+            m = re.search(r"[?&]v=([\w-]+)", it.get("url") or "")
+            url = url + "?v=" + m.group(1) if m else url
         tkey = re.sub(r"[^a-z0-9\u4e00-\u9fff]+", "", title.lower())[:90]
         if (url and url in seen_url) or tkey in seen_title:
             continue
         cjk = len(re.findall(r"[\u4e00-\u9fff]", title))
-        if len(title.split()) < 4 and cjk < 8:  # quote/profile stub pages
-            continue
+        if it.get("type") != "social" and len(title.split()) < 4 and cjk < 8:
+            continue  # quote/profile stub pages (curated social exempt)
         toks = title_tokens(title)
         dup = False
-        for prev_toks, prev_date in seen_fuzzy:
+        for prev_toks, prev_date in (seen_fuzzy if it.get("type") != "social" else []):
             if abs((date.fromisoformat(d) - prev_date).days) <= 2 and toks and prev_toks:
                 if len(toks & prev_toks) / len(toks | prev_toks) > 0.72:
                     dup = True; break

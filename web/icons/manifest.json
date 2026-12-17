@@ -88,9 +88,10 @@
   "status": "ok"
  },
  "bastillepost.com": {
+  "bytes": 855,
   "items": 1,
-  "source": "fallback-initial",
-  "status": "fallback"
+  "source": "google.com/s2/favicons?domain=bastillepost.com",
+  "status": "ok"
  },
  "biggo.com": {
   "bytes": 608,
@@ -1714,6 +1715,12 @@
   "bytes": 852,
   "items": 1,
   "source": "https://d18w79e3uiqk2z.cloudfront.net/static/favicon.ico",
+  "status": "ok"
+ },
+ "youtube.com": {
+  "bytes": 247,
+  "items": 3,
+  "source": "https://youtube.com/favicon.ico",
   "status": "ok"
  },
  "zaobao.com.sg": {

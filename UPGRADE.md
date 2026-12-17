@@ -296,3 +296,7 @@ deploy, as with previous work.
 8. **Social expansion appetite** — pursue official-account analytics exports for
    owned channels; accept X/LinkedIn/WeChat/RedNote gaps as labelled, or fund a
    compliant listening vendor? (Recommend exports first, vendor only if gaps bite.)
+
+## Influencer Radar (shipped 2026-12-17, post-Phase-C)
+
+User-requested module: which influencers actively talk about OCBC vs DBS/UOB. Social feed expanded 60 → 130 cited posts (EN+ZH creator sweeps, YouTube added with ±1-day date flags); 89 voices classified with basis; competitor voice map, sentiment asymmetry, inferred winnable shortlist (9), competitor-exclusive active creators (11); KOL registry `config/influencers.json` seeded observed-not-contacted, followers null until verified, MAS/Governance compliance flags. X/LinkedIn/TikTok/RedNote/WeChat remain uncovered (official access or listening vendor decision still open).

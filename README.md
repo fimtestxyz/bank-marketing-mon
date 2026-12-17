@@ -137,3 +137,24 @@ Strategy: prove contribution, then decide what to do next.
 Deferred / decisions: CRM + budget data ownership and cadence, contribution
 targets, approved source markets (Compliance), and hosting/gating before any
 real internal figures go on the public site.
+
+## Influencer Radar — who is actively talking about OCBC?
+
+Shipped 2026-12-17 (post-Phase-C module). Social collection expanded
+60 → 130 cited posts (Instagram 79, Facebook 35, Threads 13, YouTube 3;
+69 new in `data/raw/social-influencer-2026-12-17.json`, EN + ZH creator
+sweeps; YouTube dates flagged ±1 day, engagement null). Dataset
+1,357 → 1,427 items.
+
+| Piece | Where | Notes |
+|---|---|---|
+| Voice leaderboard | `scripts/influencers.py`, Influencer radar section (after Events radar, before Scorecard) | 89 voices classified bank-official / media / creator-influencer / community / unknown with basis shown; posts, last-active + ACTIVE flag (30d), per-bank counts + mean sentiment, wealth posts, languages/markets, genuine engagement totals; filters bank/platform/type/language/active; every voice drills to cited posts. |
+| Competitor voice map | Influencer radar section | OCBC-only 17 voices (15 active) · DBS-only 16 (13) · UOB-only 9 (3) · multi-bank 42 (26) — inferred from observed posts, absence ≠ exclusivity. Sentiment asymmetry from single-bank posts only (Kopi Notes spread 0.421). |
+| Winnable shortlist | Influencer radar section | Inferred logic documented in UI: active non-bank voice + wealth-topic post + already talks OCBC → 9 voices (incl. Beansprout, Unique Prime Consultant, SingSaver, First World Citizens, Chill Yield Corner). Competitor-exclusive active creators: 11. Human review + compliance first. |
+| KOL registry | `config/influencers.json` | 84 observed non-bank voices seeded "observed — not contacted"; tier/market/language/relationship owner-editable; followers null until verified, never estimated; MAS advertising/disclosure + Governance-matrix flags on every entry. |
+
+Limits: social search is ranked, not exhaustive; excerpts are summaries
+except official Instagram captions; engagement genuine-only (89/130 posts);
+no follower/reach data; X/LinkedIn/TikTok/RedNote/WeChat not covered
+(no login-wall scraping). Author-type is rule-based inference, owner can
+override in the registry.

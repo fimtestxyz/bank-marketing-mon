@@ -1,0 +1,1182 @@
+{
+ "owner_note": "EDIT ME: KOL registry for Influencer Radar. Seeded 2026-12-17 from observed social voices in the feed; every entry starts 'observed — not contacted'. Set tier/market/language/relationship_status as relationships develop. followers MUST stay null until owner-supplied and verified — never estimate reach. author_type_override available if rule-based classification is wrong. Before any paid engagement: MAS advertising/disclosure review + Governance matrix check (approved market/channel) + approvals log entry.",
+ "compliance_note": "MAS advertising/disclosure review required before any paid influencer engagement (financial-product promotion, sponsored-content disclosure, no misleading return claims). Cross-reference Governance matrix: market/channel must be Compliance-approved (currently template — observation only). Record approver/date/version in config/governance.json approvals_log.",
+ "influencers": [
+  {
+   "author": "新加坡华人网 (@sgchinese.foodiesg)",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Beansprout (@growbeansprout)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "The Kopi Notes (@thekopinotes)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Singapore Investment Bloggers (@sginvestbloggers)",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "THE UNIQUE PRIME CONSULTANT (@uniqueprime.sg)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "AsiaOne (@asiaonecom)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "DollarsAndSense.sg (@dnssingapore)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "First World Citizens (@firstworldcitizens)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Suitesmile (@suitesmile)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Aaron Wee (@theweeblings0)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Ah Chung",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Bit-Riches @bit_riches",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Biz Kaypoh (@bizkaypoh)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Bloombird.Finance (@bloombird.igm)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Bobby Sim",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "BuildWealth",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Can Tan",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Chayapat (@chayapat_p)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Cheryl Chen",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Chill Yield Corner",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "civiq.sg (@civiq.sg)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "CNA (@channelnewsasia)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Darren Ng",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Darren Tan (@darrenteb)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Deal Duckling • SG Promos + Deals (@dealduckling)",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Derrick Tham (@d_ideas_studio)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "DLCuration | SG Referral Codes (@dlcuration)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Eric Prop Man",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Eunice Ong (@euniceyogafinance)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "FamilyHowAreYou (@familyhowareyou)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "FSMGlobal SG",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Hafid Harfian",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Hop or Stop (@hoporstop)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "I Love You Ms",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Imran Simon",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "IzzatiRizΔn 🦋 (@adiqizzt)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Jia Shun | Money for young adults (@jia__shun)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Jorden Tan",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Jorden Tan | SG Investing Diary (@jordentan)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Josh Tan - Theastuteparent",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Kim Chan Ho (@over_the_top_sing)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Latest Malaysia (@latestmalaysia)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Leapify (@leapifysolutions)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Lynne Lim",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Maggie Dumra (@minimemag)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Mary Tnlw (@marytnlw)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Micha Yulia",
+   "author_type_observed": "unknown",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "MissLobang",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Monkey Mind Capital (@monkeymindcapitalsg)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Nasi Lemak@Orchard Plaza (@la.pona)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Numbers.sg (@numbers.singapore)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Pinky | SG Mum Investing & FIRE (@pinky.piggymama)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Planners Inc (@plannersinc.sg)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "PYTCH | Cross-border Money & Life (@pytchmedia)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Redomiciled (@redomiciled)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Reshveen Rajendran (@sixpackinvestor)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Sam (@chalk.on.turtle)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "SBC Asia | Asia Leading Corporate Services (@sbcincorp)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Second Income Lab (@secondincomelabsg)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Sethisfy 🍸 (@sethisfyfinance)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "SG Deals & Freebies",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "SG Money School (@sgmoneyschool)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "SGAI Studio (@sgai.studio)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Shirley Lee (@surelywshirley)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Singapore Finance & Money Matters, Explained (@sgmoneyguru)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "SingSaver",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Sky Jack Wong @jack_wong_kok_hoe",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "TalkLifeAsia (@talklifeasia)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "the good life club 🇸🇬 (@thegoodlifeclub_sg)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "THE SHENTON BRIEF (@the.shenton.brief)",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "TheFinance.sg",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Tim Phillips (@timtalksmoneysg)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Wang Baoquan (@wang_baoquan)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "Wellness, mindset & glowth in my 40s (@vickys_choices)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "YU Yang @yangyuguoji",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "❤ (@babyaceal)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "區塊客 Blockcast.it @blockcast.it",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "哇哇财 (@luckywahwawacai)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "小虾米游狮城",
+   "author_type_observed": "community",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "强形巴刀巨厂 (@qxbdjc)",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "新加坡头条新闻",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "新加坡椰子网",
+   "author_type_observed": "media",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "熊老爹的加密生活 @_blockjam_",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  },
+  {
+   "author": "網友講什麼",
+   "author_type_observed": "creator-influencer",
+   "tier": null,
+   "market": null,
+   "language": null,
+   "relationship_status": "observed — not contacted",
+   "followers": null,
+   "compliance_flags": [
+    "MAS advertising/disclosure review required before any paid engagement",
+    "Governance matrix check (approved market/channel) before outreach"
+   ],
+   "notes": ""
+  }
+ ]
+}

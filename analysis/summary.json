@@ -1,5 +1,5 @@
 {
- "total": 1357,
+ "total": 1427,
  "months": [
   "2026-09",
   "2026-10",
@@ -9,17 +9,17 @@
  "by_type": {
   "news": 1207,
   "press-release": 55,
-  "social": 60,
+  "social": 130,
   "review": 33,
   "forum": 2
  },
  "by_language": {
   "en": {
-   "n": 1018,
-   "mean": 0.068,
-   "pos": 252,
-   "neu": 686,
-   "neg": 80
+   "n": 1069,
+   "mean": 0.071,
+   "pos": 268,
+   "neu": 720,
+   "neg": 81
   },
   "zh": {
    "n": 338,
@@ -29,10 +29,10 @@
    "neg": 19
   },
   "mixed": {
-   "n": 1,
-   "mean": 0.0,
-   "pos": 0,
-   "neu": 1,
+   "n": 20,
+   "mean": 0.106,
+   "pos": 7,
+   "neu": 13,
    "neg": 0
   }
  },
@@ -66,10 +66,10 @@
    "neg": 6
   },
   "SG": {
-   "n": 433,
-   "mean": 0.046,
-   "pos": 106,
-   "neu": 279,
+   "n": 437,
+   "mean": 0.045,
+   "pos": 107,
+   "neu": 282,
    "neg": 48
   },
   "TW": {
@@ -87,17 +87,21 @@
    "neg": 1
   },
   "unknown": {
-   "n": 343,
-   "mean": 0.116,
-   "pos": 102,
-   "neu": 223,
-   "neg": 18
+   "n": 409,
+   "mean": 0.118,
+   "pos": 124,
+   "neu": 266,
+   "neg": 19
   }
  },
  "by_source_top": [
   [
    "The Business Times",
    92
+  ],
+  [
+   "Instagram",
+   79
   ],
   [
    "The Straits Times",
@@ -108,8 +112,8 @@
    46
   ],
   [
-   "Instagram",
-   40
+   "Facebook",
+   35
   ],
   [
    "香港經濟日報HKET",
@@ -150,159 +154,155 @@
   [
    "The MileLion",
    20
-  ],
-  [
-   "AsiaOne",
-   18
   ]
  ],
  "overall": {
-  "n": 1357,
-  "mean": 0.059,
-  "pos": 311,
-  "neu": 947,
-  "neg": 99
+  "n": 1427,
+  "mean": 0.063,
+  "pos": 334,
+  "neu": 993,
+  "neg": 100
  },
  "banks": {
   "OCBC": {
    "overall": {
-    "n": 446,
-    "mean": 0.067,
-    "pos": 114,
-    "neu": 298,
+    "n": 490,
+    "mean": 0.074,
+    "pos": 129,
+    "neu": 327,
     "neg": 34
    },
-   "share_of_voice_pct": 32.3,
+   "share_of_voice_pct": 32.6,
    "by_month": {
     "2026-09": {
-     "n": 53,
-     "mean": 0.091,
+     "n": 55,
+     "mean": 0.088,
      "pos": 15,
-     "neu": 35,
+     "neu": 37,
      "neg": 3
     },
     "2026-10": {
-     "n": 123,
-     "mean": 0.031,
-     "pos": 24,
-     "neu": 88,
+     "n": 131,
+     "mean": 0.038,
+     "pos": 26,
+     "neu": 94,
      "neg": 11
     },
     "2026-11": {
-     "n": 176,
-     "mean": 0.097,
-     "pos": 48,
-     "neu": 119,
+     "n": 191,
+     "mean": 0.104,
+     "pos": 55,
+     "neu": 127,
      "neg": 9
     },
     "2026-12": {
-     "n": 94,
-     "mean": 0.045,
-     "pos": 27,
-     "neu": 56,
+     "n": 113,
+     "mean": 0.058,
+     "pos": 33,
+     "neu": 69,
      "neg": 11
     }
    },
    "by_dimension": {
     "market": {
-     "n": 105,
+     "n": 107,
      "mean": 0.043,
      "pos": 30,
-     "neu": 57,
+     "neu": 59,
      "neg": 18
     },
     "product-service": {
-     "n": 196,
-     "mean": 0.105,
-     "pos": 63,
-     "neu": 123,
+     "n": 237,
+     "mean": 0.113,
+     "pos": 78,
+     "neu": 149,
      "neg": 10
     },
     "corporate": {
-     "n": 145,
+     "n": 146,
      "mean": 0.034,
      "pos": 21,
-     "neu": 118,
+     "neu": 119,
      "neg": 6
     }
    },
    "by_type": {
     "press-release": 22,
     "news": 360,
-    "social": 36,
+    "social": 80,
     "review": 27,
     "forum": 1
    },
    "topics": [
     [
      "earnings-market",
-     95
+     103
     ],
     [
      "rates-deposits",
-     72
+     102
     ],
     [
      "wealth-products",
-     60
+     69
     ],
     [
      "campaigns-brand",
-     49
+     50
     ],
     [
      "service-digital",
-     20
+     25
     ],
     [
      "strategy-leadership",
      11
     ],
     [
-     "scams-security",
-     9
+     "fees-charges",
+     10
     ],
     [
-     "fees-charges",
+     "scams-security",
      9
     ]
    ],
    "products": [
     [
      "wealth-investment",
-     67
+     75
     ],
     [
      "rates",
-     54
-    ],
-    [
-     "campaign",
-     52
+     74
     ],
     [
      "savings-account",
-     44
+     62
     ],
     [
-     "earnings",
-     37
+     "campaign",
+     53
     ],
     [
      "fixed-deposit",
-     34
+     43
     ],
     [
-     "premier-banking",
-     19
-    ],
-    [
-     "savings",
-     19
+     "earnings",
+     38
     ],
     [
      "service",
-     18
+     23
+    ],
+    [
+     "premier-banking",
+     22
+    ],
+    [
+     "savings",
+     20
     ],
     [
      "wealth",
@@ -310,7 +310,7 @@
     ],
     [
      "360",
-     14
+     15
     ],
     [
      "fixed deposits",
@@ -319,6 +319,10 @@
     [
      "scams-security",
      9
+    ],
+    [
+     "app-digital",
+     8
     ],
     [
      "leadership",
@@ -333,16 +337,12 @@
      7
     ],
     [
+     "esg",
+     7
+    ],
+    [
      "cards",
      7
-    ],
-    [
-     "app-digital",
-     7
-    ],
-    [
-     "esg",
-     6
     ],
     [
      "Premier",
@@ -564,69 +564,69 @@
   },
   "DBS": {
    "overall": {
-    "n": 570,
-    "mean": 0.037,
-    "pos": 127,
-    "neu": 386,
-    "neg": 57
+    "n": 611,
+    "mean": 0.04,
+    "pos": 137,
+    "neu": 416,
+    "neg": 58
    },
-   "share_of_voice_pct": 41.3,
+   "share_of_voice_pct": 40.6,
    "by_month": {
     "2026-09": {
-     "n": 58,
-     "mean": 0.152,
+     "n": 60,
+     "mean": 0.147,
      "pos": 21,
-     "neu": 36,
+     "neu": 38,
      "neg": 1
     },
     "2026-10": {
-     "n": 165,
-     "mean": 0.039,
-     "pos": 29,
-     "neu": 121,
+     "n": 172,
+     "mean": 0.042,
+     "pos": 31,
+     "neu": 126,
      "neg": 15
     },
     "2026-11": {
-     "n": 198,
-     "mean": -0.041,
-     "pos": 27,
-     "neu": 142,
+     "n": 208,
+     "mean": -0.035,
+     "pos": 29,
+     "neu": 150,
      "neg": 29
     },
     "2026-12": {
-     "n": 149,
+     "n": 171,
      "mean": 0.093,
-     "pos": 50,
-     "neu": 87,
-     "neg": 12
+     "pos": 56,
+     "neu": 102,
+     "neg": 13
     }
    },
    "by_dimension": {
     "market": {
-     "n": 100,
-     "mean": -0.156,
+     "n": 102,
+     "mean": -0.152,
      "pos": 9,
-     "neu": 60,
+     "neu": 62,
      "neg": 31
     },
     "product-service": {
-     "n": 251,
+     "n": 288,
      "mean": 0.099,
-     "pos": 84,
-     "neu": 149,
-     "neg": 18
+     "pos": 94,
+     "neu": 175,
+     "neg": 19
     },
     "corporate": {
-     "n": 219,
+     "n": 221,
      "mean": 0.053,
      "pos": 34,
-     "neu": 177,
+     "neu": 179,
      "neg": 8
     }
    },
    "by_type": {
     "news": 494,
-    "social": 32,
+    "social": 73,
     "review": 23,
     "press-release": 20,
     "forum": 1
@@ -634,85 +634,85 @@
    "topics": [
     [
      "wealth-products",
-     117
+     128
     ],
     [
      "earnings-market",
-     95
+     105
     ],
     [
      "rates-deposits",
-     67
+     88
     ],
     [
      "campaigns-brand",
-     62
+     70
+    ],
+    [
+     "service-digital",
+     29
     ],
     [
      "strategy-leadership",
      27
     ],
     [
-     "service-digital",
-     24
-    ],
-    [
      "fees-charges",
-     13
+     14
     ],
     [
      "scams-security",
-     8
+     9
     ]
    ],
    "products": [
     [
      "wealth-investment",
-     113
+     124
     ],
     [
      "campaign",
-     63
+     71
     ],
     [
      "rates",
-     58
+     69
     ],
     [
      "fixed-deposit",
-     45
+     55
     ],
     [
      "premier-banking",
+     45
+    ],
+    [
+     "savings-account",
      40
     ],
     [
      "earnings",
-     31
+     32
+    ],
+    [
+     "service",
+     30
     ],
     [
      "leadership",
      28
     ],
     [
-     "savings-account",
-     27
-    ],
-    [
-     "service",
-     26
+     "app-digital",
+     18
     ],
     [
      "wealth",
      16
     ],
     [
-     "app-digital",
-     15
-    ],
-    [
      "scams-security",
-     11
+     12
     ],
     [
      "cards",
@@ -950,69 +950,69 @@
   },
   "UOB": {
    "overall": {
-    "n": 363,
-    "mean": 0.051,
-    "pos": 79,
-    "neu": 249,
+    "n": 404,
+    "mean": 0.056,
+    "pos": 88,
+    "neu": 281,
     "neg": 35
    },
-   "share_of_voice_pct": 26.3,
+   "share_of_voice_pct": 26.8,
    "by_month": {
     "2026-09": {
-     "n": 29,
-     "mean": 0.162,
+     "n": 31,
+     "mean": 0.151,
      "pos": 9,
-     "neu": 20,
+     "neu": 22,
      "neg": 0
     },
     "2026-10": {
-     "n": 100,
-     "mean": 0.042,
-     "pos": 17,
-     "neu": 75,
+     "n": 109,
+     "mean": 0.047,
+     "pos": 19,
+     "neu": 82,
      "neg": 8
     },
     "2026-11": {
-     "n": 139,
-     "mean": 0.035,
-     "pos": 31,
-     "neu": 92,
+     "n": 154,
+     "mean": 0.046,
+     "pos": 36,
+     "neu": 102,
      "neg": 16
     },
     "2026-12": {
-     "n": 95,
-     "mean": 0.05,
-     "pos": 22,
-     "neu": 62,
+     "n": 110,
+     "mean": 0.053,
+     "pos": 24,
+     "neu": 75,
      "neg": 11
     }
    },
    "by_dimension": {
     "market": {
-     "n": 79,
-     "mean": -0.061,
+     "n": 81,
+     "mean": -0.06,
      "pos": 13,
-     "neu": 46,
+     "neu": 48,
      "neg": 20
     },
     "product-service": {
-     "n": 133,
-     "mean": 0.104,
-     "pos": 39,
-     "neu": 88,
+     "n": 171,
+     "mean": 0.105,
+     "pos": 48,
+     "neu": 117,
      "neg": 6
     },
     "corporate": {
-     "n": 151,
-     "mean": 0.063,
+     "n": 152,
+     "mean": 0.062,
      "pos": 27,
-     "neu": 115,
+     "neu": 116,
      "neg": 9
     }
    },
    "by_type": {
     "news": 291,
-    "social": 30,
+    "social": 71,
     "review": 27,
     "press-release": 13,
     "forum": 2
@@ -1020,27 +1020,27 @@
    "topics": [
     [
      "earnings-market",
-     78
-    ],
-    [
-     "wealth-products",
-     54
+     88
     ],
     [
      "rates-deposits",
-     47
+     69
+    ],
+    [
+     "wealth-products",
+     62
     ],
     [
      "campaigns-brand",
-     21
+     24
     ],
     [
      "service-digital",
-     11
+     15
     ],
     [
      "fees-charges",
-     10
+     12
     ],
     [
      "strategy-leadership",
@@ -1054,31 +1054,31 @@
    "products": [
     [
      "wealth-investment",
-     56
+     64
     ],
     [
      "rates",
-     48
-    ],
-    [
-     "premier-banking",
-     27
-    ],
-    [
-     "earnings",
-     25
-    ],
-    [
-     "campaign",
-     25
+     62
     ],
     [
      "savings-account",
-     25
+     40
     ],
     [
      "fixed-deposit",
-     22
+     32
+    ],
+    [
+     "premier-banking",
+     31
+    ],
+    [
+     "campaign",
+     28
+    ],
+    [
+     "earnings",
+     26
     ],
     [
      "savings",
@@ -1086,6 +1086,10 @@
     ],
     [
      "wealth",
+     11
+    ],
+    [
+     "service",
      11
     ],
     [
@@ -1102,10 +1106,6 @@
     ],
     [
      "leadership",
-     8
-    ],
-    [
-     "service",
      8
     ],
     [
@@ -1145,12 +1145,16 @@
      5
     ],
     [
-     "Treasures",
-     4
+     "app-digital",
+     5
     ],
     [
      "esg",
-     3
+     4
+    ],
+    [
+     "Treasures",
+     4
     ],
     [
      "new-to-bank",
@@ -1158,10 +1162,6 @@
     ],
     [
      "digital",
-     3
-    ],
-    [
-     "app-digital",
      3
     ],
     [
@@ -1333,130 +1333,130 @@
  },
  "topics": {
   "campaigns-brand": {
-   "n": 131,
-   "mean": 0.239,
-   "pos": 99,
-   "neu": 31,
+   "n": 143,
+   "mean": 0.235,
+   "pos": 106,
+   "neu": 36,
    "neg": 1,
    "by_bank": {
     "OCBC": {
-     "n": 49,
-     "mean": 0.201,
+     "n": 50,
+     "mean": 0.197,
      "pos": 32,
-     "neu": 16,
+     "neu": 17,
      "neg": 1
     },
     "DBS": {
-     "n": 62,
-     "mean": 0.258,
-     "pos": 51,
-     "neu": 11,
+     "n": 70,
+     "mean": 0.252,
+     "pos": 56,
+     "neu": 14,
      "neg": 0
     },
     "UOB": {
-     "n": 21,
-     "mean": 0.193,
-     "pos": 10,
-     "neu": 11,
+     "n": 24,
+     "mean": 0.199,
+     "pos": 12,
+     "neu": 12,
      "neg": 0
     }
    }
   },
   "earnings-market": {
-   "n": 204,
-   "mean": -0.018,
-   "pos": 44,
-   "neu": 120,
+   "n": 217,
+   "mean": -0.01,
+   "pos": 48,
+   "neu": 129,
    "neg": 40,
    "by_bank": {
     "OCBC": {
-     "n": 95,
-     "mean": 0.058,
-     "pos": 30,
-     "neu": 48,
+     "n": 103,
+     "mean": 0.065,
+     "pos": 33,
+     "neu": 53,
      "neg": 17
     },
     "DBS": {
-     "n": 95,
-     "mean": -0.146,
-     "pos": 12,
-     "neu": 53,
+     "n": 105,
+     "mean": -0.124,
+     "pos": 14,
+     "neu": 61,
      "neg": 30
     },
     "UOB": {
-     "n": 78,
-     "mean": -0.061,
-     "pos": 14,
-     "neu": 45,
+     "n": 88,
+     "mean": -0.038,
+     "pos": 18,
+     "neu": 51,
      "neg": 19
     }
    }
   },
   "fees-charges": {
-   "n": 29,
-   "mean": 0.086,
+   "n": 31,
+   "mean": 0.081,
    "pos": 7,
-   "neu": 20,
+   "neu": 22,
    "neg": 2,
    "by_bank": {
     "OCBC": {
-     "n": 9,
-     "mean": 0.03,
+     "n": 10,
+     "mean": 0.027,
      "pos": 2,
-     "neu": 6,
+     "neu": 7,
      "neg": 1
     },
     "DBS": {
-     "n": 13,
-     "mean": 0.041,
+     "n": 14,
+     "mean": 0.038,
      "pos": 2,
-     "neu": 10,
+     "neu": 11,
      "neg": 1
     },
     "UOB": {
-     "n": 10,
-     "mean": 0.176,
+     "n": 12,
+     "mean": 0.146,
      "pos": 3,
-     "neu": 7,
+     "neu": 9,
      "neg": 0
     }
    }
   },
   "rates-deposits": {
-   "n": 158,
-   "mean": 0.194,
-   "pos": 69,
-   "neu": 86,
-   "neg": 3,
+   "n": 191,
+   "mean": 0.187,
+   "pos": 81,
+   "neu": 106,
+   "neg": 4,
    "by_bank": {
     "OCBC": {
-     "n": 72,
-     "mean": 0.182,
-     "pos": 30,
-     "neu": 42,
+     "n": 102,
+     "mean": 0.18,
+     "pos": 41,
+     "neu": 61,
      "neg": 0
     },
     "DBS": {
-     "n": 67,
-     "mean": 0.231,
-     "pos": 34,
-     "neu": 33,
-     "neg": 0
+     "n": 88,
+     "mean": 0.203,
+     "pos": 40,
+     "neu": 47,
+     "neg": 1
     },
     "UOB": {
-     "n": 47,
-     "mean": 0.188,
-     "pos": 22,
-     "neu": 24,
+     "n": 69,
+     "mean": 0.173,
+     "pos": 28,
+     "neu": 40,
      "neg": 1
     }
    }
   },
   "scams-security": {
-   "n": 18,
-   "mean": -0.31,
+   "n": 19,
+   "mean": -0.301,
    "pos": 1,
-   "neu": 7,
+   "neu": 8,
    "neg": 10,
    "by_bank": {
     "OCBC": {
@@ -1467,10 +1467,10 @@
      "neg": 4
     },
     "DBS": {
-     "n": 8,
-     "mean": -0.365,
+     "n": 9,
+     "mean": -0.338,
      "pos": 0,
-     "neu": 3,
+     "neu": 4,
      "neg": 5
     },
     "UOB": {
@@ -1483,31 +1483,31 @@
    }
   },
   "service-digital": {
-   "n": 54,
-   "mean": 0.076,
-   "pos": 18,
-   "neu": 31,
+   "n": 65,
+   "mean": 0.097,
+   "pos": 24,
+   "neu": 36,
    "neg": 5,
    "by_bank": {
     "OCBC": {
-     "n": 20,
-     "mean": 0.148,
-     "pos": 9,
-     "neu": 10,
+     "n": 25,
+     "mean": 0.163,
+     "pos": 12,
+     "neu": 12,
      "neg": 1
     },
     "DBS": {
-     "n": 24,
-     "mean": -0.032,
-     "pos": 4,
-     "neu": 15,
+     "n": 29,
+     "mean": -0.001,
+     "pos": 6,
+     "neu": 18,
      "neg": 5
     },
     "UOB": {
-     "n": 11,
-     "mean": 0.035,
-     "pos": 3,
-     "neu": 7,
+     "n": 15,
+     "mean": 0.05,
+     "pos": 4,
+     "neu": 10,
      "neg": 1
     }
    }
@@ -1543,31 +1543,31 @@
    }
   },
   "wealth-products": {
-   "n": 347,
-   "mean": 0.049,
-   "pos": 67,
-   "neu": 263,
+   "n": 363,
+   "mean": 0.053,
+   "pos": 72,
+   "neu": 274,
    "neg": 17,
    "by_bank": {
     "OCBC": {
-     "n": 60,
-     "mean": 0.099,
-     "pos": 14,
-     "neu": 45,
+     "n": 69,
+     "mean": 0.1,
+     "pos": 16,
+     "neu": 52,
      "neg": 1
     },
     "DBS": {
-     "n": 117,
-     "mean": 0.048,
-     "pos": 28,
-     "neu": 80,
+     "n": 128,
+     "mean": 0.049,
+     "pos": 30,
+     "neu": 89,
      "neg": 9
     },
     "UOB": {
-     "n": 54,
-     "mean": 0.053,
-     "pos": 7,
-     "neu": 46,
+     "n": 62,
+     "mean": 0.054,
+     "pos": 8,
+     "neu": 53,
      "neg": 1
     }
    }
@@ -1583,185 +1583,185 @@
    "neg": 2
   },
   "2026-W39": {
-   "n": 54,
-   "mean": 0.144,
+   "n": 55,
+   "mean": 0.142,
    "pos": 20,
-   "neu": 32,
+   "neu": 33,
    "neg": 2
   },
   "2026-W40": {
-   "n": 87,
-   "mean": 0.117,
-   "pos": 24,
-   "neu": 63,
+   "n": 90,
+   "mean": 0.115,
+   "pos": 25,
+   "neu": 65,
    "neg": 0
   },
   "2026-W41": {
-   "n": 98,
-   "mean": 0.006,
-   "pos": 21,
-   "neu": 64,
+   "n": 101,
+   "mean": 0.014,
+   "pos": 22,
+   "neu": 66,
    "neg": 13
   },
   "2026-W42": {
-   "n": 80,
-   "mean": 0.039,
-   "pos": 14,
-   "neu": 60,
+   "n": 83,
+   "mean": 0.04,
+   "pos": 15,
+   "neu": 62,
    "neg": 6
   },
   "2026-W43": {
-   "n": 89,
-   "mean": 0.037,
-   "pos": 13,
-   "neu": 72,
+   "n": 94,
+   "mean": 0.042,
+   "pos": 14,
+   "neu": 76,
    "neg": 4
   },
   "2026-W44": {
-   "n": 104,
-   "mean": 0.118,
+   "n": 106,
+   "mean": 0.115,
    "pos": 28,
-   "neu": 73,
+   "neu": 75,
    "neg": 3
   },
   "2026-W45": {
-   "n": 149,
-   "mean": -0.012,
-   "pos": 27,
-   "neu": 98,
+   "n": 154,
+   "mean": -0.001,
+   "pos": 30,
+   "neu": 100,
    "neg": 24
   },
   "2026-W46": {
-   "n": 86,
-   "mean": -0.002,
-   "pos": 13,
-   "neu": 63,
+   "n": 90,
+   "mean": 0.002,
+   "pos": 14,
+   "neu": 66,
    "neg": 10
   },
   "2026-W47": {
-   "n": 111,
+   "n": 115,
    "mean": 0.07,
-   "pos": 29,
-   "neu": 75,
+   "pos": 30,
+   "neu": 78,
    "neg": 7
   },
   "2026-W48": {
-   "n": 110,
-   "mean": 0.059,
+   "n": 112,
+   "mean": 0.058,
    "pos": 16,
-   "neu": 91,
+   "neu": 93,
    "neg": 3
   },
   "2026-W49": {
-   "n": 133,
-   "mean": 0.087,
-   "pos": 36,
-   "neu": 86,
-   "neg": 11
+   "n": 155,
+   "mean": 0.094,
+   "pos": 45,
+   "neu": 98,
+   "neg": 12
   },
   "2026-W50": {
-   "n": 142,
-   "mean": 0.085,
-   "pos": 40,
-   "neu": 95,
+   "n": 155,
+   "mean": 0.088,
+   "pos": 45,
+   "neu": 103,
    "neg": 7
   },
   "2026-W51": {
-   "n": 74,
+   "n": 77,
    "mean": 0.048,
    "pos": 19,
-   "neu": 48,
+   "neu": 51,
    "neg": 7
   }
  },
  "product_service_by_bank_month": {
   "OCBC": {
    "2026-09": {
-    "n": 25,
-    "mean": 0.079,
+    "n": 27,
+    "mean": 0.073,
     "pos": 7,
-    "neu": 16,
+    "neu": 18,
     "neg": 2
    },
    "2026-10": {
-    "n": 56,
-    "mean": 0.053,
-    "pos": 14,
-    "neu": 37,
+    "n": 63,
+    "mean": 0.067,
+    "pos": 16,
+    "neu": 42,
     "neg": 5
    },
    "2026-11": {
-    "n": 63,
-    "mean": 0.127,
-    "pos": 23,
-    "neu": 38,
+    "n": 78,
+    "mean": 0.14,
+    "pos": 30,
+    "neu": 46,
     "neg": 2
    },
    "2026-12": {
-    "n": 52,
-    "mean": 0.145,
-    "pos": 19,
-    "neu": 32,
+    "n": 69,
+    "mean": 0.142,
+    "pos": 25,
+    "neu": 43,
     "neg": 1
    }
   },
   "DBS": {
    "2026-09": {
-    "n": 25,
-    "mean": 0.146,
+    "n": 27,
+    "mean": 0.135,
     "pos": 10,
-    "neu": 14,
+    "neu": 16,
     "neg": 1
    },
    "2026-10": {
-    "n": 59,
-    "mean": 0.076,
-    "pos": 14,
-    "neu": 40,
+    "n": 65,
+    "mean": 0.081,
+    "pos": 16,
+    "neu": 44,
     "neg": 5
    },
    "2026-11": {
-    "n": 81,
-    "mean": 0.029,
-    "pos": 19,
-    "neu": 54,
+    "n": 90,
+    "mean": 0.036,
+    "pos": 21,
+    "neu": 61,
     "neg": 8
    },
    "2026-12": {
-    "n": 86,
-    "mean": 0.167,
-    "pos": 41,
-    "neu": 41,
-    "neg": 4
+    "n": 106,
+    "mean": 0.154,
+    "pos": 47,
+    "neu": 54,
+    "neg": 5
    }
   },
   "UOB": {
    "2026-09": {
-    "n": 11,
-    "mean": 0.086,
+    "n": 13,
+    "mean": 0.073,
     "pos": 2,
-    "neu": 9,
+    "neu": 11,
     "neg": 0
    },
    "2026-10": {
-    "n": 34,
-    "mean": 0.108,
-    "pos": 9,
-    "neu": 24,
+    "n": 41,
+    "mean": 0.111,
+    "pos": 11,
+    "neu": 29,
     "neg": 1
    },
    "2026-11": {
-    "n": 49,
-    "mean": 0.084,
-    "pos": 15,
-    "neu": 30,
+    "n": 64,
+    "mean": 0.099,
+    "pos": 20,
+    "neu": 40,
     "neg": 4
    },
    "2026-12": {
-    "n": 39,
-    "mean": 0.132,
-    "pos": 13,
-    "neu": 25,
+    "n": 53,
+    "mean": 0.117,
+    "pos": 15,
+    "neu": 37,
     "neg": 1
    }
   }

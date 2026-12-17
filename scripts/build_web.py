@@ -14,6 +14,7 @@ from fetch_icons import item_domain  # noqa: E402
 from phase_a import build_phase_a  # noqa: E402
 from phase_b import build_phase_b  # noqa: E402
 from phase_c import build_phase_c  # noqa: E402
+from influencers import build_influencers  # noqa: E402
 
 
 def main():
@@ -42,7 +43,8 @@ def main():
                .replace("__ICONS__", json.dumps(icons))
                .replace("__PHASEA__", json.dumps(build_phase_a(items), ensure_ascii=False))
                .replace("__PHASEB__", json.dumps(build_phase_b(items), ensure_ascii=False))
-               .replace("__PHASEC__", json.dumps(build_phase_c(items), ensure_ascii=False)))
+               .replace("__PHASEC__", json.dumps(build_phase_c(items), ensure_ascii=False))
+               .replace("__INFLUENCERS__", json.dumps(build_influencers(items), ensure_ascii=False)))
     out = ROOT / "web/index.html"
     out.write_text(html)
     print(f"web/index.html {len(html)//1024}KB, {len(items)} items, "

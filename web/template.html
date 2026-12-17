@@ -91,7 +91,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
  <div class="brand"><h1>Bank Marketing Monitor</h1><span class="win">OCBC · DBS · UOB · <span id="window"></span> · every claim cited</span></div>
  <nav class="sections" aria-label="Report sections">
   <a href="#overview">Overview</a><a href="#connections">Connections</a><a href="#banks">Banks compared</a>
-  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#markets">Markets</a><a href="#events">Events radar</a><a href="#scorecard">Scorecard</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
+  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#markets">Markets</a><a href="#events">Events radar</a><a href="#influencers">Influencer radar</a><a href="#scorecard">Scorecard</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
  </nav></div></header>
 <main class="wrap">
 <section id="overview"><div class="eyebrow">Executive overview</div>
@@ -211,6 +211,31 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 <div id="eventRegistry"></div>
 </section>
 
+<section id="influencers"><div class="eyebrow">Influencer radar</div>
+<h2>Who is actively talking about OCBC?</h2>
+<p class="takeaway" id="infTake"></p>
+<div class="grid g3" id="infKpis"></div>
+<h3 style="margin-top:26px">Competitor voice map — non-bank voices</h3>
+<p class="takeaway">Grouped by which banks each voice actually talked about in this feed. <span class="badge inferred">inferred</span> from observed posts only — absence here is not proof a voice never posts about a bank.</p>
+<div class="grid g2" id="infVoice"></div>
+<h3 style="margin-top:26px">Author leaderboard</h3>
+<p class="takeaway">Every social author in the feed, classified bank-official / media / creator-influencer / community / unknown with the basis shown. <strong>Active</strong> = posted within 30 days of the window end. Engagement totals sum only genuinely collected counts; follower/reach figures are never invented (registry field stays null until verified).</p>
+<form class="filters" id="infFilters">
+<label>Bank talked about<select id="infBank"><option value="">All banks</option><option>OCBC</option><option>DBS</option><option>UOB</option></select></label>
+<label>Platform<select id="infPlatform"><option value="">All platforms</option></select></label>
+<label>Author type<select id="infType"><option value="">All types</option><option>creator-influencer</option><option>media</option><option>community</option><option>bank-official</option><option>unknown</option></select></label>
+<label>Language<select id="infLang"><option value="">All languages</option><option value="en">English</option><option value="zh">中文 Chinese</option><option value="mixed">Mixed 中英</option></select></label>
+<label>Activity<select id="infActive"><option value="">All voices</option><option value="active">Active only (30d)</option></select></label>
+</form>
+<p class="mut" id="infCount" aria-live="polite"></p>
+<div class="card tablewrap" id="infTable"></div>
+<h3 style="margin-top:26px">Winnable &amp; competitor-exclusive voices</h3>
+<div class="grid g2" id="infWinnable"></div>
+<div class="card" id="infAsymmetry"></div>
+<h3 style="margin-top:26px">KOL registry &amp; compliance</h3>
+<div class="card" id="infRegistry"></div>
+</section>
+
 <section id="scorecard"><div class="eyebrow">Phase C · Effectiveness scorecard</div>
 <h2>Prove contribution — honestly</h2>
 <p class="takeaway">Marketing reports <strong>contribution</strong> to qualified leads, activity, engagement and deepening; <strong>Business owns acquisition targets</strong>. Public-feed numbers are labelled <span class="pill proxy">PROXY</span> and drill to cited items. Lead, budget and client-experience measures are explicit empty states until an owner-supplied aggregate extract is validated — no placeholder numbers.</p>
@@ -245,7 +270,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 </dialog>
 
 <script>
-const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__, PB=__PHASEB__, PC=__PHASEC__;
+const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__, PB=__PHASEB__, PC=__PHASEC__, PI=__INFLUENCERS__;
 const BANKS=['OCBC','DBS','UOB'], BC={OCBC:'#c8102e',DBS:'#dd5b16',UOB:'#0f4c9c'};
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mean=a=>a.length?a.reduce((x,i)=>x+i.sentiment.score,0)/a.length:null;
@@ -272,7 +297,7 @@ function itemCard(i,compact=false){
    :'No lexicon terms matched — scored neutral by default.';
  return `<article class="item ${s.label}" data-id="${esc(i.id)}">
   <div class="cite">${srcIcon(i)}<span class="src">${esc(cleanSource(i.source))}</span><time datetime="${i.date}">${i.date}</time>
-   <span class="badge">${esc(i.type)}</span>${pay}${via}
+   <span class="badge">${esc(i.type)}</span>${pay}${via}${i.date_approx?'<span class="badge pay" title="'+esc(i.date_note||'Date estimated')+'">date ≈ ±1d</span>':''}
    ${i.language&&i.language!=='en'?`<span class="badge">${i.language==='zh'?'中文':'中英 mixed'}</span>`:''}
    ${i.market&&i.market!=='unknown'?`<span class="badge inferred" title="Market inferred: ${esc(i.market_basis||'')}">${esc(i.market)}</span>`:''}
    <span class="score ${s.label}">${s.label==='positive'?'▲':s.label==='negative'?'▼':'●'} ${s.label} ${fmt(s.score)}</span><span>${esc(s.dimension)}</span>${eng?`<span>${esc(eng)}</span>`:''}</div>
@@ -544,6 +569,13 @@ observation-only until Compliance approves markets in the Governance matrix. Eve
 from keywords with basis terms; upcoming events appear only when a future date is stated in the text; post-event
 metrics are an empty-state template until internal data exists. Social limits are unchanged: no X route, and
 LinkedIn / WeChat / RedNote are not covered — no login-wall scraping, gaps labelled rather than circumvented.</p>
+<p><strong>Influencer radar.</strong> Social authors are grouped into voices and classified bank-official / media /
+creator-influencer / community / unknown by stated rules (<code>scripts/influencers.py</code>); the basis is shown per
+voice and the owner can override in <code>config/influencers.json</code>. Active means a post within 30 days of the
+window end. Per-bank sentiment for a multi-bank post is that post's single score, so asymmetry is computed from
+single-bank posts only. No follower or reach figures are collected or estimated. X, LinkedIn, TikTok, RedNote and
+WeChat are not covered — no login-wall scraping. Paid engagement requires MAS advertising/disclosure review and a
+Governance-matrix check first.</p>
 <p>${evBtn('Audit all '+ITEMS.length+' cited items →','All collected items',ITEMS)}</p>`;
 
 /* ---------- timeline filters ---------- */
@@ -815,6 +847,72 @@ const LANG_LABEL={en:'English',zh:'中文 Chinese',mixed:'Mixed 中英'};
     :`<div class="empty"><strong>Real extract: empty state.</strong> ${esc(real.requirement||('Status: '+real.status))}</div>`)
   +(ex?`<h4>${pill('EXAMPLE','example')} Example-extract demo — maths only, not OCBC data</h4><p class="small mut">${esc(ex.label)}</p>`+metricsTable(ex.metrics,'EXAMPLE attribution tier'):'');
 })();
+
+/* ---------- influencer radar ---------- */
+(function(){
+ const byKey=Object.fromEntries(PI.authors.map(a=>[a.key,a]));
+ const typePill=t=>pill(t,t==='creator-influencer'?'okp':t==='bank-official'?'flag':t==='unknown'?'empty-state':'proxy');
+ const engTxt=a=>[a.likes_total!==null?'likes '+a.likes_total:null,a.comments_total!==null?'comments '+a.comments_total:null,a.views_total!==null?'views '+a.views_total:null].filter(Boolean).join(' · ')||'— not collected';
+ const bankCell=(a,b)=>a.bank_counts[b]?a.bank_counts[b]+' · '+fmt(a.bank_sentiment[b]):'0';
+ const activeNonBank=PI.authors.filter(a=>a.active&&a.author_type!=='bank-official');
+ const activeCreators=PI.authors.filter(a=>a.active&&a.author_type==='creator-influencer');
+ $('infTake').innerHTML=`${PI.social_posts} cited social posts from ${PI.authors_total} voices (${Object.entries(PI.by_platform).map(([k,v])=>k+' '+v).join(' · ')}), as of ${PI.as_of}. `+
+  `${activeNonBank.length} non-bank voices posted in the last ${PI.active_days} days; ${activeCreators.length} are creator-influencers. `+
+  `Not covered: ${PI.coverage.not_covered.join(', ')} — no login-wall scraping, gaps labelled.`;
+ $('infKpis').innerHTML=[
+  ['Social posts / voices',PI.social_posts+' / '+PI.authors_total],
+  ['Active non-bank voices (30d)',activeNonBank.length],
+  ['Active creator-influencers',activeCreators.length],
+  ['Posts with genuine engagement',PI.engagement_bearing_posts+' / '+PI.social_posts],
+  ['Winnable shortlist (inferred)',PI.winnable.length],
+  ['Competitor-exclusive active creators',PI.competitor_exclusive_active.length]]
+  .map(([k,v])=>`<div class="card"><div class="eyebrow">${esc(k)}</div><div style="font-size:26px;font-weight:800">${esc(v)}</div></div>`).join('');
+ $('infVoice').innerHTML=Object.entries(PI.voice_map).map(([label,g])=>`<article class="card">
+  <h3>${esc(label)}</h3><p class="takeaway">${g.authors} voices · ${g.active_authors} active · ${g.posts} posts</p>
+  <p class="small">${g.names.map(esc).join(' · ')||'— none in feed'}</p>
+  ${g.evidence_ids.length?evIds('Cited posts →',label+' voices',g.evidence_ids,'Non-bank voices; inferred from observed posts'):''}</article>`).join('');
+ const platSel=$('infPlatform');
+ [...new Set(PI.authors.flatMap(a=>a.platforms))].sort().forEach(p=>platSel.innerHTML+=`<option>${esc(p)}</option>`);
+ function renderInf(){
+  const bank=$('infBank').value,plat=platSel.value,type=$('infType').value,lang=$('infLang').value,act=$('infActive').value;
+  const rows=PI.authors.filter(a=>(!bank||a.bank_counts[bank]>0)&&(!plat||a.platforms.includes(plat))
+   &&(!type||a.author_type===type)&&(!lang||a.languages.includes(lang))&&(!act||a.active));
+  $('infCount').textContent=rows.length+' voices match (most posts first)';
+  $('infTable').innerHTML='<table><tr><th>Voice</th><th>Platforms</th><th>Posts</th><th>Last active</th><th>OCBC n · mean</th><th>DBS n · mean</th><th>UOB n · mean</th><th>Wealth posts</th><th>Engagement (genuine only)</th><th>Evidence</th></tr>'
+   +rows.map(a=>`<tr><td><b>${esc(a.author)}</b> ${typePill(a.author_type)}<div class="small mut">${esc(a.type_basis)} · ${esc(a.voice)} · ${a.languages.join('/')} · markets ${a.markets.join('/')}</div>
+     <div class="small mut">topics: ${a.topics.map(esc).join(', ')||'—'}</div></td>
+    <td>${a.platforms.map(esc).join(', ')}</td><td>${a.posts}</td>
+    <td>${a.last_date}${a.active?' '+pill('ACTIVE','okp'):''}<div class="small mut">since ${a.first_date}</div></td>
+    <td>${bankCell(a,'OCBC')}</td><td>${bankCell(a,'DBS')}</td><td>${bankCell(a,'UOB')}</td>
+    <td>${a.wealth_posts}</td><td class="small">${esc(engTxt(a))}<div class="mut">${a.engagement_posts}/${a.posts} posts with engagement</div></td>
+    <td>${evIds('Posts →',a.author+' — cited social posts',a.evidence_ids,a.type_basis)}</td></tr>`).join('')
+   +'</table>'+(rows.length?'':'<p class="mut">No voices match. Clear a filter.</p>');
+ }
+ $('infFilters').addEventListener('change',renderInf); renderInf();
+ const voiceList=(keys,empty)=>keys.length?keys.map(k=>{const a=byKey[k];return `<p><b>${esc(a.author)}</b> ${typePill(a.author_type)} — ${a.posts} posts, last ${a.last_date}, OCBC ${a.bank_counts.OCBC} · DBS ${a.bank_counts.DBS} · UOB ${a.bank_counts.UOB}, wealth posts ${a.wealth_posts}, mean ${fmt(a.mean_sentiment)} ${evIds('Posts →',a.author,a.evidence_ids)}</p>`}).join(''):`<p class="mut">${empty}</p>`;
+ $('infWinnable').innerHTML=
+  `<article class="card ok"><h3>Winnable shortlist <span class="badge inferred">inferred</span></h3>
+   <p class="small mut">${esc(PI.winnable_logic)}</p>${voiceList(PI.winnable,'No voice meets the winnable criteria in this feed.')}
+   <h4>Active creators already talking OCBC</h4>${voiceList(PI.active_ocbc_creators,'None active in the last 30 days.')}</article>`
+  +`<article class="card gap"><h3>Competitor-exclusive active creators</h3>
+   <p class="small mut">Active creator/community voices observed talking only about DBS or only about UOB — competitor voices or poach targets; human judgement required, absence of OCBC posts in this feed is not proof of exclusivity.</p>
+   ${voiceList(PI.competitor_exclusive_active,'None in feed.')}</article>`;
+ $('infAsymmetry').innerHTML='<h3>Sentiment asymmetry — same voice, different tone per bank</h3>'
+  +'<p class="small mut">Computed from single-bank posts only (a multi-bank post carries one score for all banks it mentions, so per-bank means from shared posts cannot differ). Spread ≥ 0.25 shown.</p>'
+  +(PI.asymmetry.length?PI.asymmetry.map(x=>`<p><b>${esc(x.author)}</b> spread ${x.spread}: ${Object.entries(x.bank_sentiment).map(([b,v])=>b+' '+fmt(v)+' (n='+x.bank_counts[b]+')').join(' · ')} ${evIds('Posts →',x.author,x.evidence_ids)}</p>`).join('')
+    :'<p class="mut">No voice shows a ≥0.25 single-bank sentiment spread in this feed — most creator posts compare all three banks in one post. Stated, not filled.</p>');
+ const regRows=PI.authors.filter(a=>a.author_type!=='bank-official');
+ $('infRegistry').innerHTML=`<p class="takeaway">Owner-editable registry: <code>config/influencers.json</code> (tier, market, language, relationship status, compliance flags, notes). Every observed voice ships as <strong>observed — not contacted</strong>; followers stay <strong>null</strong> until owner-supplied and verified — never estimated.</p>
+  <p>${pill('COMPLIANCE','flag')} ${esc(PI.compliance_note||'MAS advertising/disclosure review required before any paid influencer engagement; cross-reference the Governance matrix (approved markets/channels) before outreach.')}</p>
+  <p class="small mut">${esc(PI.coverage.note)}</p>
+  <details><summary>Registry status for ${regRows.length} non-bank voices</summary><div class="tablewrap"><table>
+  <tr><th>Voice</th><th>Type</th><th>Tier</th><th>Market / language</th><th>Relationship</th><th>Followers</th><th>Compliance flags</th></tr>
+  ${regRows.map(a=>`<tr><td><b>${esc(a.author)}</b></td><td>${esc(a.author_type)}</td><td>${esc(a.registry.tier||'— unset')}</td>
+   <td>${esc(a.registry.market||a.markets.join('/'))} / ${esc(a.registry.language||a.languages.join('/'))}</td>
+   <td>${esc(a.registry.relationship_status)}</td><td>${a.registry.followers===null?'null — not verified':esc(a.registry.followers)}</td>
+   <td class="small">${a.registry.compliance_flags.map(esc).join('; ')}</td></tr>`).join('')}</table></div></details>`;
+})();
+
 
 /* nav active state + keyboard activation for SVG evidence points */
 const navLinks=[...document.querySelectorAll('nav.sections a')];

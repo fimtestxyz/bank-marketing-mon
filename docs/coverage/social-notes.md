@@ -47,3 +47,22 @@ Output: `social.json` — 61 posts. Dates in file run 2026-09-18 to 2026-12-15 (
 - One selected Facebook URL (BuildWealth "Wealth management tiers" permalink) could not be matched back in the parsed pool and was dropped rather than reconstructed.
 - Cross-posted duplicates (same content on IG + FB + Threads) were generally kept once, on the platform where it was first/best documented, except where platform-specific engagement differed materially.
 - Nothing was fabricated: every item has a real returned URL, date, author and engagement (or null where abbreviated/unshown).
+
+## Influencer Radar expansion — 2026-12-17 (second collection)
+Output: `data/raw/social-influencer-2026-12-17.json` — 69 new posts
+(Instagram 38, Facebook 23, Threads 5, YouTube 3), zero URL overlap with the
+first collection. EN creator sweep: 10 social.search calls, 49 posts kept
+from a 270-post pool (official accounts/news outlets/stock-only/non-SG
+excluded; 25 previously-collected posts re-surfaced and excluded).
+ZH sweep: 7 social.search calls with languages=["zh"], 17 posts kept —
+dominated by the OCBC 360 5.25% cycle (30 Nov–2 Dec), DBS Physical Gold
+Token launch (8–9 Dec) and monthly FD comparison infographics;
+priority-banking ZH creator content essentially absent.
+YouTube: 3 creator videos via browser.search + watch-page text. Watch pages
+show title/description only — no publish date, channel field or engagement.
+Channel identity from description text; dates estimated ±1 day from search
+metadata and flagged `date_approx` in data and UI. Engagement null.
+Dataset after ingest: 1,427 items, 130 social (the social exemption in
+ingest also retains 1 post from the first raw file previously dropped by
+fuzzy dedupe). Social excerpts from search remain summaries, not verbatim.
+X/LinkedIn/TikTok/RedNote/WeChat still not covered — no login-wall scraping.
