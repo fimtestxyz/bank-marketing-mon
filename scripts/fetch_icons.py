@@ -109,11 +109,18 @@ def norm_domain(host):
     return host[4:] if host.startswith("www.") else host
 
 def item_domain(item):
-    """Originating publisher domain for an item (not the redirector)."""
+    """Originating publisher domain for an item (not the redirector).
+
+    Phase B items carry source_url (publisher homepage from the RSS
+    <source url=...> attribute), mapping new zh/market publishers without
+    hand-maintaining SOURCE_DOMAINS for each one."""
     if item["source"] in SOURCE_DOMAINS:
         return SOURCE_DOMAINS[item["source"]]
-    host = norm_domain(urlparse(item.get("url", "")).netloc)
-    return host if host and "news.google" not in host else None
+    for key in ("source_url", "url"):
+        host = norm_domain(urlparse(item.get(key) or "").netloc)
+        if host and "news.google" not in host:
+            return host
+    return None
 
 def fetch(url, timeout=12):
     req = urllib.request.Request(url, headers=UA)

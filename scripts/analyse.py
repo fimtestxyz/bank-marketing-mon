@@ -20,6 +20,10 @@ def main():
     months = sorted({i["date"][:7] for i in items})
     summary = {"total": len(items), "months": months,
                "by_type": dict(Counter(i["type"] for i in items)),
+               "by_language": {lang: agg([i for i in items if i.get("language") == lang])
+                               for lang in ("en", "zh", "mixed")},
+               "by_market": {mk: agg([i for i in items if i.get("market") == mk])
+                             for mk in sorted({i.get("market", "unknown") for i in items})},
                "by_source_top": Counter(i["source"] for i in items).most_common(15),
                "overall": agg(items), "banks": {}, "topics": {}, "dimensions": {}}
     bank_items = {b: [i for i in items if b in i["bank"]] for b in BANKS}

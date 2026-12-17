@@ -1,6 +1,19 @@
 # UPGRADE.md — From sentiment monitor to International Wealth marketing command view
 
-Status: **Phase A built and deployed 2026-12-17** (owner-approved); Phases B/C remain plan. Phase A shipped: 3e governance matrix template + approval flags + competitor-activity checks (`config/governance.json`, EXAMPLE rows only), 3a calendar/registry + spike rhythm + investment empty-state (`config/calendar.json`), 3b inferred funnel tagging (368/749) + 21 campaign clusters + RM kit v1 draft with cited claims (`config/rm-kit.json`), 3g manual digest (`scripts/digest.py`, no schedule). Deferred within Phase A: real approved markets, budget figures, RM approvals — all owner/Compliance inputs, shown as template/empty states. This document
+Status: **Phases A and B built and deployed 2026-12-17** (owner-approved);
+Phase C remains plan. Phase B shipped: §4.1 bilingual Chinese sentiment
+(simplified + traditional lexicon, negation/intensifiers, rationale with
+lang; re-scoring changed zero pre-existing items), per-market collection
+editions reversing the SG-only exclusion (zh-SG/zh-HK/zh-TW/en-HK/en-MY/en-ID;
+dataset 749 -> 1,357 items, 中文 338), 3f localisation views (inferred market
+with basis per item; per-market SOV/sentiment/language/wealth-share;
+observation-only governance cross-reference), 3c events/partnerships radar
+(inferred tagging with basis, 58 tagged; bank x category matrix; whitespace
+vs OCBC; upcoming only when a future date is stated in text — none in window;
+our-events registry + post-event scorecard template in `config/events.json`).
+Honest limits found: SG Chinese coverage thin via Google News zh-SG (6 中文
+items infer to SG); gala/golf/sponsorship tag zero in news titles; social
+gaps (X/LinkedIn/WeChat/RedNote) unchanged and labelled. Phase A shipped: 3e governance matrix template + approval flags + competitor-activity checks (`config/governance.json`, EXAMPLE rows only), 3a calendar/registry + spike rhythm + investment empty-state (`config/calendar.json`), 3b inferred funnel tagging (368/749) + 21 campaign clusters + RM kit v1 draft with cited claims (`config/rm-kit.json`), 3g manual digest (`scripts/digest.py`, no schedule). Deferred within Phase A: real approved markets, budget figures, RM approvals — all owner/Compliance inputs, shown as template/empty states. This document
 defines how `bank-marketing-mon` upgrades from a sentiment monitor into a decision
 tool for the **Head of International Wealth Marketing**, mapped responsibility-by-
 responsibility to that role. Build order, effort and open decisions are at the end;
@@ -216,7 +229,7 @@ Effort = agent-days, labelled estimates (±50%), build + verification included.
 digest. Effort ~10–15 agent-days. Value: forward planning + competitor response
 discipline immediately; governance scaffolding ready for Compliance input.
 
-**Phase B — See the source markets.** §4.1 Chinese sentiment, 3f localisation views
+**Phase B — See the source markets. DONE 2026-12-17.** §4.1 Chinese sentiment, 3f localisation views
 + per-market collection, 3c events/partnerships radar. Effort ~9–14. Value:
 International Wealth lens proper; premium-expression and whitespace per market.
 

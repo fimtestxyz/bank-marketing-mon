@@ -7,6 +7,13 @@ Labels: >=0.15 positive, <=-0.15 negative, else neutral.
 Also tags dimension: market (share price/earnings/macro) vs product-service
 (customers, products, service, campaigns) vs corporate (strategy/leadership/ESG).
 Every score carries rationale = matched terms with weights.
+
+Phase B: bilingual. Chinese finance/marketing lexicon (simplified + traditional
+variants) matched as substrings, longest-term-first with span exclusion so
+利润增长 does not double-count 增长; negation = negator char within 3 chars
+before the match (terms that themselves start with a negator, e.g. 不及预期,
+are never flipped); intensifiers scale. Rationale entries carry lang en/zh.
+Chinese dimension keywords feed the same market vs product-service split.
 """
 import math, re
 
@@ -58,6 +65,93 @@ PRODUCT = ["account","deposit","savings","premier","treasures","privilege","mult
  "one account","wealth","investment","unit trust","insurance","card","app","digital","branch",
  "customer","campaign","promotion","cashback","reward","scam","outage","service","fee"]
 
+# --- Chinese lexicon (Phase B): simplified + traditional variants ---
+POS_ZH = {
+ "利润增长":2,"利潤增長":2,"净利增长":2,"淨利增長":2,"盈利增长":2,"盈利增長":2,
+ "净利润创新高":2,"淨利潤創新高":2,"创新高":1.5,"創新高":1.5,"超预期":2,"超預期":2,
+ "优于预期":2,"優於預期":2,"好于预期":2,"好於預期":2,"业绩亮眼":1.5,"業績亮眼":1.5,
+ "上调评级":1.5,"上調評級":1.5,"上调目标价":1.5,"上調目標價":1.5,"增持":1,
+ "股息增加":1.5,"增加派息":1.5,"派息增加":1.5,"回购股份":1,"回購股份":1,
+ "增长":1,"增長":1,"上升":0.8,"上涨":1,"上漲":1,"攀升":1.2,"飙升":1.5,"飆升":1.5,
+ "强劲":1.2,"強勁":1.2,"稳健":1,"穩健":1,"最佳":1.2,"获奖":1.5,"獲獎":1.5,"荣获":1.5,"榮獲":1.5,
+ "推出":0.5,"上线":0.5,"上線":0.5,"新产品":0.5,"新產品":0.5,"合作":0.5,"战略合作":0.8,"戰略合作":0.8,
+ "扩张":0.5,"擴張":0.5,"开设分行":0.5,"開設分行":0.5,"新分行":0.5,
+ "调高存款利率":1,"調高存款利率":1,"上调利率":0.8,"上調利率":0.8,"提高利率":0.8,
+ "存款利率上调":1,"存款利率上調":1,"高息":0.8,"优惠":0.5,"優惠":0.5,"回赠":0.5,"回贈":0.5,
+ "现金回赠":0.8,"現金回贈":0.8,"奖赏":0.5,"獎賞":0.5,"受欢迎":1,"受歡迎":1,"好评":1.2,"好評":1.2,
+ "满意":1,"滿意":1,"便捷":1,"方便":0.7,"里程碑":1,"创新":1,"創新":1,"首家":0.5,"首間":0.5,
+ "可持续":0.5,"可持續":0.5,"捐赠":0.5,"捐贈":0.5,"招聘":0.5,
+ "获批":0.5,"獲批":0.5,"复苏":1,"復甦":1,"反弹":1,"反彈":1,"乐观":1,"樂觀":1,"提振":1,
+ "财富流入":1.5,"財富流入":1.5,"资金流入":1.2,"資金流入":1.2,"资产管理规模增长":1.5,"資產管理規模增長":1.5,
+ "新资金":1,"新資金":1,"翻倍":1.2,"倍增":1.2,"三倍":1,"破纪录":1.5,"破紀錄":1.5,
+ "成功阻止":1.5,"成功攔截":1.5,"成功拦截":1.5,"追回":1,"保护客户":0.8,"保護客戶":0.8,
+ "赞助":0.5,"贊助":0.5,"支持中小企业":0.5,"支持中小企業":0.5,
+}
+NEG_ZH = {
+ "利润下降":2,"利潤下降":2,"净利下降":2,"淨利下降":2,"盈利下降":2,"利润下滑":2,"利潤下滑":2,
+ "不及预期":2,"不及預期":2,"低於預期":2,"低于预期":2,"逊于预期":2,"遜於預期":2,"下调评级":1.5,"下調評級":1.5,
+ "下调目标价":1.5,"下調目標價":1.5,"减持":1,"減持":1,"抛售":2,"拋售":2,"暴跌":2,"大跌":1.8,
+ "下跌":1,"下滑":1.2,"重挫":1.8,"走低":1,"亏损":1.5,"虧損":1.5,"疲弱":1.2,"疲软":1.2,"疲軟":1.2,
+ "逆风":1,"逆風":1,"压力":0.7,"壓力":0.7,"风险":0.5,"風險":0.5,"系统故障":2,"系統故障":2,
+ "服务中断":2,"服務中斷":2,"中断":1.2,"中斷":1.2,"故障":1.5,"投诉":1.5,"投訴":1.5,"不满":1.2,"不滿":1.2,
+ "愤怒":1.5,"憤怒":1.5,"诈骗":1.5,"詐騙":1.5,"欺诈":1.5,"欺詐":1.5,"钓鱼":1.5,"釣魚":1.5,
+ "数据泄露":2,"數據洩露":2,"泄露":1.5,"洩露":1.5,"黑客":1.5,"罚款":1.5,"罰款":1.5,"处罚":1.5,"處罰":1.5,
+ "调查":1.2,"調查":1.2,"诉讼":1.5,"訴訟":1.5,"起诉":1.2,"起訴":1.2,"裁员":1.5,"裁員":1.5,
+ "关闭分行":1,"關閉分行":1,"收费上调":1.5,"收費上調":1.5,"调高收费":1.5,"調高收費":1.5,
+ "警告":1,"谨慎":0.7,"謹慎":0.7,"看淡":1.2,"负面":1,"負面":1,"担忧":0.7,"擔憂":0.7,"忧虑":0.7,"憂慮":0.7,
+ "失望":1.5,"放缓":1,"放緩":1,"收缩":1,"收縮":1,"违约":1.5,"違約":1.5,"不良贷款":1.5,"不良貸款":1.5,
+ "坏账":1.5,"壞賬":1.5,"拨备":0.5,"撥備":0.5,"减值":1.5,"減值":1.5,"下调利率":0.5,"下調利率":0.5,
+ "存款外流":1.5,"资金外流":1.2,"資金外流":1.2,"辞职":1,"辭職":1,"卸任":0.7,"争议":1.2,"爭議":1.2,
+ "批评":1,"批評":1,"道歉":1,"延迟":0.7,"延遲":0.7,"排队":0.5,"排隊":0.5,"无法登录":1.5,"無法登錄":1.5,
+ "无法登入":1.5,"無法登入":1.5,"错误":0.5,"錯誤":0.5,"受害":1,"损失":1,"損失":1,"被骗":1.2,"被騙":1.2,
+}
+INTENS_ZH = {"大幅":1.5,"显著":1.4,"顯著":1.4,"强劲":1.3,"強勁":1.3,"急剧":1.5,"急劇":1.5,"创纪录":1.3,"創紀錄":1.3}
+NEGATORS_ZH = "不没沒未无無非勿"
+MARKET_ZH = ["股价","股價","股票","股息","派息","盈利","利润","利潤","净利","淨利","业绩","業績",
+ "息差","美联储","美聯儲","分析师","分析師","目标价","目標價","估值","季度","季报","季報","财报","財報","抛售","拋售"]
+PRODUCT_ZH = ["账户","賬戶","帐户","賬號","账号","存款","定存","储蓄","儲蓄","理财","理財","财富","財富",
+ "私人银行","私人銀行","信用卡","分行","客户","客戶","诈骗","詐騙","服务","服務","收费","收費",
+ "手机银行","手機銀行","网上银行","網上銀行","优惠","優惠","回赠","回贈","黄金","黃金","保险","保險","基金"]
+
+def _score_zh(text):
+    """Chinese lexicon pass. Returns (total, matched) with span exclusion."""
+    total, matched, used = 0.0, [], []
+    terms = sorted([(t, w, 1) for t, w in POS_ZH.items()] +
+                   [(t, w, -1) for t, w in NEG_ZH.items()], key=lambda x: -len(x[0]))
+    for term, w, sign in terms:
+        start = 0
+        while True:
+            idx = text.find(term, start)
+            if idx < 0:
+                break
+            start = idx + len(term)
+            if any(idx < u[1] and idx + len(term) > u[0] for u in used):
+                continue  # overlaps a longer term already counted
+            used.append((idx, idx + len(term)))
+            mult = 1.0
+            before = text[max(0, idx - 3):idx]
+            if term[0] not in NEGATORS_ZH and any(c in NEGATORS_ZH for c in before):
+                mult = -0.8
+            for k, v in INTENS_ZH.items():
+                if text[max(0, idx - len(k)):idx] == k:
+                    mult *= v
+                    break
+            val = sign * w * mult
+            total += val
+            matched.append({"term": term, "weight": round(val, 2), "lang": "zh"})
+    return total, matched
+
+def detect_language(text):
+    """zh / mixed / en by script counts in title+excerpt. Basis kept simple
+    and stated: CJK chars vs Latin letters."""
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", text))
+    latin = len(re.findall(r"[A-Za-z]", text))
+    if cjk >= 6 and cjk * 2 >= latin:
+        return "zh"
+    if cjk >= 4:
+        return "mixed"
+    return "en"
+
 def score_text(text):
     t = " " + re.sub(r"\s+", " ", text.lower()) + " "
     tokens = re.findall(r"[a-z']+", t)
@@ -73,11 +167,14 @@ def score_text(text):
                     mult *= INTENS[before[-1]]
                 val = sign * w * mult
                 total += val
-                matched.append({"term": term, "weight": round(val, 2)})
+                matched.append({"term": term, "weight": round(val, 2), "lang": "en"})
+    zh_total, zh_matched = _score_zh(text)
+    total += zh_total
+    matched += zh_matched
     s = math.tanh(total / 4.0)
     label = "positive" if s >= 0.15 else "negative" if s <= -0.15 else "neutral"
-    dim_scores = {"market": sum(t.count(k) for k in MARKET),
-                  "product-service": sum(t.count(k) for k in PRODUCT)}
+    dim_scores = {"market": sum(t.count(k) for k in MARKET) + sum(text.count(k) for k in MARKET_ZH),
+                  "product-service": sum(t.count(k) for k in PRODUCT) + sum(text.count(k) for k in PRODUCT_ZH)}
     dim = max(dim_scores, key=dim_scores.get) if max(dim_scores.values()) > 0 else "corporate"
     if dim_scores["market"] and dim_scores["product-service"]:
         dim = "market" if dim_scores["market"] > dim_scores["product-service"] else "product-service"

@@ -90,7 +90,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
  <div class="brand"><h1>Bank Marketing Monitor</h1><span class="win">OCBC · DBS · UOB · <span id="window"></span> · every claim cited</span></div>
  <nav class="sections" aria-label="Report sections">
   <a href="#overview">Overview</a><a href="#connections">Connections</a><a href="#banks">Banks compared</a>
-  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
+  <a href="#timeline">Timeline</a><a href="#topics">Topics &amp; products</a><a href="#calendar">Calendar</a><a href="#campaigns">Campaigns &amp; RM kit</a><a href="#governance">Governance</a><a href="#markets">Markets</a><a href="#events">Events radar</a><a href="#strategy">Strategy</a><a href="#method">Method &amp; sources</a>
  </nav></div></header>
 <main class="wrap">
 <section id="overview"><div class="eyebrow">Executive overview</div>
@@ -133,7 +133,9 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 <label>Type<select id="fType"><option value="">All types</option></select></label>
 <label>Topic<select id="fTopic"><option value="">All topics</option></select></label>
 <label>Month<select id="fMonth"><option value="">All months</option></select></label>
-<label>Search<input id="fQ" type="search" placeholder="360, gold, scam, source…"></label>
+<label>Language<select id="fLang"><option value="">All languages</option><option value="en">English</option><option value="zh">中文 Chinese</option><option value="mixed">Mixed 中英</option></select></label>
+<label>Market<select id="fMarket"><option value="">All markets</option></select></label>
+<label>Search<input id="fQ" type="search" placeholder="360, gold, 华侨, 黄金, source…"></label>
 </form>
 <p class="mut" id="count" aria-live="polite"></p><div id="list"></div>
 <button id="more" class="primary">Show more cited items</button>
@@ -184,6 +186,30 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 <div class="card tablewrap" id="govChecks"></div>
 </section>
 
+<section id="markets"><div class="eyebrow">Phase B · Source-market localisation</div>
+<h2>See the source markets</h2>
+<p class="takeaway" id="marketsTake"></p>
+<div class="grid g3" id="langCards"></div>
+<h3 style="margin-top:26px">Per-market voice, sentiment and premium expression</h3>
+<p class="takeaway">Market is <span class="badge inferred">inferred</span> per item (subsidiary phrasing, then publisher domain, then collection edition — basis on every card). Wealth share and positive rate are premium-expression proxies from coverage, not brand tracking. All markets are <strong>observation-only</strong> until Compliance supplies the approved list (Governance section).</p>
+<div class="card tablewrap" id="marketTable"></div>
+<div class="card" id="localisationNotes"></div>
+</section>
+
+<section id="events"><div class="eyebrow">Phase B · Events &amp; partnerships radar</div>
+<h2>Premium experiences: who owns which room?</h2>
+<p class="takeaway" id="eventsTake"></p>
+<div class="card tablewrap" id="eventMatrix"></div>
+<h3 style="margin-top:26px">Whitespace vs OCBC</h3>
+<div class="grid g2" id="eventGaps"></div>
+<h3 style="margin-top:26px">Most recent tagged events &amp; partnerships</h3>
+<p class="takeaway">Inferred keyword tagging with basis terms on each card. Upcoming events are listed only when a future date is genuinely stated in the item text.</p>
+<div id="eventUpcoming"></div>
+<div id="eventRecent"></div>
+<h3 style="margin-top:26px">Our experiences registry &amp; post-event scorecard — template</h3>
+<div id="eventRegistry"></div>
+</section>
+
 <section id="strategy"><div class="eyebrow">Strategy for OCBC</div>
 <h2>What to do next</h2>
 <p class="takeaway">Each recommendation carries its evidence button. If a claim cannot be traced to cited items, it does not belong here.</p>
@@ -205,7 +231,7 @@ dialog#drawer{width:100vw;max-width:none;height:94vh;max-height:94vh;border-radi
 </dialog>
 
 <script>
-const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__;
+const ITEMS=__ITEMS__, S=__SUMMARY__, INSIGHTS=__INSIGHTS_MD__, ICONS=__ICONS__, PA=__PHASEA__, PB=__PHASEB__;
 const BANKS=['OCBC','DBS','UOB'], BC={OCBC:'#c8102e',DBS:'#dd5b16',UOB:'#0f4c9c'};
 const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mean=a=>a.length?a.reduce((x,i)=>x+i.sentiment.score,0)/a.length:null;
@@ -233,6 +259,8 @@ function itemCard(i,compact=false){
  return `<article class="item ${s.label}" data-id="${esc(i.id)}">
   <div class="cite">${srcIcon(i)}<span class="src">${esc(cleanSource(i.source))}</span><time datetime="${i.date}">${i.date}</time>
    <span class="badge">${esc(i.type)}</span>${pay}${via}
+   ${i.language&&i.language!=='en'?`<span class="badge">${i.language==='zh'?'中文':'中英 mixed'}</span>`:''}
+   ${i.market&&i.market!=='unknown'?`<span class="badge inferred" title="Market inferred: ${esc(i.market_basis||'')}">${esc(i.market)}</span>`:''}
    <span class="score ${s.label}">${s.label==='positive'?'▲':s.label==='negative'?'▼':'●'} ${s.label} ${fmt(s.score)}</span><span>${esc(s.dimension)}</span>${eng?`<span>${esc(eng)}</span>`:''}</div>
   <h4><a href="${esc(i.url)}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a></h4>
   ${!compact&&i.excerpt&&i.excerpt!==i.title?`<p class="excerpt">${esc(i.excerpt.slice(0,340))}${i.excerpt.length>340?'…':''}</p>`:''}
@@ -319,7 +347,9 @@ $('kpis').innerHTML=[
  ['OCBC mean sentiment',fmt(mean(bankItems('OCBC'))),bankItems('OCBC'),'OCBC coverage'],
  ['Social posts',q({type:'social'}).length,q({type:'social'}),'Social coverage'],
  ['Direct source links',direct+' / '+ITEMS.length,ITEMS.filter(i=>!isGoogle(i)),'Items with direct (non-Google-News) URLs'],
- ['Paywalled previews',ITEMS.filter(i=>i.paywalled===true).length,ITEMS.filter(i=>i.paywalled===true),'Paywalled items, labelled previews']]
+ ['Paywalled previews',ITEMS.filter(i=>i.paywalled===true).length,ITEMS.filter(i=>i.paywalled===true),'Paywalled items, labelled previews'],
+ ['中文 / mixed items',ITEMS.filter(i=>i.language!=='en').length,ITEMS.filter(i=>i.language!=='en'),'Chinese and mixed-language coverage'],
+ ['Source markets',PB.markets.filter(m=>m.n>0&&m.market!=='unknown').length+' · '+PB.market_known_pct+'% known',ITEMS.filter(i=>i.market!=='unknown'),'Items with inferred source market']]
  .map(([k,v,items,t])=>`<button type="button" class="kpi evidence" data-title="${esc(t)}" data-ids="${items.map(i=>i.id).join(',')}"><b>${v}</b><span>${k} · audit →</span></button>`).join('');
 
 /* ---------- weekly attention chart ---------- */
@@ -475,7 +505,7 @@ $('methodCard').innerHTML=`
 <p><strong>Coverage.</strong> ${ITEMS.length} items, ${ITEMS[0].date} → ${ITEMS[ITEMS.length-1].date}: ${Object.entries(S.by_type).map(([k,v])=>k+' '+v).join(' · ')}.
 ${direct} items link directly to the publisher; ${ITEMS.length-direct} link via Google News RSS and are labelled as such.
 ${ITEMS.filter(i=>i.paywalled===true).length} items are flagged paywalled previews; RSS paywall status is unknown and stated per item. No paywall was bypassed.</p>
-<p><strong>Sentiment.</strong> Reproducible lexicon scorer (<code>scripts/sentiment.py</code>), directional not ground truth, English-only.
+<p><strong>Sentiment.</strong> Reproducible lexicon scorer (<code>scripts/sentiment.py</code>), directional not ground truth, bilingual English/Chinese (Phase B).
 Each item shows its matched terms under “Why this score”. Market, product/service and corporate dimensions are separated so share-price noise does not masquerade as customer sentiment.</p>
 <p><strong>Connections.</strong> Threads and related items are inferred from shared bank/topic/product tags, keywords and timing; each thread states its basis.
 Competitor “no answer” means no matching item in this collected feed within the window. Correlation is not causation.</p>
@@ -491,21 +521,32 @@ Product matching by name is sparse-tagging-limited. Raw files and collector prov
 EXAMPLE/template/draft until owner and Compliance replace them. Funnel tags and campaign clusters are inferred
 from keywords/tags/timing with basis retained. Budget, approved markets and approvals are never invented —
 empty states state what data is required. Manual digest: <code>python3 scripts/digest.py</code> (no schedule).</p>
+<p><strong>Phase B.</strong> Sentiment is now bilingual: a Chinese finance/marketing lexicon (simplified + traditional,
+negation and intensifier handling, longest-term matching) sits beside the English one in <code>scripts/sentiment.py</code>;
+matched terms show their language under “Why this score”. Language per item is detected by script counts (en / 中文 / mixed).
+Collection expanded beyond Singapore via per-market Google News editions (zh-SG, zh-HK, zh-TW, en-HK, en-MY, en-ID in
+<code>config.json</code>); source market is inferred per item with basis stated on the card, and every market remains
+observation-only until Compliance approves markets in the Governance matrix. Events/partnerships tagging is inferred
+from keywords with basis terms; upcoming events appear only when a future date is stated in the text; post-event
+metrics are an empty-state template until internal data exists. Social limits are unchanged: no X route, and
+LinkedIn / WeChat / RedNote are not covered — no login-wall scraping, gaps labelled rather than circumvented.</p>
 <p>${evBtn('Audit all '+ITEMS.length+' cited items →','All collected items',ITEMS)}</p>`;
 
 /* ---------- timeline filters ---------- */
-const F={bank:'',sent:'',type:'',topic:'',month:'',q:'',shown:40};
+const F={bank:'',sent:'',type:'',topic:'',month:'',lang:'',market:'',q:'',shown:40};
 const fill=(id,vals)=>{$(id).innerHTML+=vals.map(v=>`<option>${esc(v)}</option>`).join('')};
 fill('fType',[...new Set(ITEMS.map(i=>i.type))].sort());fill('fTopic',topicNames);fill('fMonth',S.months);
+$('fMarket').innerHTML+=PB.markets.filter(m=>m.n>0).map(m=>`<option value="${m.market}">${m.market} · ${esc(m.name)} (${m.n})</option>`).join('');
 function render(){
  const list=ITEMS.filter(i=>(!F.bank||i.bank.includes(F.bank))&&(!F.sent||i.sentiment.label===F.sent)
   &&(!F.type||i.type===F.type)&&(!F.topic||i.topics.includes(F.topic))&&(!F.month||i.date.startsWith(F.month))
+  &&(!F.lang||i.language===F.lang)&&(!F.market||i.market===F.market)
   &&(!F.q||text(i).includes(F.q)||i.source.toLowerCase().includes(F.q))).slice().sort((a,b)=>byDate(b,a));
  $('count').textContent=list.length+' cited items match (newest first)';
  $('list').innerHTML=list.slice(0,F.shown).map(i=>itemCard(i)).join('')||'<p class="mut">No items match. Clear a filter or search.</p>';
  $('more').style.display=list.length>F.shown?'':'none';
 }
-[['fBank','bank'],['fSent','sent'],['fType','type'],['fTopic','topic'],['fMonth','month']].forEach(([id,k])=>
+[['fBank','bank'],['fSent','sent'],['fType','type'],['fTopic','topic'],['fMonth','month'],['fLang','lang'],['fMarket','market']].forEach(([id,k])=>
  $(id).addEventListener('change',e=>{F[k]=e.target.value;F.shown=40;render()}));
 $('fQ').addEventListener('input',e=>{F.q=e.target.value.toLowerCase();F.shown=40;render()});
 $('filters').addEventListener('submit',e=>e.preventDefault());
@@ -619,6 +660,75 @@ $('govChecks').innerHTML='<table><tr><th>Competitor activity</th><th>Channel</th
   <td>${evIds('Sources →',c.bank+' '+c.theme+' ('+c.channel+')',(PA.campaigns.find(x=>x.bank===c.bank&&x.theme===c.theme)||{}).evidence_ids||[])}</td></tr>`).join('')+'</table>'
  +`<p class="small mut">Showing 30 of ${PA.governance_checks.length} checks (bank × theme × channel). All flag while the matrix is template-only.</p>`;
 
+
+
+/* ---------- Phase B: markets / localisation ---------- */
+const LANG_LABEL={en:'English',zh:'中文 Chinese',mixed:'Mixed 中英'};
+(function(){
+ const zh=PB.languages.zh, mixed=PB.languages.mixed, en=PB.languages.en;
+ $('marketsTake').textContent=`Chinese-language coverage is now scored, not neutral-by-default: ${zh.n} 中文 items (mean ${fmt(zh.mean)}) and ${mixed.n} mixed items (mean ${fmt(mixed.mean)}) beside ${en.n} English items (mean ${fmt(en.mean)}). Market is known (inferred) for ${PB.market_known_pct}% of items.`;
+ $('langCards').innerHTML=['en','zh','mixed'].map(lang=>{const L=PB.languages[lang];
+  return `<article class="card"><div class="eyebrow">${LANG_LABEL[lang]}</div>
+  <div class="num" style="font-size:28px;font-weight:800">${L.n}</div>
+  <p class="mut">mean sentiment ${fmt(L.mean)} · OCBC ${L.banks.OCBC.n} / DBS ${L.banks.DBS.n} / UOB ${L.banks.UOB.n} bank-tagged</p>
+  <div class="actions">${evIds('Cited items →',LANG_LABEL[lang]+' coverage',L.evidence_ids,'Language detected by script counts; sentiment bilingual lexicon')}</div></article>`}).join('');
+ $('marketTable').innerHTML='<table><tr><th>Market (inferred)</th><th>Items</th><th>Mean</th><th>Languages</th>'
+  +BANKS.map(b=>`<th>${b} n / SOV / mean</th>`).join('')
+  +'<th>Wealth share</th><th>Positive</th><th>Top topics</th><th>Audit</th></tr>'
+  +PB.markets.map(m=>`<tr><td><b>${m.market}</b> ${esc(m.name)}<div class="small mut">${esc(m.governance)}</div></td>
+   <td>${m.n}</td><td>${fmt(m.mean)}</td>
+   <td>${Object.entries(m.languages).map(([k,v])=>esc(k)+' '+v).join('<br>')||'—'}</td>
+   ${BANKS.map(b=>{const x=m.banks[b];return `<td>${x.n?evIds(x.n+' / '+x.sov_pct+'% / '+fmt(x.mean),m.market+' · '+b,x.evidence_ids,'Inferred market; basis on each card'):'0 / —'}</td>`}).join('')}
+   <td>${m.wealth_share_pct===null?'—':evIds(m.wealth_share_pct+'%',m.market+' wealth-products',m.wealth.evidence_ids)}</td>
+   <td>${m.positive_pct===null?'—':m.positive_pct+'%'}</td>
+   <td>${m.topics.map(([t,n])=>esc(t)+' '+n).join('<br>')||'—'}</td>
+   <td>${m.n?evIds('Sources →',m.market+' '+m.name+' coverage',m.evidence_ids):'—'}</td></tr>`).join('')
+  +'</table><p class="small mut">SOV is within-market bank-tagged share. Small-n markets are directional only — audit the cited items before acting. Unknown = no subsidiary phrasing, publisher ccTLD or edition hint.</p>';
+ const sg=PB.markets.find(m=>m.market==='SG'), hk=PB.markets.find(m=>m.market==='HK');
+ const notes=[];
+ if(sg&&hk&&hk.n)notes.push(`<strong>SG vs HK premium expression:</strong> wealth-products share of coverage is ${sg.wealth_share_pct}% in SG (${sg.n} items) vs ${hk.wealth_share_pct}% in HK (${hk.n} items); positive rate ${sg.positive_pct}% vs ${hk.positive_pct}%. Coverage proxies only — not brand tracking.`);
+ const zhBanks=['OCBC','DBS','UOB'].map(b=>b+' '+PB.languages.zh.banks[b].n+' (mean '+fmt(PB.languages.zh.banks[b].mean)+')').join(' · ');
+ notes.push(`<strong>Chinese-language voice:</strong> bank-tagged 中文 items — ${zhBanks}. Compare with English SOV in Banks compared before assuming the SG English story travels.`);
+ if(sg&&(sg.languages.zh||0)<15)notes.push(`<strong>Singapore Chinese coverage is thin via this route:</strong> only ${sg.languages.zh||0} 中文 items inferred SG — the zh-SG Google News edition mostly surfaces English coverage, and Zaobao Chinese headlines are not captured as Chinese text. SG Chinese sentiment is therefore not yet measured; HK/TW Chinese coverage is the working sample.`);
+ const thin=PB.markets.filter(m=>m.n>0&&m.n<15&&m.market!=='unknown').map(m=>m.market+' ('+m.n+')');
+ if(thin.length)notes.push(`<strong>Thin coverage, honest limits:</strong> ${thin.join(', ')} have under 15 items in this window — treat as observation, not measurement. Local-language social (WeChat, RedNote) remains uncovered; see Method.`);
+ $('localisationNotes').innerHTML='<h3>Localisation read</h3>'+notes.map(n=>`<p>${n}</p>`).join('')
+  +'<p class="small mut">Consistency check is evidence-based: open any market cell above and compare cited premium/wealth items across markets. No approved-market determination is made here.</p>';
+})();
+
+/* ---------- Phase B: events & partnerships radar ---------- */
+(function(){
+ const E=PB.events;
+ $('eventsTake').innerHTML=`${E.tagged_n} items tagged as events/partnerships (<span class="badge inferred">inferred</span> keyword tagging, basis on each card) across ${E.matrix.length} categories. Gaps below mean absence in this collected feed, not proof of absence in market.`;
+ $('eventMatrix').innerHTML='<table><tr><th>Category (inferred)</th><th>All</th>'
+  +BANKS.map(b=>`<th>${b} n / mean</th>`).join('')+'</tr>'
+  +E.matrix.map(row=>`<tr><td><b>${esc(row.category)}</b></td>
+   <td>${row.all.n?evIds(String(row.all.n),row.category+' — all banks',row.all.evidence_ids):'0'}</td>
+   ${BANKS.map(b=>{const x=row.banks[b];return `<td>${x.n?evIds(x.n+' / '+fmt(x.mean),b+' · '+row.category,x.evidence_ids,'Inferred event/partnership tagging'):'0 / —'}</td>`}).join('')}</tr>`).join('')
+  +'</table><p class="small mut">One item can carry multiple categories. Generic 合作/sponsor mentions alone do not qualify — a strong term or two weak terms are required. 艺术/藝術 can be metaphorical in wealth content; audit basis terms before treating a tag as a real event. Gala/golf/sponsorship rows at zero mean competitor premium events barely surface in news titles — the radar needs the manual registry and official channels to see them.</p>';
+ $('eventGaps').innerHTML=E.gaps.length?E.gaps.map(g=>`<article class="card gap">
+  <div class="eyebrow">Whitespace in feed</div><h3>${esc(g.category)}</h3>
+  <p>OCBC <strong>${g.ocbc}</strong> tagged items vs DBS <strong>${g.competitors.DBS}</strong> · UOB <strong>${g.competitors.UOB}</strong>.</p>
+  <p class="mut">${esc(g.basis)}</p>
+  <div class="actions">${evIds('Competitor evidence →',g.category+' competitor items',
+    (E.matrix.find(r=>r.category===g.category)||{banks:{}}).banks.DBS.evidence_ids.concat(
+    (E.matrix.find(r=>r.category===g.category)||{banks:{}}).banks.UOB.evidence_ids))}</div></article>`).join('')
+  :'<div class="empty">No category where OCBC is absent or under half the leading competitor in this feed.</div>';
+ $('eventUpcoming').innerHTML=E.upcoming.length
+  ?'<h4>Upcoming (future date stated in item text — verify with organiser)</h4>'+E.upcoming.map(u=>itemCard(byId(u.id),true)).join('')
+  :'<div class="empty"><strong>Upcoming:</strong> no item in this feed genuinely states a post-window event date, so none is listed. Supply known dates via <code>config/events.json</code> rather than inferring them.</div>';
+ $('eventRecent').innerHTML=E.recent.map(r=>{const i=byId(r.id);if(!i)return'';
+  return `<div class="basis" style="margin-top:12px"><span class="badge inferred">inferred</span> ${r.categories.map(c=>esc(c.category)+' — basis: '+c.basis.map(esc).join(', ')).join(' · ')}</div>`+itemCard(i,true)}).join('');
+ const reg=E.registry||{};
+ $('eventRegistry').innerHTML=`<div class="card"><p><strong>${esc(reg.status||'template')}</strong>. ${esc(reg.owner_note||'')}</p>`
+  +(reg.our_events||[]).map(e=>`<article class="card">${e.example?pill('EXAMPLE — replace in config/events.json','example'):''} ${pill(e.approval_status||'draft','draft')}
+   <h3 style="margin-top:8px">${esc(e.name)}</h3>
+   <p class="mut">${esc(e.market)} · ${esc(e.strategic_role)} · audience: ${esc(e.audience)}</p>
+   <div class="tablewrap"><table><tr><th>Post-event scorecard field</th><th>Value</th></tr>
+   ${Object.entries(e.scorecard||{}).map(([k,v])=>`<tr><td>${esc(k)}</td><td>${v===null?'— awaiting internal data (empty state)':esc(v)}</td></tr>`).join('')}
+   </table></div></article>`).join('')
+  +'<h4>Scorecard definitions</h4><ul>'+(reg.scorecard_fields||[]).map(f=>`<li><strong>${esc(f.field)}</strong> — ${esc(f.definition)}</li>`).join('')+'</ul></div>';
+})();
 
 /* nav active state + keyboard activation for SVG evidence points */
 const navLinks=[...document.querySelectorAll('nav.sections a')];

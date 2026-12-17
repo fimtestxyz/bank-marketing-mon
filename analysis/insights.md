@@ -113,3 +113,38 @@ Sep (from 17th) and Dec (to 17th) are partial months.
 - Lexicon sentiment under-scores neutral-toned good news (rate rises, launches) and
   over-weights stacked market headlines; use for direction and comparison, not
   absolute truth. September is a half month; December is 17 days.
+
+## Phase B addendum (2026-12-17): Chinese sentiment, source markets, events radar
+
+Collection expanded beyond SG/English (per-market Google News editions zh-SG,
+zh-HK, zh-TW, en-HK, en-MY, en-ID; 1,135 raw -> 608 new items after dedupe and
+FX-note filtering). Dataset is now 1,357 items: English 1,018, 中文 338,
+mixed 1. Sentiment is bilingual (Chinese finance/marketing lexicon, simplified
++ traditional, negation/intensifiers, rationale per item); re-scoring changed
+**zero** pre-existing items, so Phase A comparisons stand.
+
+- **Headline verdicts hold at larger n:** DBS still loudest (41.3% SOV),
+  OCBC still best mean sentiment (+0.067 vs DBS +0.037, UOB +0.051). Wealth
+  volume gap persists: DBS 117 wealth-products items vs OCBC 60, OCBC wealth
+  sentiment still better (+0.099 vs +0.048).
+- **Chinese voice is DBS-heavy:** bank-tagged 中文 items DBS 157 (mean +0.051),
+  OCBC 83 (+0.020), UOB 67 (−0.041). The SG English story does not travel
+  unchanged into Chinese coverage.
+- **Per-market (inferred, observation-only):** SG 433 items, HK 283, TW 162,
+  MY 89, ID 36, unknown 343. HK wealth share of coverage 37.8% vs SG 17.8%;
+  TW is DBS-dominated (63.8% within-market SOV, 星展台灣 presence); ID is
+  OCBC-dominated (87.5%, small n); MY wealth share 43.8% with OCBC mean
+  +0.124 on 13 items. Small-n markets are directional only.
+- **SG Chinese is not yet measured:** only 6 中文 items infer to SG — the
+  zh-SG edition mostly surfaces English coverage and Zaobao Chinese headlines
+  are not captured as Chinese text. HK/TW Chinese is the working sample.
+- **Events radar:** 58 items tagged (inferred). UOB owns arts-culture in-feed
+  (12 items: 大華銀行水墨藝術節 West Kowloon + Painting of the Year; OCBC 0).
+  Partnership launches: DBS 20 vs OCBC 8 (TW insurance 攜手 partnerships are
+  much of DBS's count). Gala/golf/sponsorship tag zero — competitor premium
+  events barely surface in news titles; the radar needs the manual registry
+  (`config/events.json`) and official channels. No upcoming event is listed:
+  no item genuinely states a post-window date.
+- **Limits unchanged:** no X route; LinkedIn/WeChat/RedNote uncovered (no
+  login-wall scraping); market/language inference basis stated per item;
+  approved markets remain a governance template.

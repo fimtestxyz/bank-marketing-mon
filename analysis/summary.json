@@ -1,5 +1,5 @@
 {
- "total": 749,
+ "total": 1357,
  "months": [
   "2026-09",
   "2026-10",
@@ -7,20 +7,101 @@
   "2026-12"
  ],
  "by_type": {
-  "news": 599,
+  "news": 1207,
   "press-release": 55,
   "social": 60,
   "review": 33,
   "forum": 2
  },
+ "by_language": {
+  "en": {
+   "n": 1018,
+   "mean": 0.068,
+   "pos": 252,
+   "neu": 686,
+   "neg": 80
+  },
+  "zh": {
+   "n": 338,
+   "mean": 0.032,
+   "pos": 59,
+   "neu": 260,
+   "neg": 19
+  },
+  "mixed": {
+   "n": 1,
+   "mean": 0.0,
+   "pos": 0,
+   "neu": 1,
+   "neg": 0
+  }
+ },
+ "by_market": {
+  "CN": {
+   "n": 1,
+   "mean": 0.0,
+   "pos": 0,
+   "neu": 1,
+   "neg": 0
+  },
+  "HK": {
+   "n": 283,
+   "mean": 0.045,
+   "pos": 58,
+   "neu": 211,
+   "neg": 14
+  },
+  "ID": {
+   "n": 36,
+   "mean": 0.038,
+   "pos": 8,
+   "neu": 25,
+   "neg": 3
+  },
+  "MY": {
+   "n": 89,
+   "mean": 0.023,
+   "pos": 12,
+   "neu": 71,
+   "neg": 6
+  },
+  "SG": {
+   "n": 433,
+   "mean": 0.046,
+   "pos": 106,
+   "neu": 279,
+   "neg": 48
+  },
+  "TW": {
+   "n": 162,
+   "mean": 0.034,
+   "pos": 25,
+   "neu": 128,
+   "neg": 9
+  },
+  "other": {
+   "n": 10,
+   "mean": -0.064,
+   "pos": 0,
+   "neu": 9,
+   "neg": 1
+  },
+  "unknown": {
+   "n": 343,
+   "mean": 0.116,
+   "pos": 102,
+   "neu": 223,
+   "neg": 18
+  }
+ },
  "by_source_top": [
   [
    "The Business Times",
-   61
+   92
   ],
   [
    "The Straits Times",
-   49
+   51
   ],
   [
    "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
@@ -31,11 +112,35 @@
    40
   ],
   [
+   "香港經濟日報HKET",
+   34
+  ],
+  [
+   "Moomoo",
+   33
+  ],
+  [
+   "Asian Banking & Finance",
+   33
+  ],
+  [
    "The Edge Singapore",
-   25
+   30
+  ],
+  [
+   "Hubbis",
+   28
   ],
   [
    "联合早报",
+   27
+  ],
+  [
+   "The Smart Investor",
+   21
+  ],
+  [
+   "The Edge Malaysia",
    21
   ],
   [
@@ -47,107 +152,83 @@
    20
   ],
   [
-   "The Smart Investor",
-   19
-  ],
-  [
-   "Singapore Business Review",
-   17
-  ],
-  [
-   "CNA",
-   17
-  ],
-  [
-   "MoneySmart",
-   16
-  ],
-  [
-   "DBS",
-   16
-  ],
-  [
-   "Hubbis",
-   16
-  ],
-  [
-   "FF News",
-   14
+   "AsiaOne",
+   18
   ]
  ],
  "overall": {
-  "n": 749,
-  "mean": 0.072,
-  "pos": 193,
-  "neu": 490,
-  "neg": 66
+  "n": 1357,
+  "mean": 0.059,
+  "pos": 311,
+  "neu": 947,
+  "neg": 99
  },
  "banks": {
   "OCBC": {
    "overall": {
-    "n": 301,
-    "mean": 0.078,
-    "pos": 83,
-    "neu": 193,
-    "neg": 25
+    "n": 446,
+    "mean": 0.067,
+    "pos": 114,
+    "neu": 298,
+    "neg": 34
    },
-   "share_of_voice_pct": 34.0,
+   "share_of_voice_pct": 32.3,
    "by_month": {
     "2026-09": {
-     "n": 33,
-     "mean": 0.104,
-     "pos": 11,
-     "neu": 19,
+     "n": 53,
+     "mean": 0.091,
+     "pos": 15,
+     "neu": 35,
      "neg": 3
     },
     "2026-10": {
-     "n": 87,
-     "mean": 0.02,
-     "pos": 14,
-     "neu": 65,
-     "neg": 8
+     "n": 123,
+     "mean": 0.031,
+     "pos": 24,
+     "neu": 88,
+     "neg": 11
     },
     "2026-11": {
-     "n": 111,
-     "mean": 0.099,
-     "pos": 32,
-     "neu": 71,
-     "neg": 8
+     "n": 176,
+     "mean": 0.097,
+     "pos": 48,
+     "neu": 119,
+     "neg": 9
     },
     "2026-12": {
-     "n": 70,
-     "mean": 0.106,
-     "pos": 26,
-     "neu": 38,
-     "neg": 6
+     "n": 94,
+     "mean": 0.045,
+     "pos": 27,
+     "neu": 56,
+     "neg": 11
     }
    },
    "by_dimension": {
     "market": {
-     "n": 87,
-     "mean": 0.036,
-     "pos": 24,
-     "neu": 48,
-     "neg": 15
+     "n": 105,
+     "mean": 0.043,
+     "pos": 30,
+     "neu": 57,
+     "neg": 18
     },
     "product-service": {
-     "n": 149,
-     "mean": 0.125,
-     "pos": 52,
-     "neu": 89,
-     "neg": 8
+     "n": 196,
+     "mean": 0.105,
+     "pos": 63,
+     "neu": 123,
+     "neg": 10
     },
     "corporate": {
-     "n": 65,
-     "mean": 0.028,
-     "pos": 7,
-     "neu": 56,
-     "neg": 2
+     "n": 145,
+     "mean": 0.034,
+     "pos": 21,
+     "neu": 118,
+     "neg": 6
     }
    },
    "by_type": {
     "press-release": 22,
-    "news": 215,
+    "news": 360,
     "social": 36,
     "review": 27,
     "forum": 1
@@ -155,61 +236,61 @@
    "topics": [
     [
      "earnings-market",
-     81
+     95
     ],
     [
      "rates-deposits",
-     59
+     72
     ],
     [
      "wealth-products",
-     38
+     60
     ],
     [
      "campaigns-brand",
-     33
+     49
     ],
     [
      "service-digital",
-     15
-    ],
-    [
-     "fees-charges",
-     8
+     20
     ],
     [
      "strategy-leadership",
-     7
+     11
     ],
     [
      "scams-security",
-     7
+     9
+    ],
+    [
+     "fees-charges",
+     9
     ]
    ],
    "products": [
     [
+     "wealth-investment",
+     67
+    ],
+    [
      "rates",
-     50
+     54
+    ],
+    [
+     "campaign",
+     52
     ],
     [
      "savings-account",
      44
     ],
     [
-     "wealth-investment",
-     42
-    ],
-    [
-     "campaign",
+     "earnings",
      37
     ],
     [
-     "earnings",
-     29
-    ],
-    [
      "fixed-deposit",
-     23
+     34
     ],
     [
      "premier-banking",
@@ -220,6 +301,10 @@
      19
     ],
     [
+     "service",
+     18
+    ],
+    [
      "wealth",
      17
     ],
@@ -228,12 +313,16 @@
      14
     ],
     [
-     "service",
-     11
-    ],
-    [
      "fixed deposits",
      9
+    ],
+    [
+     "scams-security",
+     9
+    ],
+    [
+     "leadership",
+     7
     ],
     [
      "strategy",
@@ -248,15 +337,11 @@
      7
     ],
     [
-     "scams-security",
-     7
-    ],
-    [
      "app-digital",
      7
     ],
     [
-     "leadership",
+     "esg",
      6
     ],
     [
@@ -274,10 +359,6 @@
     [
      "ai",
      6
-    ],
-    [
-     "esg",
-     5
     ],
     [
      "Multiplier",
@@ -398,11 +479,27 @@
    ],
    "most_positive": [
     {
+     "date": "2026-11-05",
+     "title": "華僑銀行因淨利息收入強勁而實現季度利潤增長",
+     "source": "富途牛牛",
+     "score": 0.922,
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaV9ZeUZmbk5KYm5wdG5BRWhxeGZpUENRZDdPbFVSWEFoaTRqaktoU19SaVFhS05TQmVDYmQyNWt2Sjg5V1pQSGFxc21lanEyTnZhc3hqcGpCeWQtUkNBaUdDUjdHRzk2eEhCa0o1ajZ5TmxYYi1kOHlXRnh0NXoyNEFCMXR0MEo3YmRKMnBQRzFXT01wQVFiRTJPUzFfZnNQQkIxT25FRkpnN2tic0E?oc=5",
+     "type": "news"
+    },
+    {
      "date": "2026-11-06",
      "title": "OCBC Q3 Net Profit Rises 3% To S$2.04 Billion, Beats Forecasts",
      "source": "BusinessToday Malaysia",
      "score": 0.905,
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0ZFc3pObzg5TkstcWM1RU9OMlJyZWlnWHZmSDNwb2tNUzF2eENrQU5hUmlKXzdZMkhBMG1sWjJmbERqWXkyQW1icGtjOHJaS3ZOQ2FDS3dzQ2VGZ0h4Rno3SVNqWWZaYkhVenNLYVBKYjFWUElrNFdxdTJxSkJ5S3ktWllINlFfVEp4QkdlSS16V1V1LVJYRko1Q0tBN215X1JzQVREbw?oc=5",
+     "type": "news"
+    },
+    {
+     "date": "2026-11-07",
+     "title": "OCBC third-quarter net profit rises 3%, sole Singapore bank to meet market expectations",
+     "source": "联合早报",
+     "score": 0.905,
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQXhJRDRNVTJiOVhmcldDcjRuLUpmMHo2R1FFYXhIUUIzTzRDX1FSalVMcDJDWmt0dlJwckczSzJjV29hRHgtdXhJdW5VcVBIc19wYWNfV3V2SEE3Y2kyQVQ4TzhsM0NfTUtTZUZVRnFuaDdIcjJhMktWcmd0NDFKZHhqUGh6RXlwaldhT1R6QTAwZkFhS2o3SDR0YjNXTXhNa3gwVTNud0lkNjF4M1dBcWZtN0UtcEs2ZlNpUmQzMlg0QWhTSExfZw?oc=5",
      "type": "news"
     },
     {
@@ -420,25 +517,17 @@
      "score": 0.762,
      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVh6c2lfMlRmcGtfRF9kWnRXbHlhQlFUNEJaVTA2eU90OU0xTTU4eEp2Sjdrd2dSVjRlaWYweEJZbFl1MkJMNGRiYzNqV0kyOVBidDB6RjNucFJHU2dVYzF2bkljaXA2XzFDTm5mR2FFbllzdF82UUJYZ3ZVMk01V05UNjI1N0REODhpXw?oc=5",
      "type": "news"
-    },
-    {
-     "date": "2026-11-06",
-     "title": "OCBC third-quarter net profit up 3% on-year, above forecasts",
-     "source": "CNA",
-     "score": 0.762,
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZHlldXVvN29kSjIza3kxN0ZaNlhITms4TFBMbXhTTWZ3NnNjbFRuVndYU01TdV9JRE1FUFRRUmZMOXpxOTVTMFJzTnhRVmM3Ny1yMTJfUzktQXVYVTA2RUE0Y2tza1ZPS2k0ODl4c0lJLTB2dU5STVA4M1E3VkpBQkRNY25vNFNDdmc?oc=5",
-     "type": "news"
-    },
-    {
-     "date": "2026-09-29",
-     "title": "Market Chatter: OCBC Hong Kong Wealth Management Income Jumps 40% in First Eight Months",
-     "source": "Moomoo",
-     "score": 0.635,
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdURhQk5YX2FaRy02eVlxazh0d0JLWEp4M0I5UGdGVlBYREJaR3pSNTFRR1NtQ0FFT1BXQnFTWWNpN0pyUlRVTGxCQXhaOVlTZ1FBUE0xU0N5T1ZCQ2h4WUxMVWd5QjZqVktjVkNvV19JQy1Sd2k2UndRZWxWRktqcERfLXhYTklKM1lMYlRLNjZhbE1nRVphTnJGVE92dUt0cWFnN2dVYzFpTjQ?oc=5",
-     "type": "news"
     }
    ],
    "most_negative": [
+    {
+     "date": "2026-11-02",
+     "title": "Great Eastern Q3 profit falls 72% to S$102.9 million on weaker valuations, divestment loss",
+     "source": "The Business Times",
+     "score": -0.978,
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMEcxZ3FYSWdHbDN3d2piX25yMWozVFR2RUFPdjZJQ3lvd2N1bzVPbFE5QUdNM2h5dVNfNmZQOE83Q2RJWV9rSGVIVl9jbGlKMEJYQ3cxY1kxcWE3T3k0RDdmU2lQMEdteHFGd3RjRnNjRXhrQ1VabVVpSjV4VzR2OXpEazNZei13cTJxQ2toWGhsdVpDaWplQVNQaGM2U1JYWTFhSVJoc0d4eC1LUlYzc3g1b2FFd0VFbVFjYjMxUTN6RjY1TmltZHMtUHI?oc=5",
+     "type": "news"
+    },
     {
      "date": "2026-11-02",
      "title": "OCBC leads bank losses as STI slides 1.4%",
@@ -456,95 +545,87 @@
      "type": "news"
     },
     {
+     "date": "2026-12-09",
+     "title": "AEM遭降級重挫13%；星展集團控股與華僑銀行在聯儲局決議前下滑",
+     "source": "Moomoo",
+     "score": -0.905,
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdDBwTnNrU3RaWENLUnhEeW9VUGVCRjU5U1RqZnhHVW9yVmoxVmN3UWFnc2podEdUQmcwdnRIbXNfdVZxM3VLb2RkMFBCeUVIUDZIdWxEMXpCWU5MQ2ZUVlFReXZTdVlRcnNibjVIS2FpRGJ2dXNrRmplb1NpaDZkaVI3NEVDOWFNOUNlVGw5ZjB4ZElGSEM1cnFrWGMxVkp6blVhbllHamtYZ3M5OXhz?oc=5",
+     "type": "news"
+    },
+    {
      "date": "2026-10-07",
      "title": "OCBC Share Price: OCBC Falls 5.9% as Citi Downgrade Splits Analysts",
      "source": "JournalArta",
      "score": -0.848,
      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTZjV0RC1halJPc3lqNjh2OW5lWFZNOWVMYmRKeEg4MHA2TzBkZzA1S2tNdmpLVW1haEJzRjBNZXFuSTBRY19EQXJ6bjFrbGZPNEhNN25obUNvNUJpTzc4UW5UZmtuN2ZQdHNhb1ZOTG84OElhX2p4MXlR?oc=5",
      "type": "news"
-    },
-    {
-     "date": "2026-12-07",
-     "title": "OCBC shares slump about 3% on renewed bank stocks selling pressure",
-     "source": "The Business Times",
-     "score": -0.8,
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXVGZUpsa2tMZTU5UXhEWl91VG1nNHppc3p2emY3X1NTNVBUZHVoZE5KLU1jUUVZMlJ2ZHhBRE1EVVBGQzNJMFh6T3lIanpLREJmY1E4MnZsUWpqR01lb3p1MVd1NTRlS0tGYjZ2SmU2NUc2eGRHNnJmM1V5Zk1pRDM1MHFSTWFiRm43cnk3Z20zb3YzTDVvNXJ3d1F4UTJuRWwzb1BKNkhVRmJWMWFGRXhCMA?oc=5",
-     "type": "news"
-    },
-    {
-     "date": "2026-11-08",
-     "title": "DBS, OCBC, UOB’s big sell-off: Was it their Q3 numbers or a broader market de-rating?",
-     "source": "The Business Times",
-     "score": -0.762,
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjlZamJHakdZV0ZHT29ETENvMmk2dmJ0V2tGbWpzRlh6THhGajBGLTFpTkY1ck9MOEVuVFpoN3prOWFpSDBZaTNBOGF5MGlQN29BeWs1M1Mtc1dCWVJhOVdNSkxrZG1aQVg5YzYyTnYtSDBQVTY1MWRrSmZXTkhSbUx4NS1LXzF5QzdfTFU0LUhNTDZDQ0JpdG8yYk5yVGl0eF9iazgwMVJETFdpMnVvQjVXNnVyTEpnNjJaaWdVeW1kZw?oc=5",
-     "type": "news"
     }
    ]
   },
   "DBS": {
    "overall": {
-    "n": 341,
-    "mean": 0.033,
-    "pos": 82,
-    "neu": 217,
-    "neg": 42
+    "n": 570,
+    "mean": 0.037,
+    "pos": 127,
+    "neu": 386,
+    "neg": 57
    },
-   "share_of_voice_pct": 38.5,
+   "share_of_voice_pct": 41.3,
    "by_month": {
     "2026-09": {
-     "n": 33,
-     "mean": 0.189,
-     "pos": 13,
-     "neu": 20,
-     "neg": 0
+     "n": 58,
+     "mean": 0.152,
+     "pos": 21,
+     "neu": 36,
+     "neg": 1
     },
     "2026-10": {
-     "n": 81,
-     "mean": 0.028,
-     "pos": 11,
-     "neu": 61,
-     "neg": 9
+     "n": 165,
+     "mean": 0.039,
+     "pos": 29,
+     "neu": 121,
+     "neg": 15
     },
     "2026-11": {
-     "n": 130,
-     "mean": -0.051,
-     "pos": 20,
-     "neu": 89,
-     "neg": 21
+     "n": 198,
+     "mean": -0.041,
+     "pos": 27,
+     "neu": 142,
+     "neg": 29
     },
     "2026-12": {
-     "n": 97,
-     "mean": 0.096,
-     "pos": 38,
-     "neu": 47,
+     "n": 149,
+     "mean": 0.093,
+     "pos": 50,
+     "neu": 87,
      "neg": 12
     }
    },
    "by_dimension": {
     "market": {
-     "n": 78,
-     "mean": -0.193,
-     "pos": 7,
-     "neu": 43,
-     "neg": 28
+     "n": 100,
+     "mean": -0.156,
+     "pos": 9,
+     "neu": 60,
+     "neg": 31
     },
     "product-service": {
-     "n": 186,
-     "mean": 0.115,
-     "pos": 64,
-     "neu": 109,
-     "neg": 13
+     "n": 251,
+     "mean": 0.099,
+     "pos": 84,
+     "neu": 149,
+     "neg": 18
     },
     "corporate": {
-     "n": 77,
-     "mean": 0.063,
-     "pos": 11,
-     "neu": 65,
-     "neg": 1
+     "n": 219,
+     "mean": 0.053,
+     "pos": 34,
+     "neu": 177,
+     "neg": 8
     }
    },
    "by_type": {
-    "news": 265,
+    "news": 494,
     "social": 32,
     "review": 23,
     "press-release": 20,
@@ -553,73 +634,73 @@
    "topics": [
     [
      "wealth-products",
-     95
+     117
     ],
     [
      "earnings-market",
-     79
+     95
     ],
     [
      "rates-deposits",
-     52
+     67
     ],
     [
      "campaigns-brand",
-     37
-    ],
-    [
-     "service-digital",
-     21
+     62
     ],
     [
      "strategy-leadership",
-     14
+     27
+    ],
+    [
+     "service-digital",
+     24
     ],
     [
      "fees-charges",
-     10
+     13
     ],
     [
      "scams-security",
-     7
+     8
     ]
    ],
    "products": [
     [
      "wealth-investment",
-     86
-    ],
-    [
-     "rates",
-     48
+     113
     ],
     [
      "campaign",
-     41
+     63
     ],
     [
-     "premier-banking",
-     33
+     "rates",
+     58
     ],
     [
      "fixed-deposit",
-     31
+     45
     ],
     [
-     "savings-account",
-     25
+     "premier-banking",
+     40
     ],
     [
      "earnings",
-     24
-    ],
-    [
-     "service",
-     19
+     31
     ],
     [
      "leadership",
-     18
+     28
+    ],
+    [
+     "savings-account",
+     27
+    ],
+    [
+     "service",
+     26
     ],
     [
      "wealth",
@@ -627,19 +708,27 @@
     ],
     [
      "app-digital",
-     14
+     15
+    ],
+    [
+     "scams-security",
+     11
+    ],
+    [
+     "cards",
+     11
     ],
     [
      "savings",
      10
     ],
     [
-     "fixed deposits",
+     "esg",
      9
     ],
     [
-     "scams-security",
-     7
+     "fixed deposits",
+     9
     ],
     [
      "strategy",
@@ -666,10 +755,6 @@
      6
     ],
     [
-     "esg",
-     5
-    ],
-    [
      "Treasures",
      5
     ],
@@ -687,10 +772,6 @@
     ],
     [
      "fed",
-     4
-    ],
-    [
-     "cards",
      4
     ],
     [
@@ -784,6 +865,14 @@
    ],
    "most_positive": [
     {
+     "date": "2026-10-28",
+     "title": "星展榮獲金管會「金融教育貢獻獎」最佳創新、最佳協力雙料金質獎",
+     "source": "中央社 CNA",
+     "score": 0.985,
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84ckFha21HcUFWREs0UnltTFBENUozUU01XzN5UTZJdm1UWDdYQ2JSaFRsQWxPZmlfQjRKVG9YNUZDV0hQTW9OcnUyQ204WUFZRk5XTlV3?oc=5",
+     "type": "news"
+    },
+    {
      "date": "2026-11-07",
      "title": "After years of robust growth, a tough 2027 ahead for Singapore banks: Analysts",
      "source": "CNA",
@@ -808,19 +897,11 @@
      "type": "news"
     },
     {
-     "date": "2026-09-21",
-     "title": "Best bank offers in Singapore (September 2026): DBS Half-priced Holidays, UOB Save and Harvest, and more",
-     "source": "AsiaOne",
+     "date": "2026-09-20",
+     "title": "Singapore's gold hub ambition gains momentum as largest lender expands vault capacity",
+     "source": "VnExpress International",
      "score": 0.635,
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUFFLQkVQWjlHUDVtYkRqeTBOcHRDS2I2amdfV05uUVFMYUdiWVVxYTBQU2FaRVJUNXRxOWRYbG1hYkRIT0lMS0NHWDdlQXZiWGY2ZHgwckkzYV9LYUNNeXhJOGhVVm4wbnhtNDhGemZhaUZIZldoQWNRaGE5WC1pOFB2czlHRFZCdEZOWElVTzFsd2pfa1FBRkpQTEdlcHB2QTJzdnN4cHpySlA0SVlhektSdVM1OGRVNWtTUC1B?oc=5",
-     "type": "news"
-    },
-    {
-     "date": "2026-09-23",
-     "title": "Best Regular Savings Plans (RSP) in Singapore [2026] - Beansprout - Singapore’s Leading Financial Insights Platform",
-     "source": "Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
-     "score": 0.635,
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ENDZNNEQxQUpCS3B0VFRqRmVyZUJKMDNPQ1BvdEQ0Ny14RUxQNHpxeG5NNFZjYno1b2cycW5xZXU1NDJxZG11OV9fSnVSdkNZRGtjU1FMdFRvYTAzRDJjUQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONkRKTXR5S1lGRHhWaXptTVVqSi1YZXQ2WnhfeW51UjBteUpZdDhxN3FIa1NTT1VnUmlhQWpLWkRaRFd0RWptb2pRTFBhV2RoV0M2SWFzdy14a1FNcTQzMnRuTGRWdkIwS0N6VDJNTUROY1N6Y3BjSk5RQldQdElwSTRQSGt6M21ZWVBxSENQalkyTUc3ajRJT0d6TGxyRGJLZjhtWGNxOHlhU25EUWNhTVVuQWgySTNmaXhYS2dmVUpNQ0dsVl8xcmVuMjAwdDBRWjFnbVdSWldWb29u?oc=5",
      "type": "news"
     }
    ],
@@ -869,68 +950,68 @@
   },
   "UOB": {
    "overall": {
-    "n": 244,
-    "mean": 0.076,
-    "pos": 62,
-    "neu": 159,
-    "neg": 23
+    "n": 363,
+    "mean": 0.051,
+    "pos": 79,
+    "neu": 249,
+    "neg": 35
    },
-   "share_of_voice_pct": 27.5,
+   "share_of_voice_pct": 26.3,
    "by_month": {
     "2026-09": {
-     "n": 22,
-     "mean": 0.15,
-     "pos": 6,
-     "neu": 16,
+     "n": 29,
+     "mean": 0.162,
+     "pos": 9,
+     "neu": 20,
      "neg": 0
     },
     "2026-10": {
-     "n": 70,
-     "mean": 0.052,
-     "pos": 13,
-     "neu": 51,
-     "neg": 6
+     "n": 100,
+     "mean": 0.042,
+     "pos": 17,
+     "neu": 75,
+     "neg": 8
     },
     "2026-11": {
-     "n": 93,
-     "mean": 0.079,
-     "pos": 26,
-     "neu": 57,
-     "neg": 10
+     "n": 139,
+     "mean": 0.035,
+     "pos": 31,
+     "neu": 92,
+     "neg": 16
     },
     "2026-12": {
-     "n": 59,
-     "mean": 0.07,
-     "pos": 17,
-     "neu": 35,
-     "neg": 7
+     "n": 95,
+     "mean": 0.05,
+     "pos": 22,
+     "neu": 62,
+     "neg": 11
     }
    },
    "by_dimension": {
     "market": {
-     "n": 60,
-     "mean": -0.043,
-     "pos": 10,
-     "neu": 35,
-     "neg": 15
+     "n": 79,
+     "mean": -0.061,
+     "pos": 13,
+     "neu": 46,
+     "neg": 20
     },
     "product-service": {
-     "n": 115,
-     "mean": 0.123,
-     "pos": 37,
-     "neu": 74,
-     "neg": 4
+     "n": 133,
+     "mean": 0.104,
+     "pos": 39,
+     "neu": 88,
+     "neg": 6
     },
     "corporate": {
-     "n": 69,
-     "mean": 0.099,
-     "pos": 15,
-     "neu": 50,
-     "neg": 4
+     "n": 151,
+     "mean": 0.063,
+     "pos": 27,
+     "neu": 115,
+     "neg": 9
     }
    },
    "by_type": {
-    "news": 172,
+    "news": 291,
     "social": 30,
     "review": 27,
     "press-release": 13,
@@ -939,65 +1020,65 @@
    "topics": [
     [
      "earnings-market",
-     60
-    ],
-    [
-     "rates-deposits",
-     44
+     78
     ],
     [
      "wealth-products",
-     40
+     54
+    ],
+    [
+     "rates-deposits",
+     47
     ],
     [
      "campaigns-brand",
-     18
+     21
+    ],
+    [
+     "service-digital",
+     11
     ],
     [
      "fees-charges",
      10
     ],
     [
-     "service-digital",
-     9
-    ],
-    [
      "strategy-leadership",
-     8
+     10
     ],
     [
      "scams-security",
-     6
+     7
     ]
    ],
    "products": [
     [
-     "rates",
-     44
+     "wealth-investment",
+     56
     ],
     [
-     "wealth-investment",
-     40
+     "rates",
+     48
     ],
     [
      "premier-banking",
      27
     ],
     [
-     "savings-account",
+     "earnings",
      25
     ],
     [
      "campaign",
-     22
+     25
+    ],
+    [
+     "savings-account",
+     25
     ],
     [
      "fixed-deposit",
      22
-    ],
-    [
-     "earnings",
-     20
     ],
     [
      "savings",
@@ -1020,7 +1101,19 @@
      8
     ],
     [
+     "leadership",
+     8
+    ],
+    [
+     "service",
+     8
+    ],
+    [
      "shares",
+     7
+    ],
+    [
+     "scams-security",
      7
     ],
     [
@@ -1032,19 +1125,11 @@
      7
     ],
     [
-     "scams-security",
-     6
-    ],
-    [
      "Premier",
      6
     ],
     [
      "Privilege",
-     6
-    ],
-    [
-     "service",
      6
     ],
     [
@@ -1056,16 +1141,16 @@
      5
     ],
     [
-     "leadership",
-     5
-    ],
-    [
      "Multiplier",
      5
     ],
     [
      "Treasures",
      4
+    ],
+    [
+     "esg",
+     3
     ],
     [
      "new-to-bank",
@@ -1082,10 +1167,6 @@
     [
      "deposits",
      3
-    ],
-    [
-     "esg",
-     2
     ],
     [
      "scams",
@@ -1208,11 +1289,35 @@
    ],
    "most_negative": [
     {
+     "date": "2026-11-03",
+     "title": "大華銀行因業績不及預期大跌5.5%；做空該股的DLC產品漲幅達27.5%",
+     "source": "Moomoo",
+     "score": -0.956,
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeG12VW1ZRzdmTlVTMFhUSjVmWnlhMjVIZGdJUkkwTHNVb2VSWDR5TkxLbnpVX0gwRzlCeWZVVHRiR2IyWWk3UU5ROU1DWWhFenkyamxuOXMtUk5vVm1GQmFkTnBxeG5DTTR0cmtHY3Rid3MzeWVfZmVXZGliODB5blA4UzBaNXo5d0t0RXhnc3cwY213QmNaY2p5Q2RPdlp5amZXNW42WQ?oc=5",
+     "type": "news"
+    },
+    {
+     "date": "2026-11-03",
+     "title": "大華銀行 earnings 報告不及預期後，股價下跌逾5%",
+     "source": "Moomoo",
+     "score": -0.905,
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObmlIRlYtOFhKVmJfT1p2Q3RQblRnekRES3A5Yk1ZdFp3N0tHdkZ4U1FydzJhLTFoZjlDelBQaXBmQ3lVRmNJbWhfeFc1ajUzdnVwVVlrLWZhMzNXVE1RREpKN1N2dU50Y2Vqazd5UVpjLTE4cFFFdkZqTFY5NEFtX1U5QkZNQ1FXcjIxNldkMlNOSTMzeXFldF9zOXBHT28?oc=5",
+     "type": "news"
+    },
+    {
      "date": "2026-10-12",
      "title": "Singapore bank sell-off tests city-state's safe haven status",
      "source": "Yahoo Finance Singapore",
      "score": -0.762,
      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2RoRnpvTXpQYk1aRlctekpqdHROQWxzZTVMSkIyTV9jd2thZ0tOMXYyYWp3SW1lZURaYnFyS3Zsd2ZLQkZqX1JJTXlqQkNtT05QWlYwZGtSUWh5RmJsQlZtWHJ6OUVBa3ZDNmFTTk9FcUtKX2UtSm5UZzRUc1BLV0R0bGk?oc=5",
+     "type": "news"
+    },
+    {
+     "date": "2026-11-05",
+     "title": "星展銀行（DBS）第三季淨利跌5% 低於預期，財富管理業務成亮點",
+     "source": "www.5news.com.hk",
+     "score": -0.762,
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xLV92Y1BJZGpWV21fWGFCWExpMlF1YUhVa1c0cjJZRjhSSGtuRlN3QVc5VXN1WFg3eC1hVlF1QWNOVEFNOUtad1BnMjZyeHhOVkExU0ticUlTbjZ1ei1VVHNNbDRiaWxXS2I0LUc0X210Ymd1aHRYTEw1XzFBZw?oc=5",
      "type": "news"
     },
     {
@@ -1222,114 +1327,90 @@
      "score": -0.762,
      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjlZamJHakdZV0ZHT29ETENvMmk2dmJ0V2tGbWpzRlh6THhGajBGLTFpTkY1ck9MOEVuVFpoN3prOWFpSDBZaTNBOGF5MGlQN29BeWs1M1Mtc1dCWVJhOVdNSkxrZG1aQVg5YzYyTnYtSDBQVTY1MWRrSmZXTkhSbUx4NS1LXzF5QzdfTFU0LUhNTDZDQ0JpdG8yYk5yVGl0eF9iazgwMVJETFdpMnVvQjVXNnVyTEpnNjJaaWdVeW1kZw?oc=5",
      "type": "news"
-    },
-    {
-     "date": "2026-11-13",
-     "title": "DBS and UOB hit by global Microsoft service outage",
-     "source": "Zaobao",
-     "score": -0.762,
-     "url": "https://www.zaobao.com.sg/en/finance/singapore/dbs-and-uob-hit-global-microsoft-service-outage",
-     "type": "news"
-    },
-    {
-     "date": "2026-12-03",
-     "title": "UOB Kay Hian Data Breach May Expose Details Of 85,000 Clients In Singapore",
-     "source": "The 420.in",
-     "score": -0.762,
-     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRWl1aVFaWUxzZWtJRTdYYjFOa2dmeThQNDJBUzFTeGlSRXMwemV0OThsTEgwNHU2RjE5M21zMUNIT3R5dlpsZUtLNUMxT0xfNFpGaHNhUWM3NGNMR0NqMzIxUXptSW9WVWxHTVNUa0RHLUhpT0JyRkctb1p5ZU8xNlZZbzRSUTNPb1RES2owa1ZPRUNZczhR?oc=5",
-     "type": "news"
-    },
-    {
-     "date": "2026-12-14",
-     "title": "Tech and bank selloff cut 4.6% off STI, sending it to 9-month low below 4,800",
-     "source": "SIAS",
-     "score": -0.762,
-     "url": "https://sias.org.sg/latest-updates/tech-and-bank-selloff-cut-4-6-off-sti-sending-it-to-9-month-low-below-4800/",
-     "type": "news"
     }
    ]
   }
  },
  "topics": {
   "campaigns-brand": {
-   "n": 76,
-   "mean": 0.223,
-   "pos": 50,
-   "neu": 25,
+   "n": 131,
+   "mean": 0.239,
+   "pos": 99,
+   "neu": 31,
    "neg": 1,
    "by_bank": {
     "OCBC": {
-     "n": 33,
-     "mean": 0.194,
-     "pos": 18,
-     "neu": 14,
+     "n": 49,
+     "mean": 0.201,
+     "pos": 32,
+     "neu": 16,
      "neg": 1
     },
     "DBS": {
-     "n": 37,
-     "mean": 0.233,
-     "pos": 28,
-     "neu": 9,
+     "n": 62,
+     "mean": 0.258,
+     "pos": 51,
+     "neu": 11,
      "neg": 0
     },
     "UOB": {
-     "n": 18,
-     "mean": 0.212,
-     "pos": 9,
-     "neu": 9,
+     "n": 21,
+     "mean": 0.193,
+     "pos": 10,
+     "neu": 11,
      "neg": 0
     }
    }
   },
   "earnings-market": {
-   "n": 157,
-   "mean": -0.014,
-   "pos": 35,
-   "neu": 91,
-   "neg": 31,
+   "n": 204,
+   "mean": -0.018,
+   "pos": 44,
+   "neu": 120,
+   "neg": 40,
    "by_bank": {
     "OCBC": {
-     "n": 81,
-     "mean": 0.04,
-     "pos": 24,
-     "neu": 42,
-     "neg": 15
+     "n": 95,
+     "mean": 0.058,
+     "pos": 30,
+     "neu": 48,
+     "neg": 17
     },
     "DBS": {
-     "n": 79,
+     "n": 95,
      "mean": -0.146,
      "pos": 12,
-     "neu": 41,
-     "neg": 26
+     "neu": 53,
+     "neg": 30
     },
     "UOB": {
-     "n": 60,
-     "mean": -0.03,
-     "pos": 11,
-     "neu": 36,
-     "neg": 13
+     "n": 78,
+     "mean": -0.061,
+     "pos": 14,
+     "neu": 45,
+     "neg": 19
     }
    }
   },
   "fees-charges": {
-   "n": 25,
-   "mean": 0.103,
-   "pos": 6,
-   "neu": 18,
-   "neg": 1,
+   "n": 29,
+   "mean": 0.086,
+   "pos": 7,
+   "neu": 20,
+   "neg": 2,
    "by_bank": {
     "OCBC": {
-     "n": 8,
-     "mean": 0.113,
+     "n": 9,
+     "mean": 0.03,
      "pos": 2,
      "neu": 6,
-     "neg": 0
+     "neg": 1
     },
     "DBS": {
-     "n": 10,
-     "mean": -0.004,
-     "pos": 1,
-     "neu": 8,
+     "n": 13,
+     "mean": 0.041,
+     "pos": 2,
+     "neu": 10,
      "neg": 1
     },
     "UOB": {
@@ -1342,152 +1423,152 @@
    }
   },
   "rates-deposits": {
-   "n": 124,
-   "mean": 0.21,
-   "pos": 54,
-   "neu": 67,
+   "n": 158,
+   "mean": 0.194,
+   "pos": 69,
+   "neu": 86,
    "neg": 3,
    "by_bank": {
     "OCBC": {
-     "n": 59,
-     "mean": 0.201,
-     "pos": 25,
-     "neu": 34,
+     "n": 72,
+     "mean": 0.182,
+     "pos": 30,
+     "neu": 42,
      "neg": 0
     },
     "DBS": {
-     "n": 52,
-     "mean": 0.239,
-     "pos": 25,
-     "neu": 27,
+     "n": 67,
+     "mean": 0.231,
+     "pos": 34,
+     "neu": 33,
      "neg": 0
     },
     "UOB": {
-     "n": 44,
-     "mean": 0.195,
-     "pos": 21,
-     "neu": 22,
+     "n": 47,
+     "mean": 0.188,
+     "pos": 22,
+     "neu": 24,
      "neg": 1
     }
    }
   },
   "scams-security": {
-   "n": 14,
-   "mean": -0.263,
+   "n": 18,
+   "mean": -0.31,
    "pos": 1,
-   "neu": 6,
-   "neg": 7,
+   "neu": 7,
+   "neg": 10,
    "by_bank": {
     "OCBC": {
-     "n": 7,
-     "mean": -0.091,
+     "n": 9,
+     "mean": -0.212,
      "pos": 1,
      "neu": 4,
-     "neg": 2
-    },
-    "DBS": {
-     "n": 7,
-     "mean": -0.327,
-     "pos": 0,
-     "neu": 3,
      "neg": 4
     },
-    "UOB": {
-     "n": 6,
-     "mean": -0.339,
+    "DBS": {
+     "n": 8,
+     "mean": -0.365,
      "pos": 0,
      "neu": 3,
+     "neg": 5
+    },
+    "UOB": {
+     "n": 7,
+     "mean": -0.29,
+     "pos": 0,
+     "neu": 4,
      "neg": 3
     }
    }
   },
   "service-digital": {
-   "n": 40,
-   "mean": 0.084,
-   "pos": 15,
-   "neu": 20,
+   "n": 54,
+   "mean": 0.076,
+   "pos": 18,
+   "neu": 31,
    "neg": 5,
    "by_bank": {
     "OCBC": {
-     "n": 15,
-     "mean": 0.181,
-     "pos": 8,
-     "neu": 6,
+     "n": 20,
+     "mean": 0.148,
+     "pos": 9,
+     "neu": 10,
      "neg": 1
     },
     "DBS": {
-     "n": 21,
-     "mean": -0.036,
+     "n": 24,
+     "mean": -0.032,
      "pos": 4,
-     "neu": 12,
+     "neu": 15,
      "neg": 5
     },
     "UOB": {
-     "n": 9,
-     "mean": 0.043,
+     "n": 11,
+     "mean": 0.035,
      "pos": 3,
-     "neu": 5,
+     "neu": 7,
      "neg": 1
     }
    }
   },
   "strategy-leadership": {
-   "n": 29,
-   "mean": 0.053,
-   "pos": 5,
-   "neu": 22,
-   "neg": 2,
+   "n": 52,
+   "mean": 0.084,
+   "pos": 16,
+   "neu": 32,
+   "neg": 4,
    "by_bank": {
     "OCBC": {
-     "n": 7,
-     "mean": -0.022,
-     "pos": 1,
-     "neu": 5,
+     "n": 11,
+     "mean": 0.113,
+     "pos": 4,
+     "neu": 6,
      "neg": 1
     },
     "DBS": {
-     "n": 14,
-     "mean": 0.045,
-     "pos": 2,
-     "neu": 11,
-     "neg": 1
+     "n": 27,
+     "mean": 0.049,
+     "pos": 7,
+     "neu": 17,
+     "neg": 3
     },
     "UOB": {
-     "n": 8,
-     "mean": 0.131,
-     "pos": 2,
-     "neu": 6,
+     "n": 10,
+     "mean": 0.129,
+     "pos": 3,
+     "neu": 7,
      "neg": 0
     }
    }
   },
   "wealth-products": {
-   "n": 163,
-   "mean": 0.05,
-   "pos": 33,
-   "neu": 118,
-   "neg": 12,
+   "n": 347,
+   "mean": 0.049,
+   "pos": 67,
+   "neu": 263,
+   "neg": 17,
    "by_bank": {
     "OCBC": {
-     "n": 38,
-     "mean": 0.125,
-     "pos": 11,
-     "neu": 26,
+     "n": 60,
+     "mean": 0.099,
+     "pos": 14,
+     "neu": 45,
      "neg": 1
     },
     "DBS": {
-     "n": 95,
-     "mean": 0.063,
-     "pos": 24,
-     "neu": 64,
-     "neg": 7
+     "n": 117,
+     "mean": 0.048,
+     "pos": 28,
+     "neu": 80,
+     "neg": 9
     },
     "UOB": {
-     "n": 40,
-     "mean": 0.079,
-     "pos": 6,
-     "neu": 34,
-     "neg": 0
+     "n": 54,
+     "mean": 0.053,
+     "pos": 7,
+     "neu": 46,
+     "neg": 1
     }
    }
   }
@@ -1495,193 +1576,193 @@
  "dimensions": {},
  "weekly": {
   "2026-W38": {
-   "n": 22,
-   "mean": 0.079,
-   "pos": 6,
-   "neu": 14,
+   "n": 40,
+   "mean": 0.095,
+   "pos": 11,
+   "neu": 27,
    "neg": 2
   },
   "2026-W39": {
-   "n": 26,
-   "mean": 0.181,
-   "pos": 11,
-   "neu": 14,
-   "neg": 1
+   "n": 54,
+   "mean": 0.144,
+   "pos": 20,
+   "neu": 32,
+   "neg": 2
   },
   "2026-W40": {
-   "n": 50,
-   "mean": 0.157,
-   "pos": 18,
-   "neu": 32,
+   "n": 87,
+   "mean": 0.117,
+   "pos": 24,
+   "neu": 63,
    "neg": 0
   },
   "2026-W41": {
-   "n": 47,
-   "mean": 0.003,
-   "pos": 8,
-   "neu": 32,
-   "neg": 7
+   "n": 98,
+   "mean": 0.006,
+   "pos": 21,
+   "neu": 64,
+   "neg": 13
   },
   "2026-W42": {
-   "n": 39,
-   "mean": 0.013,
-   "pos": 5,
-   "neu": 29,
-   "neg": 5
+   "n": 80,
+   "mean": 0.039,
+   "pos": 14,
+   "neu": 60,
+   "neg": 6
   },
   "2026-W43": {
-   "n": 39,
-   "mean": 0.029,
-   "pos": 5,
-   "neu": 31,
-   "neg": 3
-  },
-  "2026-W44": {
-   "n": 60,
-   "mean": 0.127,
-   "pos": 16,
-   "neu": 42,
-   "neg": 2
-  },
-  "2026-W45": {
-   "n": 92,
-   "mean": -0.014,
-   "pos": 20,
-   "neu": 53,
-   "neg": 19
-  },
-  "2026-W46": {
-   "n": 57,
-   "mean": 0.008,
-   "pos": 9,
-   "neu": 41,
-   "neg": 7
-  },
-  "2026-W47": {
-   "n": 58,
-   "mean": 0.075,
-   "pos": 16,
-   "neu": 38,
+   "n": 89,
+   "mean": 0.037,
+   "pos": 13,
+   "neu": 72,
    "neg": 4
   },
-  "2026-W48": {
-   "n": 53,
-   "mean": 0.05,
-   "pos": 5,
-   "neu": 47,
-   "neg": 1
+  "2026-W44": {
+   "n": 104,
+   "mean": 0.118,
+   "pos": 28,
+   "neu": 73,
+   "neg": 3
   },
-  "2026-W49": {
-   "n": 87,
-   "mean": 0.135,
-   "pos": 32,
-   "neu": 48,
+  "2026-W45": {
+   "n": 149,
+   "mean": -0.012,
+   "pos": 27,
+   "neu": 98,
+   "neg": 24
+  },
+  "2026-W46": {
+   "n": 86,
+   "mean": -0.002,
+   "pos": 13,
+   "neu": 63,
+   "neg": 10
+  },
+  "2026-W47": {
+   "n": 111,
+   "mean": 0.07,
+   "pos": 29,
+   "neu": 75,
    "neg": 7
   },
+  "2026-W48": {
+   "n": 110,
+   "mean": 0.059,
+   "pos": 16,
+   "neu": 91,
+   "neg": 3
+  },
+  "2026-W49": {
+   "n": 133,
+   "mean": 0.087,
+   "pos": 36,
+   "neu": 86,
+   "neg": 11
+  },
   "2026-W50": {
-   "n": 82,
-   "mean": 0.095,
-   "pos": 28,
-   "neu": 49,
-   "neg": 5
+   "n": 142,
+   "mean": 0.085,
+   "pos": 40,
+   "neu": 95,
+   "neg": 7
   },
   "2026-W51": {
-   "n": 37,
-   "mean": 0.122,
-   "pos": 14,
-   "neu": 20,
-   "neg": 3
+   "n": 74,
+   "mean": 0.048,
+   "pos": 19,
+   "neu": 48,
+   "neg": 7
   }
  },
  "product_service_by_bank_month": {
   "OCBC": {
    "2026-09": {
-    "n": 16,
-    "mean": 0.094,
-    "pos": 6,
-    "neu": 8,
+    "n": 25,
+    "mean": 0.079,
+    "pos": 7,
+    "neu": 16,
     "neg": 2
    },
    "2026-10": {
-    "n": 46,
-    "mean": 0.057,
-    "pos": 10,
-    "neu": 32,
-    "neg": 4
+    "n": 56,
+    "mean": 0.053,
+    "pos": 14,
+    "neu": 37,
+    "neg": 5
    },
    "2026-11": {
-    "n": 43,
-    "mean": 0.147,
-    "pos": 17,
-    "neu": 24,
+    "n": 63,
+    "mean": 0.127,
+    "pos": 23,
+    "neu": 38,
     "neg": 2
    },
    "2026-12": {
-    "n": 44,
-    "mean": 0.186,
+    "n": 52,
+    "mean": 0.145,
     "pos": 19,
-    "neu": 25,
-    "neg": 0
+    "neu": 32,
+    "neg": 1
    }
   },
   "DBS": {
    "2026-09": {
-    "n": 17,
-    "mean": 0.211,
-    "pos": 8,
-    "neu": 9,
-    "neg": 0
+    "n": 25,
+    "mean": 0.146,
+    "pos": 10,
+    "neu": 14,
+    "neg": 1
    },
    "2026-10": {
-    "n": 38,
-    "mean": 0.083,
-    "pos": 8,
-    "neu": 26,
-    "neg": 4
-   },
-   "2026-11": {
-    "n": 62,
-    "mean": 0.045,
-    "pos": 15,
-    "neu": 42,
+    "n": 59,
+    "mean": 0.076,
+    "pos": 14,
+    "neu": 40,
     "neg": 5
    },
+   "2026-11": {
+    "n": 81,
+    "mean": 0.029,
+    "pos": 19,
+    "neu": 54,
+    "neg": 8
+   },
    "2026-12": {
-    "n": 69,
-    "mean": 0.172,
-    "pos": 33,
-    "neu": 32,
+    "n": 86,
+    "mean": 0.167,
+    "pos": 41,
+    "neu": 41,
     "neg": 4
    }
   },
   "UOB": {
    "2026-09": {
-    "n": 10,
-    "mean": 0.048,
-    "pos": 1,
+    "n": 11,
+    "mean": 0.086,
+    "pos": 2,
     "neu": 9,
     "neg": 0
    },
    "2026-10": {
-    "n": 29,
-    "mean": 0.11,
-    "pos": 8,
-    "neu": 20,
+    "n": 34,
+    "mean": 0.108,
+    "pos": 9,
+    "neu": 24,
     "neg": 1
    },
    "2026-11": {
-    "n": 42,
-    "mean": 0.116,
+    "n": 49,
+    "mean": 0.084,
     "pos": 15,
-    "neu": 24,
-    "neg": 3
+    "neu": 30,
+    "neg": 4
    },
    "2026-12": {
-    "n": 34,
-    "mean": 0.165,
+    "n": 39,
+    "mean": 0.132,
     "pos": 13,
-    "neu": 21,
-    "neg": 0
+    "neu": 25,
+    "neg": 1
    }
   }
  }

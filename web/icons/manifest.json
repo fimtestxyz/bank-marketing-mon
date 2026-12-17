@@ -1,6 +1,29 @@
 {
+ "52hrtt.com": {
+  "bytes": 374,
+  "items": 1,
+  "source": "https://52hrtt.com/favicon.ico",
+  "status": "ok"
+ },
+ "5news.com.hk": {
+  "bytes": 630,
+  "items": 1,
+  "source": "https://5news.com.hk/favicon.ico",
+  "status": "ok"
+ },
+ "aastocks.com": {
+  "bytes": 906,
+  "items": 3,
+  "source": "google.com/s2/favicons?domain=aastocks.com",
+  "status": "ok"
+ },
  "ad-hoc-news.de": {
   "items": 2,
+  "source": "fallback-initial",
+  "status": "fallback"
+ },
+ "allnews.tw": {
+  "items": 1,
   "source": "fallback-initial",
   "status": "fallback"
  },
@@ -10,16 +33,40 @@
   "source": "google.com/s2/favicons?domain=alvinology.com",
   "status": "ok"
  },
+ "am730.com.hk": {
+  "bytes": 757,
+  "items": 3,
+  "source": "https://am730.com.hk/favicon.ico",
+  "status": "ok"
+ },
  "asia.nikkei.com": {
   "bytes": 737,
   "items": 1,
   "source": "https://asia.nikkei.com/images/frontend/favicons/default.png",
   "status": "ok"
  },
+ "asiaasset.com": {
+  "bytes": 740,
+  "items": 2,
+  "source": "google.com/s2/favicons?domain=asiaasset.com",
+  "status": "ok"
+ },
+ "asiabusinessoutlook.com": {
+  "bytes": 514,
+  "items": 1,
+  "source": "https://asiabusinessoutlook.com/favicon.ico",
+  "status": "ok"
+ },
  "asianbankingandfinance.net": {
   "bytes": 716,
   "items": 10,
   "source": "https://www.cmgassets.com/s3fs-public/styles/favicon_57/public/domain_logo/abf-favicon.png.webp?itok=cDyG68ik",
+  "status": "ok"
+ },
+ "asianbusinessreview.com": {
+  "bytes": 649,
+  "items": 1,
+  "source": "https://www.cmgassets.com/s3fs-public/styles/favicon_57/public/domain_logo/abr-favicon.png.webp?itok=Xz9zUdC3",
   "status": "ok"
  },
  "asianinvestor.net": {
@@ -40,6 +87,11 @@
   "source": "https://bankaccount.sg/favicon.ico",
   "status": "ok"
  },
+ "bastillepost.com": {
+  "items": 1,
+  "source": "fallback-initial",
+  "status": "fallback"
+ },
  "biggo.com": {
   "bytes": 608,
   "items": 5,
@@ -52,10 +104,22 @@
   "source": "google.com/s2/favicons?domain=bilyonaryo.com",
   "status": "ok"
  },
+ "blockhead.co": {
+  "bytes": 535,
+  "items": 1,
+  "source": "https://blockhead.co/favicon.ico",
+  "status": "ok"
+ },
  "bloomberg.com": {
   "bytes": 678,
   "items": 3,
   "source": "https://bloomberg.com/favicon.ico",
+  "status": "ok"
+ },
+ "briefs.co": {
+  "bytes": 945,
+  "items": 1,
+  "source": "https://briefs.co/favicon.ico",
   "status": "ok"
  },
  "business-standard.com": {
@@ -70,6 +134,12 @@
   "source": "https://i0.wp.com/businessnews.com.my/wp-content/uploads/2024/01/cropped-Screenshot-2024-01-19-at-6.03.42-PM.png?fit=32%2C32&#038;ssl=1",
   "status": "ok"
  },
+ "businesstimes.com.hk": {
+  "bytes": 617,
+  "items": 13,
+  "source": "google.com/s2/favicons?domain=businesstimes.com.hk",
+  "status": "ok"
+ },
  "businesstimes.com.sg": {
   "bytes": 599,
   "items": 69,
@@ -80,6 +150,30 @@
   "bytes": 529,
   "items": 4,
   "source": "https://businesstoday.com.my/favicon.ico",
+  "status": "ok"
+ },
+ "businessweekly.com.tw": {
+  "bytes": 641,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=businessweekly.com.tw",
+  "status": "ok"
+ },
+ "buttondown.com": {
+  "bytes": 660,
+  "items": 1,
+  "source": "https://buttondown.com/favicon.ico",
+  "status": "ok"
+ },
+ "caixinglobal.com": {
+  "bytes": 195,
+  "items": 1,
+  "source": "https://caixinglobal.com/favicon.ico",
+  "status": "ok"
+ },
+ "campaignbriefasia.com": {
+  "bytes": 566,
+  "items": 1,
+  "source": "https://campaignbriefasia.com/favicon.ico",
   "status": "ok"
  },
  "capitaltimes.asia": {
@@ -94,16 +188,52 @@
   "source": "https://caproasia.com/favicon.ico",
   "status": "ok"
  },
+ "cardu.com.tw": {
+  "bytes": 451,
+  "items": 2,
+  "source": "https://cardu.com.tw/images/favicon.ico",
+  "status": "ok"
+ },
  "channelnewsasia.com": {
   "bytes": 734,
   "items": 17,
   "source": "https://channelnewsasia.com/favicon.ico",
   "status": "ok"
  },
+ "chinatimes.com": {
+  "bytes": 690,
+  "items": 4,
+  "source": "https://chinatimes.com/favicon.ico",
+  "status": "ok"
+ },
+ "citywealthmag.com": {
+  "bytes": 680,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=citywealthmag.com",
+  "status": "ok"
+ },
  "citywire.com": {
   "bytes": 623,
   "items": 7,
   "source": "https://citywire.com/favicon.ico",
+  "status": "ok"
+ },
+ "cmmedia.com.tw": {
+  "bytes": 788,
+  "items": 1,
+  "source": "https://cmmedia.com.tw/favicon.png",
+  "status": "ok"
+ },
+ "cmnews.com.tw": {
+  "bytes": 503,
+  "items": 2,
+  "source": "https://cmnews.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "cna.com.tw": {
+  "bytes": 622,
+  "items": 6,
+  "source": "https://cna.com.tw/favicon.ico",
   "status": "ok"
  },
  "coindesk.com": {
@@ -118,6 +248,12 @@
   "source": "https://coindoo.com/favicon.ico",
   "status": "ok"
  },
+ "computerweekly.com": {
+  "bytes": 681,
+  "items": 1,
+  "source": "https://computerweekly.com/favicon.ico",
+  "status": "ok"
+ },
  "connectedtoindia.com": {
   "bytes": 579,
   "items": 1,
@@ -130,10 +266,40 @@
   "source": "https://crnasia.com/icons/favicon/apple-touch-icon.png",
   "status": "ok"
  },
+ "cryptocity.tw": {
+  "bytes": 709,
+  "items": 1,
+  "source": "https://cryptocity.tw/favicon.ico",
+  "status": "ok"
+ },
+ "csr.cw.com.tw": {
+  "bytes": 590,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=csr.cw.com.tw",
+  "status": "ok"
+ },
+ "ctee.com.tw": {
+  "bytes": 899,
+  "items": 8,
+  "source": "google.com/s2/favicons?domain=ctee.com.tw",
+  "status": "ok"
+ },
+ "cw.com.tw": {
+  "bytes": 646,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=cw.com.tw",
+  "status": "ok"
+ },
  "danamic.org": {
   "bytes": 573,
   "items": 4,
   "source": "https://danamic.org/favicon.ico",
+  "status": "ok"
+ },
+ "db.com": {
+  "bytes": 377,
+  "items": 1,
+  "source": "https://db.com/favicon.ico",
   "status": "ok"
  },
  "dbs.com": {
@@ -172,6 +338,12 @@
   "source": "google.com/s2/favicons?domain=dollarsandsense.sg",
   "status": "ok"
  },
+ "dotdotnews.com": {
+  "bytes": 789,
+  "items": 1,
+  "source": "https://dotdotnews.com/favicon.ico",
+  "status": "ok"
+ },
  "drwealth.com": {
   "bytes": 558,
   "items": 3,
@@ -182,6 +354,12 @@
   "bytes": 289,
   "items": 1,
   "source": "https://e.vnexpress.net/favicon.ico",
+  "status": "ok"
+ },
+ "ec.ltn.com.tw": {
+  "bytes": 778,
+  "items": 7,
+  "source": "google.com/s2/favicons?domain=ec.ltn.com.tw",
   "status": "ok"
  },
  "edb.gov.sg": {
@@ -196,10 +374,28 @@
   "source": "https://edgeprop.sg/favicon.ico",
   "status": "ok"
  },
+ "edigest.hk": {
+  "bytes": 718,
+  "items": 3,
+  "source": "https://www.edigest.hk/wp-content/themes/bucket/theme-content/images/57x57.png",
+  "status": "ok"
+ },
  "efinancialcareers.com": {
   "bytes": 558,
   "items": 1,
   "source": "https://efinancialcareers.com/favicon.ico",
+  "status": "ok"
+ },
+ "elle.com.hk": {
+  "bytes": 575,
+  "items": 1,
+  "source": "https://elle.com.hk/favicon/apple-touch-icon.png",
+  "status": "ok"
+ },
+ "en.antaranews.com": {
+  "bytes": 580,
+  "items": 1,
+  "source": "https://en.antaranews.com/assets/img/favicon/apple-icon-57x57.png",
   "status": "ok"
  },
  "en.vneconomy.vn": {
@@ -208,16 +404,64 @@
   "source": "https://en.vneconomy.vn/favicon.ico",
   "status": "ok"
  },
+ "enn.tw": {
+  "bytes": 953,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=enn.tw",
+  "status": "ok"
+ },
+ "epaper.tkww.hk": {
+  "bytes": 692,
+  "items": 2,
+  "source": "https://epaper.tkww.hk/favicon.ico",
+  "status": "ok"
+ },
+ "epochtimes.com": {
+  "bytes": 716,
+  "items": 1,
+  "source": "https://epochtimes.com/favicon.ico",
+  "status": "ok"
+ },
+ "esg.businesstoday.com.tw": {
+  "bytes": 154,
+  "items": 1,
+  "source": "https://esg.businesstoday.com.tw/Assets/images/favicon.ico",
+  "status": "ok"
+ },
+ "etnet.com.hk": {
+  "bytes": 395,
+  "items": 3,
+  "source": "https://etnet.com.hk/favicon.ico",
+  "status": "ok"
+ },
+ "eurekalert.org": {
+  "bytes": 553,
+  "items": 1,
+  "source": "https://eurekalert.org/favicon.ico",
+  "status": "ok"
+ },
  "euromoney.com": {
   "bytes": 563,
   "items": 1,
   "source": "https://www.euromoney.com/wp-content/uploads/2025/04/cropped-favicon-32x32.png",
   "status": "ok"
  },
+ "exmoo.com": {
+  "bytes": 825,
+  "items": 1,
+  "source": "https://www.exmoo.com/img/apple-touch-icon-175x175.png",
+  "status": "ok"
+ },
  "expatica.com": {
   "bytes": 728,
   "items": 6,
   "source": "https://expatica.com/favicon.ico",
+  "status": "ok"
+ },
+ "ey.com": {
+  "bytes": 518,
+  "items": 2,
+  "source": "https://ey.com/content/dam/ey-unified-site/icon/ey-favicon.jpg",
   "status": "ok"
  },
  "facebook.com": {
@@ -230,6 +474,35 @@
   "bytes": 570,
   "items": 14,
   "source": "https://ffnews.com/favicon.ico",
+  "status": "ok"
+ },
+ "finance.biggo.com.tw": {
+  "bytes": 670,
+  "items": 5,
+  "source": "https://finance.biggo.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "finance.ettoday.net": {
+  "bytes": 784,
+  "items": 4,
+  "source": "https://cdn2.ettoday.net/style/finance2020/images/touch-icon.png",
+  "status": "ok"
+ },
+ "finance.mingpao.com": {
+  "items": 3,
+  "source": "fallback-initial",
+  "status": "fallback"
+ },
+ "finance.now.com": {
+  "bytes": 371,
+  "items": 11,
+  "source": "https://finance.now.com/favicon.ico",
+  "status": "ok"
+ },
+ "finance.technews.tw": {
+  "bytes": 750,
+  "items": 2,
+  "source": "https://finance.technews.tw/favicon.ico",
   "status": "ok"
  },
  "finance.yahoo.com": {
@@ -304,10 +577,28 @@
   "source": "https://fortune.com/favicon.ico",
   "status": "ok"
  },
+ "fountmedia.io": {
+  "bytes": 671,
+  "items": 1,
+  "source": "https://www.fountmedia.io/images/favicon.ico",
+  "status": "ok"
+ },
+ "freemalaysiatoday.com": {
+  "bytes": 699,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=freemalaysiatoday.com",
+  "status": "ok"
+ },
  "frontier-enterprise.com": {
   "bytes": 696,
   "items": 1,
   "source": "https://frontier-enterprise.com/favicon.ico",
+  "status": "ok"
+ },
+ "ft.com": {
+  "bytes": 611,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=ft.com",
   "status": "ok"
  },
  "fundselectorasia.com": {
@@ -352,10 +643,106 @@
   "source": "https://growbeansprout.com/favicon.ico",
   "status": "ok"
  },
+ "guandian.hk": {
+  "bytes": 448,
+  "items": 6,
+  "source": "https://guandian.hk/favicon.ico",
+  "status": "ok"
+ },
+ "gulf-times.com": {
+  "bytes": 865,
+  "items": 1,
+  "source": "https://www.gulf-times.com/theme_gulftimes/images/favicon.png?v=1.31",
+  "status": "ok"
+ },
+ "gvm.com.tw": {
+  "bytes": 637,
+  "items": 1,
+  "source": "https://gvm.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "hao.cnyes.com": {
+  "bytes": 898,
+  "items": 2,
+  "source": "https://hao.cnyes.com/favicon.ico",
+  "status": "ok"
+ },
  "hardwarezone.com.sg": {
   "bytes": 731,
   "items": 2,
   "source": "https://hardwarezone.com.sg/favicon.ico",
+  "status": "ok"
+ },
+ "hindustantimes.com": {
+  "bytes": 803,
+  "items": 1,
+  "source": "https://hindustantimes.com/favicon.ico",
+  "status": "ok"
+ },
+ "hk.crntt.com": {
+  "bytes": 959,
+  "items": 1,
+  "source": "https://hk.crntt.com/favicon.ico",
+  "status": "ok"
+ },
+ "hk.epochtimes.com": {
+  "bytes": 437,
+  "items": 1,
+  "source": "https://hk.epochtimes.com/favicon.ico",
+  "status": "ok"
+ },
+ "hk.finance.yahoo.com": {
+  "bytes": 562,
+  "items": 7,
+  "source": "https://hk.finance.yahoo.com/favicon.ico",
+  "status": "ok"
+ },
+ "hk.investing.com": {
+  "bytes": 666,
+  "items": 4,
+  "source": "google.com/s2/favicons?domain=hk.investing.com",
+  "status": "ok"
+ },
+ "hk.on.cc": {
+  "bytes": 712,
+  "items": 5,
+  "source": "https://hk.on.cc/favicon.ico",
+  "status": "ok"
+ },
+ "hk.ulifestyle.com.hk": {
+  "bytes": 608,
+  "items": 3,
+  "source": "google.com/s2/favicons?domain=hk.ulifestyle.com.hk",
+  "status": "ok"
+ },
+ "hk01.com": {
+  "bytes": 642,
+  "items": 17,
+  "source": "https://hk01.com/favicon.ico",
+  "status": "ok"
+ },
+ "hkcna.hk": {
+  "bytes": 798,
+  "items": 4,
+  "source": "https://www.hkcna.hk/static/6a06cd19e4b05731cf1d1b70/ztsweb/img/favicon.ico",
+  "status": "ok"
+ },
+ "hkej.com": {
+  "bytes": 547,
+  "items": 6,
+  "source": "https://hkej.com/favicon.ico",
+  "status": "ok"
+ },
+ "hongkongbusiness.hk": {
+  "bytes": 615,
+  "items": 2,
+  "source": "https://www.cmgassets.com/s3fs-public/styles/favicon_57/public/domain_logo/hkb.png.webp?itok=VoaOMuas",
+  "status": "ok"
+ },
+ "howlife.cna.com.tw": {
+  "bytes": 623,
+  "items": 1,
+  "source": "https://howlife.cna.com.tw/favicon.ico",
   "status": "ok"
  },
  "hubbis.com": {
@@ -382,6 +769,17 @@
   "source": "https://ik.sg/favicon.ico",
   "status": "ok"
  },
+ "inews.hket.com": {
+  "bytes": 656,
+  "items": 13,
+  "source": "google.com/s2/favicons?domain=inews.hket.com",
+  "status": "ok"
+ },
+ "informationsecurity.com.tw": {
+  "items": 1,
+  "source": "fallback-initial",
+  "status": "fallback"
+ },
  "insingapura.com": {
   "bytes": 595,
   "items": 1,
@@ -394,16 +792,64 @@
   "source": "https://static.cdninstagram.com/rsrc.php/yr/r/rzWiSjZRxk5.webp",
   "status": "ok"
  },
+ "insuranceasia.com": {
+  "bytes": 619,
+  "items": 2,
+  "source": "https://www.cmgassets.com/s3fs-public/styles/favicon_57/public/domain_logo/ia.png.webp?itok=y1Udy-7u",
+  "status": "ok"
+ },
+ "ipsos.com": {
+  "bytes": 199,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=ipsos.com",
+  "status": "ok"
+ },
+ "itpromag.com": {
+  "bytes": 584,
+  "items": 1,
+  "source": "https://itpromag.com/favicon.ico",
+  "status": "ok"
+ },
  "journalarta.com": {
   "bytes": 582,
   "items": 7,
   "source": "https://journalarta.com/favicon.ico",
   "status": "ok"
  },
+ "klsescreener.com": {
+  "bytes": 834,
+  "items": 1,
+  "source": "https://klsescreener.com/favicon.ico",
+  "status": "ok"
+ },
+ "knews.com.tw": {
+  "bytes": 598,
+  "items": 2,
+  "source": "https://knews.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "kpmg.com": {
+  "bytes": 138,
+  "items": 2,
+  "source": "https://kpmg.com/favicon.ico",
+  "status": "ok"
+ },
  "ledgerinsights.com": {
   "bytes": 538,
   "items": 1,
   "source": "https://ledgerinsights.com/favicon.ico",
+  "status": "ok"
+ },
+ "legal500.com": {
+  "bytes": 606,
+  "items": 1,
+  "source": "https://legal500.com/favicon.ico",
+  "status": "ok"
+ },
+ "life.tw": {
+  "bytes": 628,
+  "items": 2,
+  "source": "https://life.tw/static/images/icon.png",
   "status": "ok"
  },
  "livemint.com": {
@@ -449,7 +895,7 @@
   "status": "ok"
  },
  "marketechapac.com": {
-  "items": 3,
+  "items": 7,
   "source": "fallback-initial",
   "status": "fallback"
  },
@@ -457,6 +903,18 @@
   "bytes": 640,
   "items": 1,
   "source": "https://marketing-interactive.com/favicon.ico",
+  "status": "ok"
+ },
+ "marketsgroup.org": {
+  "bytes": 639,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=marketsgroup.org",
+  "status": "ok"
+ },
+ "maybank.com": {
+  "bytes": 869,
+  "items": 2,
+  "source": "https://maybank.com/favicon.ico",
   "status": "ok"
  },
  "mb.com.ph": {
@@ -469,6 +927,24 @@
   "bytes": 602,
   "items": 1,
   "source": "https://isomer-user-content.by.gov.sg/38/8c859497-ca80-4bae-bc10-cd5ad4230cc1/M.png",
+  "status": "ok"
+ },
+ "media-outreach.com": {
+  "bytes": 859,
+  "items": 1,
+  "source": "https://media-outreach.com/favicon.ico",
+  "status": "ok"
+ },
+ "meetinghk.com": {
+  "bytes": 754,
+  "items": 1,
+  "source": "https://meetinghk.com/favicon.ico",
+  "status": "ok"
+ },
+ "metrohk.com.hk": {
+  "bytes": 554,
+  "items": 2,
+  "source": "https://metrohk.com.hk/static/img/brand/metrohk/apple-touch-icon.png",
   "status": "ok"
  },
  "metroindia.net": {
@@ -489,10 +965,28 @@
   "source": "https://milelion.com/favicon.ico",
   "status": "ok"
  },
+ "minichart.com.sg": {
+  "bytes": 576,
+  "items": 1,
+  "source": "https://minichart.com.sg/favicon.ico",
+  "status": "ok"
+ },
+ "mirrormedia.mg": {
+  "bytes": 1012,
+  "items": 2,
+  "source": "https://mirrormedia.mg/favicon.ico",
+  "status": "ok"
+ },
  "misslobang.com": {
   "bytes": 636,
   "items": 3,
   "source": "https://misslobang.com/favicon.ico",
+  "status": "ok"
+ },
+ "money.udn.com": {
+  "bytes": 756,
+  "items": 15,
+  "source": "https://money.udn.com/favicon.ico",
   "status": "ok"
  },
  "moneycontrol.com": {
@@ -501,10 +995,22 @@
   "source": "https://images.moneycontrol.com/images/responsive/common/apple-touch-icon.png",
   "status": "ok"
  },
+ "moneydj.com": {
+  "bytes": 610,
+  "items": 1,
+  "source": "https://moneydj.com/favicon.ico",
+  "status": "ok"
+ },
  "moneysmart.sg": {
   "bytes": 726,
   "items": 16,
   "source": "google.com/s2/favicons?domain=moneysmart.sg",
+  "status": "ok"
+ },
+ "moneyweekly.com.tw": {
+  "bytes": 536,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=moneyweekly.com.tw",
   "status": "ok"
  },
  "moomoo.com": {
@@ -519,6 +1025,12 @@
   "source": "https://mothership.sg/assets/images/favicon-32x32.png",
   "status": "ok"
  },
+ "mreferral.com": {
+  "bytes": 714,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=mreferral.com",
+  "status": "ok"
+ },
  "mymoneydecoder.com": {
   "bytes": 731,
   "items": 1,
@@ -531,16 +1043,57 @@
   "source": "https://mysweetretirement.com/favicon.ico",
   "status": "ok"
  },
+ "n.yam.com": {
+  "items": 2,
+  "source": "fallback-initial",
+  "status": "fallback"
+ },
  "nationthailand.com": {
   "bytes": 665,
   "items": 1,
   "source": "https://media.nationthailand.com/images/3.0/logo-white.png",
   "status": "ok"
  },
+ "news.cnyes.com": {
+  "bytes": 569,
+  "items": 8,
+  "source": "https://news.cnyes.com/favicon.ico",
+  "status": "ok"
+ },
+ "news.futunn.com": {
+  "bytes": 734,
+  "items": 4,
+  "source": "https://news.futunn.com/favicon.ico",
+  "status": "ok"
+ },
+ "news.mingpao.com": {
+  "bytes": 1035,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=news.mingpao.com",
+  "status": "ok"
+ },
+ "news.now.com": {
+  "bytes": 702,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=news.now.com",
+  "status": "ok"
+ },
+ "newswire.ca": {
+  "bytes": 598,
+  "items": 1,
+  "source": "https://newswire.ca/favicon.ico",
+  "status": "ok"
+ },
  "nextinsight.net": {
   "bytes": 575,
   "items": 1,
   "source": "https://nextinsight.net/favicon.ico",
+  "status": "ok"
+ },
+ "nownews.com": {
+  "bytes": 603,
+  "items": 1,
+  "source": "https://www.nownews.com/icon/logo-48x48.png",
   "status": "ok"
  },
  "nst.com.my": {
@@ -578,6 +1131,24 @@
   "source": "https://ocbc.com.hk/favicon.ico",
   "status": "ok"
  },
+ "paper.hket.com": {
+  "bytes": 656,
+  "items": 11,
+  "source": "google.com/s2/favicons?domain=paper.hket.com",
+  "status": "ok"
+ },
+ "pinview.com.tw": {
+  "bytes": 703,
+  "items": 1,
+  "source": "https://pinview.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "plataformamedia.com": {
+  "bytes": 633,
+  "items": 3,
+  "source": "https://plataformamedia.com/favicon.ico",
+  "status": "ok"
+ },
  "play.google.com": {
   "bytes": 651,
   "items": 1,
@@ -600,6 +1171,24 @@
   "bytes": 530,
   "items": 1,
   "source": "https://propnewstime.com/asset/pnt_website/images/PNT-Favicon.png",
+  "status": "ok"
+ },
+ "ps.hket.com": {
+  "bytes": 323,
+  "items": 1,
+  "source": "https://ps.hket.com/favicon.ico",
+  "status": "ok"
+ },
+ "pymnts.com": {
+  "bytes": 495,
+  "items": 1,
+  "source": "https://www.pymnts.com/wp-content/uploads/2022/08/favicon-32x32-1.png",
+  "status": "ok"
+ },
+ "renewablewatch.in": {
+  "bytes": 780,
+  "items": 1,
+  "source": "https://img-cdn.publive.online/fit-in/48x48/filters:format(webp)/renewable-watch/media/agency_attachments/2026/09/02/2026-09-02t103403763z-rw-favicon-2026-09-02-16-04-03.jpg",
   "status": "ok"
  },
  "reuters.com": {
@@ -632,6 +1221,12 @@
   "source": "https://scmp.com/favicon.ico",
   "status": "ok"
  },
+ "securitiesfinancetimes.com": {
+  "bytes": 612,
+  "items": 1,
+  "source": "https://securitiesfinancetimes.com/favicon.ico",
+  "status": "ok"
+ },
  "sethisfy.com": {
   "bytes": 661,
   "items": 7,
@@ -650,11 +1245,28 @@
   "source": "https://sias.org.sg/favicon.ico",
   "status": "ok"
  },
+ "simplywall.st": {
+  "bytes": 560,
+  "items": 1,
+  "source": "https://simplywall.st/favicon.ico",
+  "status": "ok"
+ },
  "singsaver.com.sg": {
   "bytes": 868,
   "items": 1,
   "source": "https://singsaver.com.sg/favicon.ico",
   "status": "ok"
+ },
+ "singtao.ca": {
+  "bytes": 892,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=singtao.ca",
+  "status": "ok"
+ },
+ "sinotrade.com.tw": {
+  "items": 2,
+  "source": "fallback-initial",
+  "status": "fallback"
  },
  "soyacincau.com": {
   "bytes": 726,
@@ -692,10 +1304,34 @@
   "source": "https://stashaway.sg/favicon.ico",
   "status": "ok"
  },
+ "stheadline.com": {
+  "bytes": 760,
+  "items": 10,
+  "source": "https://stheadline.com/favicon.ico",
+  "status": "ok"
+ },
+ "stock.ltn.com.tw": {
+  "bytes": 723,
+  "items": 1,
+  "source": "https://stock.ltn.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "storm.mg": {
+  "bytes": 540,
+  "items": 3,
+  "source": "https://storm.mg/img/touch-icon-retina.png",
+  "status": "ok"
+ },
  "straitstimes.com": {
   "bytes": 632,
   "items": 56,
   "source": "https://straitstimes.com/favicon.ico",
+  "status": "ok"
+ },
+ "sunmedia.tw": {
+  "bytes": 685,
+  "items": 8,
+  "source": "https://sunmedia.tw/favicon.ico",
   "status": "ok"
  },
  "syfe.com": {
@@ -704,10 +1340,34 @@
   "source": "https://syfe.com/favicon.ico",
   "status": "ok"
  },
+ "tabla.com.sg": {
+  "bytes": 747,
+  "items": 1,
+  "source": "https://tabla.com.sg/favicon.ico",
+  "status": "ok"
+ },
  "taipeitimes.com": {
   "bytes": 667,
   "items": 1,
   "source": "https://www.taipeitimes.com/assets/images/TT_web_icon-mobile.jpg",
+  "status": "ok"
+ },
+ "taisounds.com": {
+  "bytes": 548,
+  "items": 3,
+  "source": "https://taisounds.com/favicon.ico",
+  "status": "ok"
+ },
+ "taiwannews.com.tw": {
+  "bytes": 696,
+  "items": 1,
+  "source": "https://taiwannews.com.tw/favicon.ico",
+  "status": "ok"
+ },
+ "tatlerasia.com": {
+  "bytes": 387,
+  "items": 8,
+  "source": "https://assets.tatlerasia.com/common/favicons/apple-icon-57x57.png",
   "status": "ok"
  },
  "taxguru.in": {
@@ -744,6 +1404,30 @@
   "bytes": 592,
   "items": 1,
   "source": "https://theasset.com/favicons/apple-touch-icon.png",
+  "status": "ok"
+ },
+ "thebanker.com": {
+  "bytes": 608,
+  "items": 2,
+  "source": "google.com/s2/favicons?domain=thebanker.com",
+  "status": "ok"
+ },
+ "theblock.co": {
+  "bytes": 776,
+  "items": 1,
+  "source": "https://theblock.co/favicon.ico",
+  "status": "ok"
+ },
+ "theculturist.hk": {
+  "bytes": 642,
+  "items": 1,
+  "source": "https://theculturist.hk/wp-content/uploads/2017/11/cropped-favicon_512-1-32x32.png",
+  "status": "ok"
+ },
+ "thedigitalbanker.com": {
+  "bytes": 597,
+  "items": 2,
+  "source": "https://thedigitalbanker.com/favicon.ico",
   "status": "ok"
  },
  "theedgemalaysia.com": {
@@ -788,10 +1472,22 @@
   "source": "https://thekopinotes.com/wp-content/uploads/2025/10/the-kopi-notes-dividend-investing-singapore-150x150.jpg",
   "status": "ok"
  },
+ "themalaysianreserve.com": {
+  "bytes": 617,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=themalaysianreserve.com",
+  "status": "ok"
+ },
  "themoneybees.co": {
   "bytes": 854,
   "items": 5,
   "source": "https://themoneybees.co/favicon.ico",
+  "status": "ok"
+ },
+ "thenationalnews.com": {
+  "bytes": 847,
+  "items": 1,
+  "source": "https://thenationalnews.com/pf/resources/favicon.jpeg?d=1177",
   "status": "ok"
  },
  "therakyatpost.com": {
@@ -807,7 +1503,7 @@
   "status": "ok"
  },
  "thesingaporeaninvestor.com": {
-  "items": 1,
+  "items": 2,
   "source": "fallback-initial",
   "status": "fallback"
  },
@@ -835,6 +1531,12 @@
   "source": "https://thestar.com.my/favicon.ico",
   "status": "ok"
  },
+ "thesun.my": {
+  "bytes": 660,
+  "items": 1,
+  "source": "https://thesun.my/favicon.ico",
+  "status": "ok"
+ },
  "thetelugutimes.com": {
   "items": 1,
   "source": "fallback-initial",
@@ -858,6 +1560,12 @@
   "source": "https://tmcnet.com/favicon.ico",
   "status": "ok"
  },
+ "today.line.me": {
+  "bytes": 611,
+  "items": 4,
+  "source": "https://today.line.me/favicon.ico",
+  "status": "ok"
+ },
  "tradebrains.in": {
   "bytes": 715,
   "items": 1,
@@ -876,6 +1584,42 @@
   "source": "https://tradingview.com/favicon.ico",
   "status": "ok"
  },
+ "trendforce.com": {
+  "bytes": 596,
+  "items": 1,
+  "source": "https://trendforce.com/images/apple-touch-icon-57x57.png",
+  "status": "ok"
+ },
+ "trendingtopics.eu": {
+  "bytes": 555,
+  "items": 1,
+  "source": "https://trendingtopics.eu/favicon.ico",
+  "status": "ok"
+ },
+ "tw.news.yahoo.com": {
+  "bytes": 562,
+  "items": 5,
+  "source": "https://tw.news.yahoo.com/favicon.ico",
+  "status": "ok"
+ },
+ "tw.stock.yahoo.com": {
+  "bytes": 540,
+  "items": 3,
+  "source": "https://tw.stock.yahoo.com/favicon.ico",
+  "status": "ok"
+ },
+ "udn.com": {
+  "bytes": 599,
+  "items": 6,
+  "source": "https://udn.com/favicon.ico",
+  "status": "ok"
+ },
+ "ulifestyle.com.hk": {
+  "bytes": 599,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=ulifestyle.com.hk",
+  "status": "ok"
+ },
  "uob.com.sg": {
   "bytes": 120,
   "items": 13,
@@ -888,10 +1632,40 @@
   "source": "https://uobkh.com.sg/favicon.ico",
   "status": "ok"
  },
+ "us.acrofan.com": {
+  "bytes": 551,
+  "items": 1,
+  "source": "google.com/s2/favicons?domain=us.acrofan.com",
+  "status": "ok"
+ },
+ "utravel.com.hk": {
+  "bytes": 591,
+  "items": 1,
+  "source": "https://utravel.com.hk/favicon.ico",
+  "status": "ok"
+ },
  "vir.com.vn": {
   "bytes": 719,
   "items": 2,
   "source": "https://vir.com.vn/modules/frontend/themes/en/images/favicon/apple-icon-57x57.png?v=2.620260716155421",
+  "status": "ok"
+ },
+ "visa.com": {
+  "bytes": 475,
+  "items": 1,
+  "source": "https://visa.com/favicon.ico",
+  "status": "ok"
+ },
+ "wantrich.chinatimes.com": {
+  "bytes": 788,
+  "items": 1,
+  "source": "https://wantrich.chinatimes.com/favicon.ico",
+  "status": "ok"
+ },
+ "wealth.hket.com": {
+  "bytes": 656,
+  "items": 10,
+  "source": "google.com/s2/favicons?domain=wealth.hket.com",
   "status": "ok"
  },
  "wealthbriefing.com": {
@@ -906,10 +1680,34 @@
   "source": "https://wealthbriefingasia.com/favicon.ico",
   "status": "ok"
  },
+ "weekendhk.com": {
+  "bytes": 657,
+  "items": 1,
+  "source": "https://www.weekendhk.com/wp-content/themes/bucket/theme-content/images/57x57.png?ver=1.2",
+  "status": "ok"
+ },
+ "wenweipo.com": {
+  "bytes": 557,
+  "items": 4,
+  "source": "https://wenweipo.com/favicon.ico",
+  "status": "ok"
+ },
+ "worldfinance.com": {
+  "bytes": 515,
+  "items": 1,
+  "source": "https://worldfinance.com/favicon.ico",
+  "status": "ok"
+ },
  "worldfirst.com": {
   "bytes": 624,
   "items": 3,
   "source": "https://mdn.marmot-cloud.com/worldfirst/2025/04/new_favicon_1230.ico",
+  "status": "ok"
+ },
+ "ww2.money-link.com.tw": {
+  "bytes": 482,
+  "items": 3,
+  "source": "https://ww2.money-link.com.tw/Images/Icons/money-link.ico",
   "status": "ok"
  },
  "yougov.com": {

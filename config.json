@@ -1,1 +1,175 @@
-{"as_of":"2026-12-17","banks":["OCBC","DBS","UOB"],"focus_bank":"OCBC","queries":{"DBS":["DBS Singapore bank","DBS Treasures","DBS Multiplier account","DBS fixed deposit","DBS wealth"],"MARKET":["Singapore banks wealth management","Singapore fixed deposit rates","Singapore savings account rates"],"OCBC":["OCBC Singapore","OCBC Premier banking","OCBC 360 account","OCBC fixed deposit","OCBC wealth"],"UOB":["UOB Singapore bank","UOB Privilege banking","UOB One account","UOB fixed deposit","UOB wealth"]},"window_months":3}
+{
+ "as_of": "2026-12-17",
+ "banks": [
+  "OCBC",
+  "DBS",
+  "UOB"
+ ],
+ "focus_bank": "OCBC",
+ "queries": {
+  "DBS": [
+   "DBS Singapore bank",
+   "DBS Treasures",
+   "DBS Multiplier account",
+   "DBS fixed deposit",
+   "DBS wealth"
+  ],
+  "MARKET": [
+   "Singapore banks wealth management",
+   "Singapore fixed deposit rates",
+   "Singapore savings account rates"
+  ],
+  "OCBC": [
+   "OCBC Singapore",
+   "OCBC Premier banking",
+   "OCBC 360 account",
+   "OCBC fixed deposit",
+   "OCBC wealth"
+  ],
+  "UOB": [
+   "UOB Singapore bank",
+   "UOB Privilege banking",
+   "UOB One account",
+   "UOB fixed deposit",
+   "UOB wealth"
+  ]
+ },
+ "window_months": 3,
+ "editions": [
+  {
+   "name": "zh-SG",
+   "hl": "zh-SG",
+   "gl": "SG",
+   "ceid": "SG:zh-Hans",
+   "market_hint": "SG",
+   "language_hint": "zh",
+   "queries": {
+    "OCBC": [
+     "华侨银行",
+     "华侨银行 理财"
+    ],
+    "DBS": [
+     "星展银行",
+     "星展银行 理财"
+    ],
+    "UOB": [
+     "大华银行",
+     "大华银行 理财"
+    ],
+    "MARKET": [
+     "新加坡银行 理财",
+     "新加坡 定存 利率",
+     "私人银行 新加坡",
+     "家族办公室 新加坡"
+    ]
+   }
+  },
+  {
+   "name": "zh-HK",
+   "hl": "zh-HK",
+   "gl": "HK",
+   "ceid": "HK:zh-Hant",
+   "market_hint": "HK",
+   "language_hint": "zh",
+   "queries": {
+    "OCBC": [
+     "華僑銀行 香港"
+    ],
+    "DBS": [
+     "星展銀行 香港"
+    ],
+    "UOB": [
+     "大華銀行 香港"
+    ],
+    "MARKET": [
+     "香港 私人銀行 理財"
+    ]
+   }
+  },
+  {
+   "name": "zh-TW",
+   "hl": "zh-TW",
+   "gl": "TW",
+   "ceid": "TW:zh-Hant",
+   "market_hint": "TW",
+   "language_hint": "zh",
+   "queries": {
+    "OCBC": [
+     "華僑銀行"
+    ],
+    "DBS": [
+     "星展銀行 台灣"
+    ],
+    "UOB": [
+     "大華銀行"
+    ],
+    "MARKET": [
+     "台灣 私人銀行 理財"
+    ]
+   }
+  },
+  {
+   "name": "en-HK",
+   "hl": "en-HK",
+   "gl": "HK",
+   "ceid": "HK:en",
+   "market_hint": "HK",
+   "language_hint": "en",
+   "queries": {
+    "OCBC": [
+     "OCBC Hong Kong wealth"
+    ],
+    "DBS": [
+     "DBS Hong Kong wealth"
+    ],
+    "UOB": [
+     "UOB Hong Kong wealth"
+    ],
+    "MARKET": [
+     "Hong Kong private banking wealth management"
+    ]
+   }
+  },
+  {
+   "name": "en-MY",
+   "hl": "en-MY",
+   "gl": "MY",
+   "ceid": "MY:en",
+   "market_hint": "MY",
+   "language_hint": "en",
+   "queries": {
+    "OCBC": [
+     "OCBC Malaysia wealth"
+    ],
+    "DBS": [
+     "DBS Malaysia bank"
+    ],
+    "UOB": [
+     "UOB Malaysia wealth"
+    ],
+    "MARKET": [
+     "Malaysia wealth management bank"
+    ]
+   }
+  },
+  {
+   "name": "en-ID",
+   "hl": "en-ID",
+   "gl": "ID",
+   "ceid": "ID:en",
+   "market_hint": "ID",
+   "language_hint": "en",
+   "queries": {
+    "OCBC": [
+     "OCBC Indonesia wealth"
+    ],
+    "UOB": [
+     "UOB Indonesia wealth"
+    ],
+    "MARKET": [
+     "Indonesia private banking wealth"
+    ]
+   }
+  }
+ ]
+}

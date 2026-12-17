@@ -7,12 +7,13 @@ trends, share of voice, topic analysis, and evidence-grounded content-marketing
 strategy recommendations.
 
 Default window: **past N=3 months** (configurable). First run: 2026-09-17 → 2026-12-17,
-749 items.
+749 items; Phase B expansion (below) takes the same window to 1,357 items.
 
 ## Quick start
 
 ```bash
-python3 scripts/collect_rss.py     # Google News RSS collection -> data/raw/rss-<date>.json
+python3 scripts/collect_rss.py     # Google News RSS (en-SG + config editions) -> data/raw/rss-<date>.json
+python3 scripts/collect_rss.py --editions-only --out data/raw/rss-phaseb-<date>.json  # Phase B markets/languages only
 python3 scripts/ingest.py          # merge data/raw/*.json -> data/items.json (tag + sentiment)
 python3 scripts/analyse.py         # -> analysis/summary.json
 python3 scripts/fetch_icons.py     # -> web/icons/ publisher favicons (cached, one request/domain)
@@ -42,7 +43,9 @@ re-run ingest → analyse → build_web.
 
 Item schema: `id, date, bank[], products[], topics[], source, title, excerpt, url,
 type (news|press-release|review|social|forum), paywalled, retrieved_at, engagement,
-sentiment {score, label, dimension, rationale[]}`.
+sentiment {score, label, dimension, rationale[]}` plus Phase B fields
+`language (en|zh|mixed)`, `market` + `market_basis` (inferred, basis stated),
+and collector provenance (`edition`, `market_hint`, `source_url`) on RSS items.
 
 ## Sentiment method
 
@@ -51,21 +54,28 @@ with weights, negation flip within 3 tokens, intensifier scaling,
 `score = tanh(sum/4)` in [−1, 1]; labels at ±0.15. Each item also gets a dimension
 (market / product-service / corporate) so share-price noise can be separated from
 customer-facing sentiment. Every score carries its matched-term rationale.
-Limits: under-scores neutral-toned good news (rate rises, launches), over-weights
-stacked market headlines, English-only lexicon (Chinese headlines score mostly
-neutral). Directional and comparative, not ground truth.
+Phase B made the lexicon **bilingual**: Chinese finance/marketing terms
+(simplified + traditional) matched longest-first with span exclusion, negation
+within 3 chars, intensifier scaling; rationale entries carry `lang`. Limits:
+under-scores neutral-toned good news (rate rises, launches), over-weights
+stacked market headlines. Directional and comparative, not ground truth.
 
 ## Data sources & limits
 
-- **Google News RSS** (en-SG): broad, rerunnable, no key. Headline-level only;
-  syndicated duplicates deduped fuzzily; some noise filtered at ingest
-  (syndicated FX research notes, stub pages, non-SG items).
+- **Google News RSS**: en-SG plus Phase B per-market editions (zh-SG, zh-HK,
+  zh-TW, en-HK, en-MY, en-ID in `config.json` `editions`; SG-only exclusion
+  reversed). Broad, rerunnable, no key, paced with backoff (429/503).
+  Headline-level only; syndicated duplicates deduped fuzzily (CJK bigrams);
+  noise filtered at ingest (syndicated FX research notes incl. FXStreet,
+  stub pages). Note: zh-SG mostly surfaces English coverage — SG Chinese
+  headlines are thin via this route (6 中文 items infer to SG).
 - **Curated search** (Straits Times, Business Times, CNA, Zaobao, Edge, MoneySmart,
   Seedly, DollarsAndSense, SingSaver, Beansprout, bank newsrooms): dates verified
   per item. Paywalled sources are labelled previews only — no paywall bypass.
   Evergreen rate guides dated by their stated "rates as of" date.
 - **Social**: Instagram/Facebook/Threads via connected accounts + public social
-  search. No X route. Search-returned excerpts are summaries, not verbatim
+  search. No X route; LinkedIn/WeChat/RedNote not covered (closed without
+  official access — no login-wall scraping, gaps labelled). Search-returned excerpts are summaries, not verbatim
   (official Instagram posts are verbatim). Engagement recorded only when genuinely
   shown; abbreviated counts stored as null. See `docs/coverage/` for per-source
   methods, blocks and gaps.
@@ -90,5 +100,21 @@ state is config, rendered into the UI at build time by `scripts/phase_a.py`:
 | Campaign & journey tracker + RM kit (3b) | `config/rm-kit.json`, `content/rm-kit/*.md` | Funnel-stage tags inferred from keywords with basis shown (368/749 tagged; untagged stay untagged); 21 inferred bank x theme campaign clusters; 4 RM entries (360 explainer, gold, protection, wealth proof) with talk tracks, objections and per-claim cited evidence, all `draft-pending-compliance-review`. |
 | Manual digest (3g) | `scripts/digest.py` | `python3 scripts/digest.py [--days N] [--as-of YYYY-MM-DD] [--out file]` — cited weekly-style summary. Manual only; no cron/schedule. |
 
-Deferred: real approved markets/budget/approvals (owner/Compliance input), Phase B
-(Chinese sentiment, source-market views, events radar), Phase C (scorecard/CRM).
+Deferred: real approved markets/budget/approvals (owner/Compliance input),
+Phase C (scorecard/CRM).
+
+## Phase B (UPGRADE.md) — Chinese sentiment, source markets, events radar
+
+Shipped 2026-12-17 per UPGRADE.md Phase B (modules 3c/3f + §4.1). Dataset
+749 -> 1,357 items (English 1,018 / 中文 338 / mixed 1); re-scoring changed
+zero pre-existing items.
+
+| Module | Where | Notes |
+|---|---|---|
+| Chinese sentiment (§4.1) | `scripts/sentiment.py` | Bilingual lexicon (simplified + traditional), negation/intensifiers, per-item rationale with `lang`; language detected by script counts. Chinese coverage collected via zh editions with full provenance/citations/favicons. |
+| Source-market localisation (3f) | `scripts/phase_b.py`, Markets section | Per-item inferred market (subsidiary phrasing > publisher domain > edition hint > unknown; basis on card). Per-market SOV/sentiment/language/wealth-share/positive-rate; premium-expression proxies; governance cross-reference: all markets observation-only until Compliance approves. SG 433 / HK 283 / TW 162 / MY 89 / ID 36 / unknown 343. |
+| Events & partnerships radar (3c) | `scripts/phase_b.py`, `config/events.json`, Events radar section | Inferred category tagging with basis (58 tagged); bank x category matrix; whitespace vs OCBC (UOB arts-culture 12 vs OCBC 0; DBS partnership-launch 20 vs OCBC 8); upcoming only when a future date is stated in text (none in window); our-events registry + post-event scorecard template, empty states until internal data. Gala/golf/sponsorship tag zero in news titles — stated, not filled. |
+| Timeline | Language + Market filters | Every card badges language (中文/mixed) and inferred market. |
+
+Deferred: approved source markets (Compliance), internal event metrics,
+social access (X/LinkedIn/WeChat/RedNote), Phase C scorecard.
