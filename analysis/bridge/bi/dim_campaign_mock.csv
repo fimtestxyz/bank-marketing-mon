@@ -1,0 +1,5 @@
+campaign_id,name,product,topic,channel,funnel_stage,data_class
+mock-wealth-hero,MOCK — wealth hero proposition,wealth-investment,wealth-products,owned-web,engagement,MOCK_SYNTHETIC
+mock-premier-acq,MOCK — Premier acquisition journey,premier-banking,wealth-products,paid-media,acquisition,MOCK_SYNTHETIC
+mock-fd-retention,MOCK — fixed-deposit retention,fixed-deposit,rates-deposits,email-crm,retention,MOCK_SYNTHETIC
+mock-savings-engagement,MOCK — savings-account engagement,savings-account,rates-deposits,social,engagement,MOCK_SYNTHETIC

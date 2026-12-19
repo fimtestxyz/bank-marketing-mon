@@ -1,0 +1,138 @@
+{
+ "_label": "MOCK / SYNTHETIC \u2014 invented Phase 1 bridge data. Not OCBC data, not internal performance, never merge into real scorecard measures.",
+ "data_class": "MOCK_SYNTHETIC",
+ "rows": [
+  {
+   "experiment_id": "mock-exp-email-subject",
+   "experiment_name": "MOCK \u2014 wealth email subject line",
+   "variant": "control",
+   "audience_segment": "MOCK Premier prospects",
+   "channel": "email-crm",
+   "exposed": 4756,
+   "converted": 252,
+   "downstream_onboarded": 56,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-email-subject",
+   "experiment_name": "MOCK \u2014 wealth email subject line",
+   "variant": "control",
+   "audience_segment": "MOCK affluent existing clients",
+   "channel": "email-crm",
+   "exposed": 3444,
+   "converted": 158,
+   "downstream_onboarded": 40,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-email-subject",
+   "experiment_name": "MOCK \u2014 wealth email subject line",
+   "variant": "variant",
+   "audience_segment": "MOCK Premier prospects",
+   "channel": "email-crm",
+   "exposed": 4843,
+   "converted": 315,
+   "downstream_onboarded": 70,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-email-subject",
+   "experiment_name": "MOCK \u2014 wealth email subject line",
+   "variant": "variant",
+   "audience_segment": "MOCK affluent existing clients",
+   "channel": "email-crm",
+   "exposed": 3507,
+   "converted": 198,
+   "downstream_onboarded": 51,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-landing-hero",
+   "experiment_name": "MOCK \u2014 Premier landing hero",
+   "variant": "control",
+   "audience_segment": "MOCK Premier prospects",
+   "channel": "owned-web",
+   "exposed": 371,
+   "converted": 23,
+   "downstream_onboarded": 5,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-landing-hero",
+   "experiment_name": "MOCK \u2014 Premier landing hero",
+   "variant": "control",
+   "audience_segment": "MOCK affluent existing clients",
+   "channel": "owned-web",
+   "exposed": 269,
+   "converted": 15,
+   "downstream_onboarded": 4,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-landing-hero",
+   "experiment_name": "MOCK \u2014 Premier landing hero",
+   "variant": "variant",
+   "audience_segment": "MOCK Premier prospects",
+   "channel": "owned-web",
+   "exposed": 354,
+   "converted": 27,
+   "downstream_onboarded": 6,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-landing-hero",
+   "experiment_name": "MOCK \u2014 Premier landing hero",
+   "variant": "variant",
+   "audience_segment": "MOCK affluent existing clients",
+   "channel": "owned-web",
+   "exposed": 256,
+   "converted": 17,
+   "downstream_onboarded": 5,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-rm-script",
+   "experiment_name": "MOCK \u2014 RM follow-up script",
+   "variant": "control",
+   "audience_segment": "MOCK Premier prospects",
+   "channel": "frontline-rm",
+   "exposed": 1798,
+   "converted": 286,
+   "downstream_onboarded": 81,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-rm-script",
+   "experiment_name": "MOCK \u2014 RM follow-up script",
+   "variant": "control",
+   "audience_segment": "MOCK affluent existing clients",
+   "channel": "frontline-rm",
+   "exposed": 1302,
+   "converted": 180,
+   "downstream_onboarded": 59,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-rm-script",
+   "experiment_name": "MOCK \u2014 RM follow-up script",
+   "variant": "variant",
+   "audience_segment": "MOCK Premier prospects",
+   "channel": "frontline-rm",
+   "exposed": 1769,
+   "converted": 300,
+   "downstream_onboarded": 88,
+   "data_class": "MOCK_SYNTHETIC"
+  },
+  {
+   "experiment_id": "mock-exp-rm-script",
+   "experiment_name": "MOCK \u2014 RM follow-up script",
+   "variant": "variant",
+   "audience_segment": "MOCK affluent existing clients",
+   "channel": "frontline-rm",
+   "exposed": 1281,
+   "converted": 189,
+   "downstream_onboarded": 63,
+   "data_class": "MOCK_SYNTHETIC"
+  }
+ ]
+}

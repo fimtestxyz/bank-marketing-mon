@@ -1,0 +1,10 @@
+experiment_id,experiment_name,channel,segment,control_n,control_rate,variant_n,variant_rate,absolute_lift_pp,relative_lift_pct,p_value,significant_at_0_05,underpowered,verdict,data_class
+mock-exp-email-subject,MOCK — wealth email subject line,email-crm,ALL,8200,0.05,8350,0.0614,1.14,22.9,0.0013,True,False,significant lift (MOCK data — method proof only),MOCK_SYNTHETIC
+mock-exp-email-subject,MOCK — wealth email subject line,email-crm,MOCK Premier prospects,4756,0.053,4843,0.065,1.21,22.8,0.0122,True,False,,MOCK_SYNTHETIC
+mock-exp-email-subject,MOCK — wealth email subject line,email-crm,MOCK affluent existing clients,3444,0.0459,3507,0.0565,1.06,23.1,0.0454,True,False,,MOCK_SYNTHETIC
+mock-exp-landing-hero,MOCK — Premier landing hero,owned-web,ALL,640,0.0594,610,0.0721,1.28,21.5,0.3625,False,True,underpowered — do not ship on this evidence,MOCK_SYNTHETIC
+mock-exp-landing-hero,MOCK — Premier landing hero,owned-web,MOCK Premier prospects,371,0.062,354,0.0763,1.43,23.0,0.4483,False,True,,MOCK_SYNTHETIC
+mock-exp-landing-hero,MOCK — Premier landing hero,owned-web,MOCK affluent existing clients,269,0.0558,256,0.0664,1.06,19.1,0.6104,False,True,,MOCK_SYNTHETIC
+mock-exp-rm-script,MOCK — RM follow-up script,frontline-rm,ALL,3100,0.1503,3050,0.1603,1.0,6.7,0.2787,False,False,no significant difference,MOCK_SYNTHETIC
+mock-exp-rm-script,MOCK — RM follow-up script,frontline-rm,MOCK Premier prospects,1798,0.1591,1769,0.1696,1.05,6.6,0.3965,False,False,,MOCK_SYNTHETIC
+mock-exp-rm-script,MOCK — RM follow-up script,frontline-rm,MOCK affluent existing clients,1302,0.1382,1281,0.1475,0.93,6.7,0.4998,False,False,,MOCK_SYNTHETIC

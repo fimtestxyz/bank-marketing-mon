@@ -1,0 +1,129 @@
+period,campaign_id,market,audience_segment,funnel_stage,attribution,qualified_leads_mock,onboarded_mock,activated_mock,engaged_mock,audience_size_mock,spend_actual_sgd_mock,data_class
+2026-09,mock-wealth-hero,SG,MOCK Premier prospects,engagement,sourced,140,73,50,4620,42000,47500.0,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,SG,MOCK Premier prospects,engagement,influenced,99,44,30,3280,42000,33725.0,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,sourced,88,46,31,2911,26460,29925.0,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,influenced,63,28,19,2067,26460,21246.75,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,HK,MOCK Premier prospects,engagement,sourced,59,31,21,1940,17640,19950.0,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,HK,MOCK Premier prospects,engagement,influenced,42,18,12,1378,17640,14164.5,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,sourced,37,19,13,1222,11113,12568.5,MOCK_SYNTHETIC
+2026-09,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,influenced,26,11,7,868,11113,8923.64,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,SG,MOCK Premier prospects,engagement,sourced,154,80,54,5040,42000,52250.0,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,SG,MOCK Premier prospects,engagement,influenced,109,48,33,3578,42000,37097.5,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,sourced,97,50,34,3175,26460,32917.5,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,influenced,69,30,20,2254,26460,23371.42,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,HK,MOCK Premier prospects,engagement,sourced,65,34,23,2117,17640,21945.0,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,HK,MOCK Premier prospects,engagement,influenced,46,20,14,1503,17640,15580.95,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,sourced,41,21,14,1334,11113,13825.35,MOCK_SYNTHETIC
+2026-10,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,influenced,29,13,9,947,11113,9816.0,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,SG,MOCK Premier prospects,engagement,sourced,168,87,59,5460,42000,57000.0,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,SG,MOCK Premier prospects,engagement,influenced,119,52,35,3877,42000,40470.0,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,sourced,106,55,37,3440,26460,35910.0,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,influenced,75,33,22,2442,26460,25496.1,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,HK,MOCK Premier prospects,engagement,sourced,71,37,25,2293,17640,23940.0,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,HK,MOCK Premier prospects,engagement,influenced,50,22,15,1628,17640,16997.4,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,sourced,44,23,16,1445,11113,15082.2,MOCK_SYNTHETIC
+2026-11,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,influenced,32,14,10,1026,11113,10708.36,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,SG,MOCK Premier prospects,engagement,sourced,169,88,60,5880,42000,57475.0,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,SG,MOCK Premier prospects,engagement,influenced,120,53,36,4175,42000,40807.25,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,sourced,107,56,38,3704,26460,36209.25,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,SG,MOCK affluent existing clients,engagement,influenced,76,33,22,2630,26460,25708.57,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,HK,MOCK Premier prospects,engagement,sourced,71,37,25,2470,17640,24139.5,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,HK,MOCK Premier prospects,engagement,influenced,51,22,15,1753,17640,17139.04,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,sourced,45,23,16,1556,11113,15207.89,MOCK_SYNTHETIC
+2026-12,mock-wealth-hero,HK,MOCK affluent existing clients,engagement,influenced,32,14,10,1105,11113,10797.6,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,SG,MOCK Premier prospects,acquisition,sourced,216,112,76,2860,26000,123600.0,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,SG,MOCK Premier prospects,acquisition,influenced,154,68,46,2031,26000,87756.0,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,sourced,136,71,48,1802,16380,77868.0,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,influenced,97,43,29,1279,16380,55286.28,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,HK,MOCK Premier prospects,acquisition,sourced,91,47,32,1201,10920,51912.0,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,HK,MOCK Premier prospects,acquisition,influenced,65,29,20,853,10920,36857.52,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,sourced,57,30,20,757,6880,32704.56,MOCK_SYNTHETIC
+2026-09,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,influenced,41,18,12,537,6880,23220.24,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,SG,MOCK Premier prospects,acquisition,sourced,237,123,84,3120,26000,135600.0,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,SG,MOCK Premier prospects,acquisition,influenced,168,74,50,2215,26000,96276.0,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,sourced,149,77,52,1966,16380,85428.0,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,influenced,106,47,32,1396,16380,60653.88,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,HK,MOCK Premier prospects,acquisition,sourced,100,52,35,1310,10920,56952.0,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,HK,MOCK Premier prospects,acquisition,influenced,71,31,21,930,10920,40435.92,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,sourced,63,33,22,826,6880,35879.76,MOCK_SYNTHETIC
+2026-10,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,influenced,45,20,14,586,6880,25474.63,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,SG,MOCK Premier prospects,acquisition,sourced,239,124,84,3380,26000,136800.0,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,SG,MOCK Premier prospects,acquisition,influenced,170,75,51,2400,26000,97128.0,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,sourced,151,79,54,2129,16380,86184.0,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,influenced,107,47,32,1512,16380,61190.64,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,HK,MOCK Premier prospects,acquisition,sourced,101,53,36,1420,10920,57456.0,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,HK,MOCK Premier prospects,acquisition,influenced,71,31,21,1008,10920,40793.76,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,sourced,63,33,22,894,6880,36197.28,MOCK_SYNTHETIC
+2026-11,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,influenced,45,20,14,635,6880,25700.07,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,SG,MOCK Premier prospects,acquisition,sourced,260,135,92,3640,26000,148800.0,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,SG,MOCK Premier prospects,acquisition,influenced,185,81,55,2584,26000,105648.0,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,sourced,164,85,58,2293,16380,93744.0,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,SG,MOCK affluent existing clients,acquisition,influenced,116,51,35,1628,16380,66558.24,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,HK,MOCK Premier prospects,acquisition,sourced,109,57,39,1529,10920,62496.0,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,HK,MOCK Premier prospects,acquisition,influenced,78,34,23,1085,10920,44372.16,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,sourced,69,36,24,963,6880,39372.48,MOCK_SYNTHETIC
+2026-12,mock-premier-acq,HK,MOCK affluent existing clients,acquisition,influenced,49,22,15,684,6880,27954.46,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,SG,MOCK Premier prospects,retention,sourced,95,49,33,1980,18000,22260.0,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,SG,MOCK Premier prospects,retention,influenced,68,30,20,1406,18000,15804.6,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,SG,MOCK affluent existing clients,retention,sourced,60,31,21,1247,11340,14023.8,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,SG,MOCK affluent existing clients,retention,influenced,43,19,13,886,11340,9956.9,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,HK,MOCK Premier prospects,retention,sourced,40,21,14,832,7560,9349.2,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,HK,MOCK Premier prospects,retention,influenced,28,12,8,590,7560,6637.93,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,HK,MOCK affluent existing clients,retention,sourced,25,13,9,524,4763,5890.0,MOCK_SYNTHETIC
+2026-09,mock-fd-retention,HK,MOCK affluent existing clients,retention,influenced,18,8,5,372,4763,4181.9,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,SG,MOCK Premier prospects,retention,sourced,96,50,34,2160,18000,22470.0,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,SG,MOCK Premier prospects,retention,influenced,68,30,20,1534,18000,15953.7,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,SG,MOCK affluent existing clients,retention,sourced,61,32,22,1361,11340,14156.1,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,SG,MOCK affluent existing clients,retention,influenced,43,19,13,966,11340,10050.83,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,HK,MOCK Premier prospects,retention,sourced,40,21,14,907,7560,9437.4,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,HK,MOCK Premier prospects,retention,influenced,29,13,9,644,7560,6700.55,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,HK,MOCK affluent existing clients,retention,sourced,25,13,9,572,4763,5945.56,MOCK_SYNTHETIC
+2026-10,mock-fd-retention,HK,MOCK affluent existing clients,retention,influenced,18,8,5,406,4763,4221.35,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,SG,MOCK Premier prospects,retention,sourced,105,55,37,2340,18000,24570.0,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,SG,MOCK Premier prospects,retention,influenced,75,33,22,1661,18000,17444.7,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,SG,MOCK affluent existing clients,retention,sourced,66,34,23,1474,11340,15479.1,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,SG,MOCK affluent existing clients,retention,influenced,47,21,14,1047,11340,10990.16,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,HK,MOCK Premier prospects,retention,sourced,44,23,16,983,7560,10319.4,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,HK,MOCK Premier prospects,retention,influenced,31,14,10,698,7560,7326.77,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,HK,MOCK affluent existing clients,retention,sourced,28,15,10,619,4763,6501.22,MOCK_SYNTHETIC
+2026-11,mock-fd-retention,HK,MOCK affluent existing clients,retention,influenced,20,9,6,440,4763,4615.87,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,SG,MOCK Premier prospects,retention,sourced,114,59,40,2520,18000,26670.0,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,SG,MOCK Premier prospects,retention,influenced,81,36,24,1789,18000,18935.7,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,SG,MOCK affluent existing clients,retention,sourced,72,37,25,1588,11340,16802.1,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,SG,MOCK affluent existing clients,retention,influenced,51,22,15,1127,11340,11929.49,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,HK,MOCK Premier prospects,retention,sourced,48,25,17,1058,7560,11201.4,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,HK,MOCK Premier prospects,retention,influenced,34,15,10,751,7560,7952.99,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,HK,MOCK affluent existing clients,retention,sourced,30,16,11,667,4763,7056.88,MOCK_SYNTHETIC
+2026-12,mock-fd-retention,HK,MOCK affluent existing clients,retention,influenced,21,9,6,473,4763,5010.39,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,SG,MOCK Premier prospects,engagement,sourced,120,62,42,7150,65000,29000.0,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,SG,MOCK Premier prospects,engagement,influenced,85,37,25,5076,65000,20590.0,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,sourced,76,40,27,4504,40950,18270.0,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,influenced,54,24,16,3198,40950,12971.7,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,HK,MOCK Premier prospects,engagement,sourced,50,26,18,3003,27300,12180.0,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,HK,MOCK Premier prospects,engagement,influenced,36,16,11,2132,27300,8647.8,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,sourced,32,17,12,1892,17199,7673.4,MOCK_SYNTHETIC
+2026-09,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,influenced,23,10,7,1343,17199,5448.11,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,SG,MOCK Premier prospects,engagement,sourced,132,69,47,7800,65000,31900.0,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,SG,MOCK Premier prospects,engagement,influenced,94,41,28,5538,65000,22649.0,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,sourced,83,43,29,4914,40950,20097.0,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,influenced,59,26,18,3489,40950,14268.87,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,HK,MOCK Premier prospects,engagement,sourced,55,29,20,3276,27300,13398.0,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,HK,MOCK Premier prospects,engagement,influenced,39,17,12,2326,27300,9512.58,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,sourced,35,18,12,2064,17199,8440.74,MOCK_SYNTHETIC
+2026-10,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,influenced,25,11,7,1465,17199,5992.93,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,SG,MOCK Premier prospects,engagement,sourced,144,75,51,8450,65000,34800.0,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,SG,MOCK Premier prospects,engagement,influenced,102,45,31,6000,65000,24708.0,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,sourced,91,47,32,5324,40950,21924.0,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,influenced,64,28,19,3780,40950,15566.04,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,HK,MOCK Premier prospects,engagement,sourced,60,31,21,3549,27300,14616.0,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,HK,MOCK Premier prospects,engagement,influenced,43,19,13,2520,27300,10377.36,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,sourced,38,20,14,2236,17199,9208.08,MOCK_SYNTHETIC
+2026-11,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,influenced,27,12,8,1587,17199,6537.74,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,SG,MOCK Premier prospects,engagement,sourced,145,75,51,9100,65000,35090.0,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,SG,MOCK Premier prospects,engagement,influenced,103,45,31,6461,65000,24913.9,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,sourced,91,47,32,5733,40950,22106.7,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,SG,MOCK affluent existing clients,engagement,influenced,65,29,20,4070,40950,15695.76,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,HK,MOCK Premier prospects,engagement,sourced,61,32,22,3822,27300,14737.8,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,HK,MOCK Premier prospects,engagement,influenced,43,19,13,2714,27300,10463.84,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,sourced,38,20,14,2408,17199,9284.81,MOCK_SYNTHETIC
+2026-12,mock-savings-engagement,HK,MOCK affluent existing clients,engagement,influenced,27,12,8,1710,17199,6592.22,MOCK_SYNTHETIC

@@ -300,3 +300,18 @@ deploy, as with previous work.
 ## Influencer Radar (shipped 2026-12-17, post-Phase-C)
 
 User-requested module: which influencers actively talk about OCBC vs DBS/UOB. Social feed expanded 60 → 130 cited posts (EN+ZH creator sweeps, YouTube added with ±1-day date flags); 89 voices classified with basis; competitor voice map, sentiment asymmetry, inferred winnable shortlist (9), competitor-exclusive active creators (11); KOL registry `config/influencers.json` seeded observed-not-contacted, followers null until verified, MAS/Governance compliance flags. X/LinkedIn/TikTok/RedNote/WeChat remain uncovered (official access or listening vendor decision still open).
+
+## Phase 1 bridge layer (built 2026-12-19, MOCK data only)
+
+Per the 2026-12-19 audit vs the 9 upgrade priorities: bridge-layer proof
+shipped on labelled synthetic data — mock CRM/campaign extract on the Phase C
+contract + validator, external-signal↔mock-outcome attribution join (tiers
+side by side, descriptive not causal), governance runtime v1 (PII-shape
+scanner, consent/purpose + risk-tier metadata, export gate, hash-chained
+audit log), BI CSV pack + metric dictionary, A/B panel on mock experiments,
+threshold alerts as evidence-linked records (no send, no schedule). Detail:
+`docs/bridge-phase1.md`; code `scripts/bridge.py` + `scripts/build_bridge.py`;
+tests `tests/test_bridge.py`. Still blocked on owner/OCBC for Phase 2:
+hosting/gating decision first, then real aggregate extracts, alert delivery
+channel, RM feedback capture, Curiosity reconciliation; predictive/NBA
+(Phase 3) waits for real governed data.

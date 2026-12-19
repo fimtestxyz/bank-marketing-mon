@@ -1,0 +1,7 @@
+metric,table,definition,data_class,caveat
+ocbc_sov_pct,fact_external_signal,"OCBC items / all bank-tagged items for period x market x product, %",REAL_PUBLIC_SIGNAL,Descriptive; inferred market/product tags
+ocbc_mean_sentiment,fact_external_signal,"Mean lexicon sentiment of OCBC items, [-1, 1]",REAL_PUBLIC_SIGNAL,"Directional, not ground truth"
+qualified_leads_mock,fact_campaign_outcome_mock,MOCK marketing-qualified leads (aggregate),MOCK_SYNTHETIC,Synthetic — never report as performance
+cost_per_qualified_lead_sgd_mock,fact_attribution_join_mock,"MOCK spend / MOCK qualified leads, per attribution tier",MOCK_SYNTHETIC,Tiers never summed without overlap policy
+absolute_lift_pp,fact_experiment_mock,"Variant minus control conversion rate, percentage points",MOCK_SYNTHETIC,Check underpowered flag before any decision
+p_value,fact_experiment_mock,"Two-proportion z-test, two-sided",MOCK_SYNTHETIC,Method proof on synthetic counts

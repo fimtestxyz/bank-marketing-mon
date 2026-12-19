@@ -158,3 +158,22 @@ except official Instagram captions; engagement genuine-only (89/130 posts);
 no follower/reach data; X/LinkedIn/TikTok/RedNote/WeChat not covered
 (no login-wall scraping). Author-type is rule-based inference, owner can
 override in the registry.
+
+## Phase 1 bridge layer — signal → outcome proof on MOCK data (2026-12-19)
+
+External-signal → internal-outcome bridge built per the 2026-12-19 audit/plan,
+**on labelled synthetic data only** (see `docs/bridge-phase1.md`). Run
+`python3 scripts/build_bridge.py`: generates a deterministic MOCK CRM/campaign
+aggregate extract (`data/mock/`, conforms to the Phase C contract, validator
+passes), joins MOCK outcomes to the REAL cited signal (OCBC SOV/sentiment by
+period × market × product; sourced vs influenced side by side, never summed;
+descriptive, not causal), runs governance as runtime (PII-shape scanner blocks
+the build, consent/purpose + risk-tier metadata, export gate blocking
+high-impact export without an approval record — shipped approver is MOCK,
+hash-chained audit log), writes a BI-ready CSV pack + metric dictionary
+(`analysis/bridge/bi/`), an A/B panel on MOCK experiments (lift, significance,
+segment splits, underpowered verdicts), and threshold alert records with cited
+evidence (`analysis/bridge/alerts-digest.md`; file only — no Teams/email send,
+no schedule). Mock figures never merge into real scorecard measures; the
+public site and `extract_path: null` are unchanged. Real data, gating,
+delivery and predictive/NBA remain Phase 2/3 (needs OCBC systems/decisions).
